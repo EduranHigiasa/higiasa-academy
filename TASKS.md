@@ -48,7 +48,8 @@ Leyenda: [x] hecho y verificado · [ ] pendiente · [~] preparado (arquitectura 
 - [x] Documentación: README, manuales, guía de Vercel, REQUISITOS_LEGALES, PENDIENTES_JURIDICOS, SEGURIDAD, CONTENIDOS
 - [ ] **Validación jurídica** de los puntos de PENDIENTES_JURIDICOS.md y aprobación de los 5 módulos (superadministración)
 - [ ] Contrato de encargo del tratamiento con cada empleador antes de producción
-- [ ] Publicación en Vercel y Supabase en la nube (**requiere autorización expresa**)
+- [x] Publicación en Vercel y Supabase en la nube (autorizada; ver docs/PRODUCCION.md)
+- [ ] SMTP corporativo y plantillas de correo en Supabase (pendiente del usuario)
 - [ ] Reemplazar el firmante ficticio del certificado y configurar el RUC de HIGIASA S.A.
 
 ## Fuera de alcance (arquitectura preparada)
