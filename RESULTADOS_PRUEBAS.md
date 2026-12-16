@@ -33,7 +33,7 @@ Las salidas completas están en [`docs/resultados/`](docs/resultados/): `unitari
 ### Pruebas adicionales
 
 - Validación de cédula (módulo 10), RUC, pasaporte y enmascarado; contraseña robusta y distinta de la cédula; cálculos en hora de Ecuador (UTC−5).
-- Evidencias: se detecta el tipo por firma binaria (un ejecutable renombrado como `.pdf` se rechaza) y se rechazan archivos de más de 5 MB.
+- Evidencias: se detecta el tipo por firma binaria (un ejecutable renombrado como `.pdf` se rechaza) y se rechazan archivos de más de 4 MB.
 - Intentos agotados → recuperación solo por el administrador; revocación y reemisión con motivo, autor y fecha.
 - No se puede marcar el reporte SUT como presentado sin comprobante; formulario de derechos del titular con límite diario; correcciones manuales auditadas con motivo.
 - TOTP de las pruebas validado con los vectores oficiales del RFC 6238.

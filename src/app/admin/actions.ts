@@ -119,6 +119,11 @@ export async function moduleAction(_: ActionResult, fd: FormData): Promise<Actio
   const supabase = await su();
   const update: Record<string, unknown> = { ...p.data, objectives: p.data.objectives.split("\n").map((x) => x.trim()).filter(Boolean) };
   const video = fd.get("video"); const captions = fd.get("captions");
+  // Archivos cargados directamente en el bucket «videos» (necesario en Vercel por el límite de tamaño de las solicitudes)
+  const vPath = s(fd, "video_storage_path").trim(), cPath = s(fd, "captions_storage_path").trim();
+  const safePath = /^[A-Za-z0-9][A-Za-z0-9_\-/.]{0,200}$/;
+  if (vPath) { if (!safePath.test(vPath) || vPath.includes("..") || !vPath.endsWith(".mp4")) return fail("Ruta de video inválida (debe terminar en .mp4).", { video_storage_path: "Ruta inválida" }); update.video_path = vPath; }
+  if (cPath) { if (!safePath.test(cPath) || cPath.includes("..") || !cPath.endsWith(".vtt")) return fail("Ruta de subtítulos inválida (debe terminar en .vtt).", { captions_storage_path: "Ruta inválida" }); update.captions_path = cPath; }
   if (video instanceof File && video.size > 0) {
     if (video.type !== "video/mp4" || video.size > 50 * 1024 * 1024) return fail("Video MP4 de máximo 50 MB (para archivos mayores, cárguelos en Supabase Storage).");
     const buf = Buffer.from(await video.arrayBuffer());

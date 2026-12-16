@@ -21,7 +21,7 @@
 | Cargo, área y condición | Reportes del empleador y cobertura del directorio y del representante legal | |
 | Sexo (**opcional**) | Estadística de igualdad salarial | El formulario explica la finalidad; existe la opción «Prefiero no decir» |
 | Avance, tiempo activo, calificaciones, reflexiones | Acreditar las horas y el aprendizaje | Sin cámara, biometría ni geolocalización |
-| Evidencias de capacitaciones externas | Validar horas externas | PDF, JPG o PNG de hasta 5 MB, en almacenamiento privado |
+| Evidencias de capacitaciones externas | Validar horas externas | PDF, JPG o PNG de hasta 4 MB, en almacenamiento privado |
 | IP (solo en la verificación pública) | Límite de consultas | Se guarda solo un **hash con sal**, no la IP |
 
 **No se piden ni se guardan credenciales del SUT.**

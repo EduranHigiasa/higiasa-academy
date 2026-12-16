@@ -27,7 +27,7 @@ export function ExternalForm({ action, maxDate, minDate, people }: {
         </Field>
       </div>
       <CheckboxGroup name="topics" label="Literales del art. 3 que cubre" options={Object.entries(TOPIC_LABELS).map(([value, label]) => ({ value, label }))} />
-      <Field name="evidence" label="Evidencia (certificado, registro de asistencia…)" required hint="PDF, JPG o PNG. Máximo 5 MB.">
+      <Field name="evidence" label="Evidencia (certificado, registro de asistencia…)" required hint="PDF, JPG o PNG. Máximo 4 MB.">
         <Input type="file" accept="application/pdf,image/jpeg,image/png" className="file:mr-3 file:rounded-lg file:border-0 file:bg-brand-50 file:px-3 file:py-1.5 file:text-brand-700" />
       </Field>
       <SubmitButton>Registrar capacitación</SubmitButton>

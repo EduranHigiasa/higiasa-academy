@@ -42,7 +42,7 @@ async function migrate() {
 }
 async function seed() {
   process.stdout.write("Cargando semilla... ");
-  await client.query(readFileSync("supabase/seed.sql", "utf8"));
+  await client.query(readFileSync(process.env.SEED_FILE || "supabase/seed.sql", "utf8"));
   await client.query("notify pgrst, 'reload schema'");
   console.log("ok");
 }

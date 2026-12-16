@@ -96,7 +96,8 @@ export const externalTrainingSchema = z.object({
 });
 
 export const EVIDENCE_TYPES = ["application/pdf", "image/jpeg", "image/png"] as const;
-export const MAX_EVIDENCE_BYTES = 5 * 1024 * 1024;
+// 4 MB: compatible con el límite del cuerpo de las solicitudes en Vercel (≈4,5 MB)
+export const MAX_EVIDENCE_BYTES = 4 * 1024 * 1024;
 
 export const dataRequestSchema = z.object({
   full_name: txt(3, 200, "Nombre completo"),

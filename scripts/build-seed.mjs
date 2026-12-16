@@ -86,6 +86,9 @@ values (${q(mid)},${q(courseId)},${m.position},${q(m.code)},${q(m.title)},${q(m.
 }
 // El contenido recién sembrado debe quedar en BORRADOR (los disparadores no aplican al insert inicial de módulos)
 
+// ---- Hasta aquí: configuración y curso (también para producción). Desde aquí: datos FICTICIOS de prueba ----
+const baseCount = out.length;
+
 // Empresas y códigos
 for (const c of companies) {
   push(`insert into public.companies(id,legal_name,ruc,city,responsible_admin_name) values (${q(c.id)},${q(c.legal_name)},${q(c.ruc)},${q(c.city)},${q(c.responsible)});
@@ -117,3 +120,11 @@ values (${q(`bbbbbbbb-0000-4000-8000-${String(i + 1).padStart(12, "0")}`)},${q(p
 push(`commit;`);
 writeFileSync("supabase/seed.sql", out.join("\n\n") + "\n");
 console.log(`seed.sql generado: ${files.length} módulos, ${allUsers.length} usuarios.`);
+
+// Semilla de PRODUCCIÓN: sin empresas, códigos, canales ni usuarios ficticios; firmante del certificado vacío
+// (debe configurarse en Superadministración → Plantilla de certificado antes de emitir certificados).
+const prod = out.slice(1, baseCount).map((b) => b.replace("'Ana Lucía Paredes Romo (dato ficticio de prueba)','Responsable de Capacitación'", "null,null"));
+writeFileSync("supabase/seed.prod.sql", [`-- ARCHIVO GENERADO por scripts/build-seed.mjs. No editar a mano.
+-- Semilla de PRODUCCIÓN: configuración, reglas normativas, aviso de privacidad y curso (en BORRADOR). Sin datos ficticios.
+begin;`, ...prod, "commit;"].join("\n\n") + "\n");
+console.log(`seed.prod.sql generado (sin datos de prueba).`);

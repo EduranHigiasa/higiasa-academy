@@ -13,7 +13,7 @@ export function SutForm({ companyId, period, current }: { companyId: string; per
         <Field name="responsible_name" label="Responsable"><Input defaultValue={current?.responsible_name ?? ""} /></Field>
         <Field name="procedure_number" label="Número de trámite"><Input defaultValue={current?.procedure_number ?? ""} /></Field>
       </div>
-      <Field name="receipt" label="Comprobante de presentación" hint="Obligatorio para marcar como presentado. PDF, JPG o PNG (máx. 5 MB)."><Input type="file" accept="application/pdf,image/jpeg,image/png" /></Field>
+      <Field name="receipt" label="Comprobante de presentación" hint="Obligatorio para marcar como presentado. PDF, JPG o PNG (máx. 4 MB)."><Input type="file" accept="application/pdf,image/jpeg,image/png" /></Field>
       <Field name="notes" label="Observaciones"><Textarea rows={2} defaultValue={current?.notes ?? ""} /></Field>
       <SubmitButton>Guardar registro del reporte</SubmitButton>
     </ActionForm>

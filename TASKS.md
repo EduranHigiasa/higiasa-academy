@@ -29,7 +29,7 @@ Leyenda: [x] hecho y verificado · [ ] pendiente · [~] preparado (arquitectura 
 - [x] Video opcional (MP4 + VTT) con guion y versión de lectura equivalente
 
 ## Fase 5 — Externas y sensibilización
-- [x] Capacitaciones externas con evidencia (validación por firma del archivo, ≤ 5 MB), sin duplicados, validación y rechazo con motivo
+- [x] Capacitaciones externas con evidencia (validación por firma del archivo, ≤ 4 MB), sin duplicados, validación y rechazo con motivo
 - [x] Carga por lote desde el administrador; indicador de horas y cobertura a–d
 - [x] Sensibilización: registro simple, separado de las horas
 

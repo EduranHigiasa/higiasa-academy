@@ -102,6 +102,10 @@ export function ModuleForm({ m }: { m: Mod }) {
         <Field name="video" label="Video (MP4, opcional)"><Input type="file" accept="video/mp4" /></Field>
         <Field name="captions" label="Subtítulos (WebVTT)"><Input type="file" accept=".vtt,text/vtt" /></Field>
       </div>
+      <div className="grid gap-3 sm:grid-cols-2">
+        <Field name="video_storage_path" label="O ruta del video ya cargado en Storage" hint="Para archivos grandes o en Vercel: súbalo al bucket «videos» de Supabase e indique la ruta, p. ej. modulo-1/video.mp4"><Input placeholder="modulo-1/video.mp4" /></Field>
+        <Field name="captions_storage_path" label="O ruta de los subtítulos en Storage"><Input placeholder="modulo-1/subtitulos.vtt" /></Field>
+      </div>
       <SubmitButton>Guardar módulo</SubmitButton>
     </ActionForm>
   );

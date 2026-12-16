@@ -15,7 +15,11 @@
    ```bash
    npx supabase db push
    ```
-3. **No cargue la semilla de prueba** (`supabase/seed.sql`) en producción: contiene usuarios ficticios. En su lugar, cargue solo la configuración base (temas, reglas normativas, aviso de privacidad, contenidos del curso, mapeo de columnas). Puede generarla con `npm run seed:build` y quitar los bloques de empresas y usuarios de prueba. El superadministrador real se crea desde el panel de Supabase Auth; después marque `platform_role = 'superadmin'` en `profiles`.
+3. **No cargue la semilla de prueba** (`supabase/seed.sql`, con usuarios ficticios). Cargue la **semilla de producción** `supabase/seed.prod.sql` (temas, reglas normativas, aviso de privacidad, curso en BORRADOR y mapeo de columnas, sin empresas ni personas). Se regenera con `npm run seed:build`. Después cree el superadministrador real:
+   ```bash
+   node scripts/create-superadmin.mjs --email persona@higiasa.com --nombres "Nombres" --apellidos "Apellidos" --cedula 1712345678
+   ```
+   El script muestra una contraseña temporal una sola vez; cámbiela en *Mi perfil → Cambiar mi contraseña* después de configurar la verificación en dos pasos.
 4. **Auth → URL configuration:** *Site URL* = `https://<su-dominio>`; *Redirect URLs* = `https://<su-dominio>/**`.
 5. **Auth → Email templates:** copie las plantillas de `public/email-templates/` (confirmación, recuperación, invitación). Usan enlaces `token_hash` hacia `/auth/confirm`.
 6. **Auth → Providers → Email:** active la confirmación del correo; contraseña mínima de 10 caracteres con minúsculas, mayúsculas y dígitos.
@@ -41,7 +45,7 @@
 
 No configure en Vercel `DATABASE_URL`, `JWT_SECRET`, `POSTGRES_PASSWORD`, `AUTHENTICATOR_PASSWORD` ni `AUTH_ADMIN_PASSWORD`: solo los usa el stack local.
 
-3. Límites: las acciones del servidor aceptan hasta 60 MB (`next.config.ts`). En Vercel el cuerpo de las funciones tiene un límite menor (alrededor de 4,5 MB). Las evidencias (5 MB como máximo) pueden superarlo: si ocurre, cambie la carga a una **subida directa a Supabase Storage con URL firmada**. Los videos del curso deben subirse directamente a Supabase Storage (bucket `videos`) y registrarse en el módulo.
+3. Límites: en Vercel cada solicitud admite alrededor de 4,5 MB. Por eso las evidencias y los comprobantes tienen un máximo de **4 MB**. Los **videos** del curso se suben directamente al bucket `videos` de Supabase Storage y su ruta se indica en *Contenidos del curso → módulo* (campos «O ruta del video ya cargado en Storage»).
 4. Dominio: configúrelo en Vercel con HTTPS (automático). La cabecera HSTS ya está activa.
 5. Región de las funciones: elija la más cercana a la región de Supabase.
 

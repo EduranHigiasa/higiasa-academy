@@ -33,7 +33,7 @@
 ## 4. Capacitaciones externas
 
 En **Capacitaciones externas** registre otras capacitaciones obligatorias que cubran los literales a) a d) (por ejemplo, el Plan de Igualdad o el Protocolo de acoso):
-nombre, entidad, **fecha real** de ejecución, duración, modalidad, literales que cubre y **evidencia** (PDF, JPG o PNG de hasta 5 MB).
+nombre, entidad, **fecha real** de ejecución, duración, modalidad, literales que cubre y **evidencia** (PDF, JPG o PNG de hasta 4 MB).
 Solo suman horas cuando el administrador las **valida**. Si las rechaza, verá el motivo y podrá cargarlas de nuevo con otra evidencia. No se puede registrar dos veces la misma capacitación.
 
 ## 5. Certificado
