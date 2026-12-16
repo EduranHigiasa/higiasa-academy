@@ -1,0 +1,527 @@
+{
+  "code": "M5",
+  "position": 5,
+  "title": "Igualdad salarial y trabajo de igual valor",
+  "topic_code": "complementario",
+  "description": "Este módulo complementario profundiza en el principio de igual remuneración por trabajo de igual valor y en las herramientas prácticas para aplicarlo en empresas industriales y petroleras: valoración de puestos con factores neutrales, análisis de los componentes de la remuneración, lectura de tablas salariales y transparencia. También aclara el papel del directorio y del representante legal en la construcción de una cultura de cumplimiento.",
+  "objectives": [
+    "Al finalizar, la persona participante podrá explicar el principio de igual remuneración por trabajo de igual valor y diferenciarlo de la idea de 'igual salario por el mismo puesto'.",
+    "Al finalizar, la persona participante podrá distinguir entre brecha salarial bruta y brecha salarial ajustada, e interpretar ejemplos ficticios de cálculo sin confundir correlación con discriminación.",
+    "Al finalizar, la persona participante podrá aplicar los cuatro factores neutrales de valoración de puestos (competencias, esfuerzo, responsabilidad y condiciones de trabajo) para comparar dos puestos de contenido distinto.",
+    "Al finalizar, la persona participante podrá identificar sesgos en la asignación de componentes variables de la remuneración, como bonos, horas extra, beneficios de campo y viáticos.",
+    "Al finalizar, la persona participante podrá analizar una tabla salarial de la empresa para detectar diferencias que requieren justificación objetiva.",
+    "Al finalizar, la persona participante podrá describir las responsabilidades del directorio, del representante legal y de las jefaturas en una cultura de cumplimiento en igualdad salarial."
+  ],
+  "minutes_plan": {
+    "lectura": 55,
+    "casos": 30,
+    "actividades": 15,
+    "evaluacion": 20
+  },
+  "instructional_rationale": "Las cinco lecciones suman aproximadamente 4.300 palabras de texto técnico; a una velocidad de lectura comprensiva de 150 a 180 palabras por minuto, con pausas para interpretar las tablas de ejemplo, se requieren unos 55 minutos (11 minutos por lección). Los tres casos prácticos demandan 10 minutos cada uno: leer el contexto, contrastar las opciones con los factores de valoración y revisar las consecuencias y la retroalimentación de la opción elegida, lo que suma 30 minutos. La actividad de reflexión, de 15 minutos, pide a la persona aplicar los factores neutrales a su propio puesto o a un puesto que supervise, lo que exige escritura breve y análisis personal. La evaluación final de 20 preguntas se calcula en unos 60 segundos por pregunta, 20 minutos en total, incluyendo la lectura de enunciados con datos ficticios. La distribución prioriza la lectura porque el tema introduce conceptos técnicos de remuneraciones, pero reserva la mitad del tiempo para aplicación y verificación.",
+  "lessons": [
+    {
+      "title": "5.1 Igual remuneración por trabajo de igual valor: el principio y su alcance",
+      "estimated_minutes": 11,
+      "content_md": "## Del 'mismo trabajo' al 'trabajo de igual valor'\n\nDurante mucho tiempo, la igualdad salarial se entendió de forma estrecha: si dos personas ocupan exactamente el mismo cargo y hacen exactamente las mismas tareas, deben ganar lo mismo. Esa regla es necesaria, pero insuficiente. En la práctica, mujeres y hombres suelen concentrarse en ocupaciones distintas dentro de una misma empresa, y la diferencia salarial más persistente no aparece entre dos soldadores, sino entre un puesto mayoritariamente masculino y otro mayoritariamente femenino que exigen un nivel de competencias, esfuerzo y responsabilidad comparable.\n\nEl **Convenio 100 de la Organización Internacional del Trabajo (OIT)**, sobre igualdad de remuneración, amplió el enfoque: la remuneración debe ser igual cuando el **trabajo es de igual valor**, aunque el contenido de las tareas sea diferente. Este principio obliga a mirar el *valor* del trabajo y no solo su *nombre*.\n\n> Idea clave: dos puestos distintos pueden tener el mismo valor. Si lo tienen, la diferencia de pago debe poder explicarse con criterios objetivos y no relacionados con el sexo de quienes los ocupan.\n\n## El marco ecuatoriano en términos generales\n\nEn Ecuador, el principio de igualdad y no discriminación está reconocido en la **Constitución de la República del Ecuador**, y el **Código del Trabajo** regula la relación laboral y la remuneración. La **Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres** desarrolla específicamente el mandato de igualdad remunerativa, y el **Acuerdo Ministerial MDT-2025-006**, reformado por el **Acuerdo Ministerial MTDH-2026-049**, reglamenta varias de sus obligaciones, entre ellas la capacitación anual, continua y obligatoria que usted está cursando.\n\nEse reglamento establece que, además de los cuatro temas obligatorios (derechos y obligaciones laborales; igualdad de género; erradicación de la violencia y no discriminación laboral; e igualdad de oportunidades, inclusión y conciliación), el empleador puede incluir **otros temas sobre trabajo de igual valor según sus necesidades**. Este módulo responde a esa posibilidad: no reemplaza a los temas obligatorios, sino que los complementa con herramientas de remuneraciones.\n\nLas obligaciones específicas de la Ley Orgánica para la Igualdad Salarial que se apliquen a su empresa deben ser revisadas con el área legal; en este módulo la citamos de forma general.\n\n## Qué significa 'remuneración' para este principio\n\nUn error frecuente es comparar únicamente el sueldo básico. El enfoque del Convenio 100 considera la remuneración en sentido amplio: el salario o sueldo ordinario y **cualquier otro emolumento** pagado directa o indirectamente, en dinero o en especie, por causa del empleo. En una empresa industrial o petrolera esto incluye, por ejemplo:\n\n- sueldo básico de la tabla salarial;\n- bonos por desempeño, producción o metas;\n- pago de horas suplementarias y extraordinarias;\n- bonificaciones por trabajo en campo, en turnos rotativos o en condiciones especiales;\n- beneficios en especie (alimentación, transporte, vivienda en campamento, seguros privados);\n- asignaciones por función o por responsabilidad adicional.\n\nSi una empresa iguala el sueldo básico pero los bonos discrecionales se asignan mayoritariamente a hombres, la desigualdad sigue existiendo; solo se trasladó a otro componente.\n\n## Diferencias legítimas y diferencias que requieren revisión\n\nEl principio no exige que todas las personas ganen lo mismo. Admite diferencias basadas en **criterios objetivos, conocidos y aplicados por igual**, por ejemplo:\n\n| Criterio | Ejemplo de uso legítimo | Señal de alerta |\n|---|---|---|\n| Desempeño medido | Bono según metas definidas antes del período | Metas que solo se fijan para ciertos equipos |\n| Antigüedad | Escala por años de servicio aplicada a todo el personal | Interrupciones por maternidad que 'reinician' el conteo |\n| Condiciones de trabajo | Bonificación por turno nocturno o rotación en campo | Bonificación que se niega a mujeres que sí rotan |\n| Competencias certificadas | Plus por certificación técnica exigida en el puesto | Certificación exigida que el puesto no necesita |\n\nLa pregunta de control es siempre la misma: **¿este criterio se relaciona con el trabajo y se aplica igual a todas las personas, o termina favoreciendo sistemáticamente a un grupo?**\n\n## Discriminación directa e indirecta en la remuneración\n\nLa **discriminación directa** ocurre cuando se paga menos explícitamente por razón del sexo: por ejemplo, una regla que fija un sueldo inferior a las 'auxiliares' que a los 'auxiliares'. Hoy es poco común en documentos formales, pero puede aparecer en prácticas informales.\n\nLa **discriminación indirecta** es más difícil de ver. Se produce cuando una regla aparentemente neutral produce un resultado desfavorable para un grupo y no está justificada por una necesidad real del puesto. Ejemplo ficticio: una empresa paga un bono de 'disponibilidad total' a quienes aceptan quedarse sin aviso previo después de su jornada. Formalmente está abierto a todos, pero las personas con responsabilidades de cuidado, mayoritariamente mujeres, rara vez pueden aceptarlo. Si el bono no responde a una necesidad operativa real, o si existen formas alternativas de cubrir esa necesidad, la regla merece revisión. Aquí se conecta con el **Convenio 156 de la OIT**, sobre trabajadores con responsabilidades familiares.\n\n## Por qué importa en industria y sector petrolero\n\nEn plantas industriales y operaciones de campo, la segregación ocupacional suele ser marcada: los puestos operativos y de mantenimiento son mayoritariamente masculinos, y los administrativos, de bodega, de servicios de campamento o de apoyo, con más presencia femenina. Además, buena parte de la remuneración total proviene de componentes variables (horas extra, bonos de campo, rotación). Ambas características hacen que este sector sea especialmente propenso a brechas que no se notan en la tabla de sueldos básicos.\n\n## Aplicación inmediata\n\nAntes de pasar a la siguiente lección, piense en dos puestos de su área con distinta composición por sexo. Pregúntese: ¿alguien ha comparado formalmente su valor? ¿Las diferencias de pago se explican por factores del trabajo o por costumbre? Esta reflexión será la base de las herramientas que veremos a continuación."
+    },
+    {
+      "title": "5.2 Brecha salarial: conceptos, cálculo e interpretación responsable",
+      "estimated_minutes": 11,
+      "content_md": "## Qué es la brecha salarial\n\nLa **brecha salarial de género** es la diferencia entre la remuneración promedio (o mediana) de los hombres y la de las mujeres, expresada normalmente como porcentaje de la remuneración masculina. Es un **indicador**, no un veredicto: muestra que existe una diferencia, pero no explica por sí solo su causa.\n\nEn este módulo **no utilizamos cifras reales** de ningún país ni empresa. Todos los números que siguen son **ejemplos ficticios** construidos para aprender a calcular e interpretar.\n\n## Brecha bruta y brecha ajustada\n\n**Brecha bruta (o no ajustada).** Compara el promedio de todas las mujeres con el promedio de todos los hombres de la organización, sin considerar puesto, antigüedad ni jornada. Refleja tanto la posible discriminación como la segregación ocupacional (mujeres y hombres en puestos distintos).\n\n**Brecha ajustada.** Compara a mujeres y hombres con características similares: mismo nivel de puesto, mismo grupo de valoración, antigüedad parecida, misma jornada. La diferencia que persiste después de este ajuste es la que más preocupa, porque es más difícil de explicar con factores objetivos.\n\nAmbas son útiles. La brecha bruta ayuda a ver si las mujeres están subrepresentadas en los puestos mejor pagados; la ajustada ayuda a detectar si, a igual valor, se les paga menos.\n\n## Cómo se calcula: ejemplo ficticio\n\n*Ejemplo ficticio — Metalmecánica del Pichincha Cía. Ltda.*\n\n| Grupo | Personas | Remuneración mensual promedio (USD, ficticia) |\n|---|---|---|\n| Hombres | 40 | 1.250 |\n| Mujeres | 20 | 1.000 |\n\nFórmula: **Brecha = (promedio hombres − promedio mujeres) ÷ promedio hombres × 100**\n\nCálculo: (1.250 − 1.000) ÷ 1.250 × 100 = **20 % de brecha bruta (dato ficticio)**.\n\nAhora se desagrega por nivel de valoración:\n\n| Nivel de valoración | Hombres (prom. USD) | Mujeres (prom. USD) | Brecha en el nivel |\n|---|---|---|---|\n| Nivel 1 | 800 (8 personas) | 800 (12 personas) | 0 % |\n| Nivel 2 | 1.100 (20 personas) | 1.045 (6 personas) | 5 % |\n| Nivel 3 | 1.700 (12 personas) | 1.700 (2 personas) | 0 % |\n\n*(Datos ficticios con fines didácticos.)*\n\nInterpretación: la mayor parte de la brecha bruta se explica porque las mujeres se concentran en el nivel 1 y casi no llegan al nivel 3 (**segregación vertical**). Sin embargo, en el nivel 2 aparece una diferencia del 5 % entre personas que ocupan puestos del mismo valor. Esa diferencia debe investigarse: ¿se debe a antigüedad, a bonos, a horas extra, o a una negociación individual distinta al ingreso?\n\n## Promedio o mediana\n\nEl **promedio** se ve afectado por valores extremos: un solo gerente con remuneración alta puede elevar el promedio masculino. La **mediana** (el valor central cuando se ordenan las remuneraciones) es más estable. Una buena práctica es calcular ambas y reportar si cuentan historias distintas.\n\n## Qué incluir en el cálculo\n\nPara que el indicador sea útil, hay que decidir y documentar qué componentes se incluyen:\n\n1. **Solo sueldo básico**: útil para revisar la tabla salarial.\n2. **Remuneración total**: sueldo más bonos, horas extra, bonificaciones de campo y beneficios en especie valorados. Suele revelar brechas que el básico oculta.\n3. **Remuneración por hora**: necesaria cuando hay jornadas parciales o distintos regímenes de turnos, para no confundir menos horas con menor pago por hora.\n\nSi la brecha en remuneración total es mucho mayor que en sueldo básico, el problema probablemente está en los componentes variables (lección 5.4).\n\n## Errores comunes de interpretación\n\n- **'No hay brecha porque la tabla es igual para todos.'** La tabla puede ser neutral y aun así existir brecha por ubicación en la tabla, bonos o acceso a horas extra.\n- **'La brecha bruta prueba discriminación.'** No necesariamente; puede reflejar segregación ocupacional, que igualmente es un problema de igualdad de oportunidades, pero requiere otras medidas (reclutamiento, promoción, formación).\n- **'Con pocas personas no se puede analizar nada.'** Con grupos pequeños no conviene sacar conclusiones estadísticas, pero sí revisar caso por caso si cada diferencia tiene justificación.\n- **'La brecha ajustada es cero, entonces todo está bien.'** Si las mujeres no acceden a los niveles altos, existe un problema de trayectoria que también debe atenderse.\n\n## Confidencialidad y uso de los datos\n\nEl análisis de brechas maneja datos personales sensibles. Debe realizarlo personal autorizado, con datos agregados cuando se comunique, y evitando que se identifique la remuneración de una persona concreta sin necesidad. La transparencia (lección 5.5) se refiere a criterios y resultados agregados, no a exponer la nómina individual.\n\n## De la cifra a la acción\n\nUn diagnóstico de brecha solo tiene sentido si conduce a decisiones: revisar la ubicación de personas en la tabla, corregir criterios de bonos, abrir procesos de promoción, o ajustar remuneraciones que no tienen justificación objetiva. Documentar el análisis, las causas encontradas y las medidas adoptadas es parte de una gestión responsable y de la cultura de cumplimiento que veremos al final del módulo."
+    },
+    {
+      "title": "5.3 Valoración de puestos con factores neutrales",
+      "estimated_minutes": 11,
+      "content_md": "## Para qué sirve valorar puestos\n\nPara saber si dos trabajos son 'de igual valor' se necesita un método que los compare con la misma regla. La **valoración de puestos** analiza el contenido de cada puesto (no a la persona que lo ocupa) y le asigna un valor relativo. El resultado permite agrupar puestos en niveles o bandas y vincularlos con la tabla salarial.\n\nUn sistema de valoración bien diseñado es **analítico** (descompone el puesto en factores), **neutral al género** (no premia características asociadas tradicionalmente a un sexo ni ignora las asociadas al otro) y **transparente** (sus criterios son conocidos y verificables).\n\n## Los cuatro factores de referencia\n\nLa práctica internacional, recogida en guías de la OIT sobre valoración neutral de puestos, utiliza cuatro grandes factores:\n\n### 1. Competencias (calificaciones)\nConocimientos, formación, experiencia y habilidades necesarias para desempeñar el puesto. Incluye habilidades técnicas, pero también **habilidades interpersonales y de organización**, que suelen subestimarse: atender reclamos, coordinar agendas complejas, manejar información confidencial.\n\n### 2. Esfuerzo\nExigencia física, mental y emocional. El esfuerzo físico de cargar materiales es fácil de reconocer; el **esfuerzo mental** de la concentración sostenida o el **esfuerzo emocional** de tratar con personas en situaciones tensas suelen quedar fuera si el sistema no los nombra expresamente.\n\n### 3. Responsabilidad\nSobre personas (supervisión), sobre recursos (equipos, materiales, dinero), sobre información y sobre la seguridad y el bienestar de otras personas. Un puesto que no supervisa personal puede tener una responsabilidad alta sobre información crítica o sobre la seguridad de terceros.\n\n### 4. Condiciones de trabajo\nEntorno físico (ruido, temperatura, exposición a sustancias, trabajo en altura o en campo remoto) y entorno psicosocial (presión de tiempo, aislamiento, turnos rotativos). Deben valorarse las condiciones reales del puesto, no supuestos.\n\n## Fuentes frecuentes de sesgo en la valoración\n\n| Sesgo | Cómo se manifiesta | Corrección |\n|---|---|---|\n| Sobrevalorar la fuerza física | Se da mucho peso al esfuerzo físico y poco al mental o emocional | Incluir subfactores de esfuerzo mental y emocional con pesos razonados |\n| Invisibilizar habilidades 'blandas' | Coordinación, atención o cuidado se consideran 'naturales' y no se puntúan | Describir esas habilidades como competencias exigidas |\n| Confundir puesto con persona | Se valora a quien ocupa el cargo, no el cargo | Valorar a partir de la descripción del puesto |\n| Títulos inflados | 'Jefe de bodega' frente a 'asistente de bodega' con tareas similares | Valorar contenido, no denominación |\n| Ponderaciones heredadas | Pesos fijados hace años sin revisión | Revisar ponderaciones con un comité diverso |\n\n## Ejemplo ficticio de comparación\n\n*Ejemplo ficticio — Planta Norte de una empresa alimenticia.* Se comparan dos puestos: **Operador/a de montacargas** (ocupado mayoritariamente por hombres) y **Asistente de control de calidad** (ocupado mayoritariamente por mujeres). Escala de 1 a 5 por factor; todos los factores pesan igual en este ejemplo simplificado.\n\n| Factor | Operador/a de montacargas | Asistente de control de calidad |\n|---|---|---|\n| Competencias | 3 (licencia y entrenamiento en equipo) | 4 (formación técnica en análisis y normas de inocuidad) |\n| Esfuerzo | 4 (físico y concentración en maniobras) | 3 (mental sostenido, físico moderado) |\n| Responsabilidad | 3 (equipo y seguridad en patio) | 4 (liberación de lotes; impacto en seguridad del consumidor) |\n| Condiciones de trabajo | 4 (ruido, polvo, exterior) | 3 (frío en cámaras, exposición a reactivos) |\n| **Total** | **14** | **14** |\n\n*(Puntuaciones ficticias con fines didácticos.)*\n\nAmbos puestos obtienen el mismo puntaje: en este ejemplo serían de **igual valor**. Si la empresa paga al operador un sueldo básico mayor, debe poder justificar la diferencia con un criterio objetivo distinto del valor del puesto (por ejemplo, una condición de mercado documentada y temporal). Si no puede, la diferencia es una señal de posible desigualdad.\n\n## Pasos para un proceso de valoración\n\n1. **Conformar un comité** con personas de distintas áreas, niveles y de ambos sexos, que conozcan los puestos.\n2. **Actualizar las descripciones de puesto** con tareas reales, verificadas con quienes los ocupan y sus jefaturas.\n3. **Definir factores, subfactores y niveles** con descripciones claras para cada puntuación.\n4. **Asignar ponderaciones** y justificar por escrito por qué cada factor pesa lo que pesa.\n5. **Valorar** cada puesto, primero de manera individual y luego en consenso.\n6. **Agrupar en niveles** y comparar con la remuneración actual para identificar diferencias.\n7. **Documentar y revisar periódicamente**, especialmente cuando cambian procesos, tecnología o estructura.\n\n## Límites del método\n\nLa valoración de puestos no es una fórmula mágica: depende de la calidad de las descripciones y de la imparcialidad del comité. Tampoco fija por sí misma el salario, que también considera la capacidad de la empresa y la negociación. Su utilidad principal es ofrecer una **base objetiva y verificable** para comparar puestos y explicar diferencias. Sin ella, la afirmación 'estos puestos no son comparables' queda sin sustento."
+    },
+    {
+      "title": "5.4 Componentes de la remuneración y sesgos en su asignación",
+      "estimated_minutes": 11,
+      "content_md": "## La remuneración total es más que el sueldo básico\n\nEn empresas industriales y del sector petrolero, una parte importante de lo que una persona recibe proviene de componentes adicionales al sueldo de la tabla. Por eso, revisar la igualdad salarial solo en el básico deja fuera precisamente los espacios donde las decisiones son más discrecionales. Esta lección recorre los componentes más comunes y los sesgos que pueden aparecer en cada uno.\n\nImportante: el tratamiento legal, tributario y de seguridad social de cada componente (por ejemplo, si forma parte o no de la remuneración para ciertos cálculos) depende de la normativa vigente y de la naturaleza del pago; esos aspectos deben validarse con el área legal y de nómina. Aquí nos concentramos en la **equidad en su asignación**.\n\n## Bonos por desempeño, producción o metas\n\n**Riesgos de sesgo:**\n- Metas definidas solo para áreas operativas, mientras las áreas de apoyo no tienen un esquema de bono equivalente.\n- Evaluaciones de desempeño subjetivas, donde se valoran rasgos ('liderazgo firme', 'disponibilidad') en lugar de resultados.\n- Prorrateos que penalizan ausencias protegidas, como licencias por maternidad o paternidad, reduciendo el bono como si fueran faltas injustificadas.\n\n**Buenas prácticas:** metas escritas al inicio del período, indicadores medibles, criterios de prorrateo que no castiguen licencias protegidas, y revisión por una segunda instancia antes del pago.\n\n## Horas suplementarias y extraordinarias\n\nEl pago de horas extra se rige por el Código del Trabajo. El sesgo no está en la tarifa, sino en **quién accede a ellas**.\n\n**Riesgos de sesgo:**\n- Asignación informal por cercanía con la jefatura.\n- Supuestos como 'ella tiene hijos, no le va a interesar', que excluyen a mujeres sin preguntarles.\n- Programación con avisos de último minuto que, en la práctica, solo pueden aceptar personas sin responsabilidades de cuidado.\n\n**Buenas prácticas:** listas de disponibilidad voluntaria, rotación transparente, registro de ofrecimientos y de aceptaciones o rechazos, y programación anticipada cuando la operación lo permite.\n\n## Beneficios de campo y campamento\n\nEn operaciones petroleras y proyectos remotos son comunes las bonificaciones por trabajo en campo, por régimen de rotación (por ejemplo, ciclos de días de trabajo y días de descanso definidos por la empresa) y los beneficios en especie: alimentación, alojamiento, transporte aéreo o terrestre, equipos de comunicación.\n\n**Riesgos de sesgo:**\n- Bonificación de campo pagada solo a puestos técnicos, aunque personal de servicios de campamento, enfermería o logística también trabaje en las mismas condiciones.\n- Exclusión de mujeres de las rotaciones de campo con el argumento de 'falta de instalaciones adecuadas', en lugar de adecuar las instalaciones.\n- Diferencias en categoría de alojamiento o transporte que no responden al puesto.\n\n**Buenas prácticas:** definir la bonificación por la **condición de trabajo** (lugar, aislamiento, régimen) y no por el título del cargo; adecuar instalaciones para todas las personas; documentar los criterios.\n\n## Viáticos y gastos de viaje\n\nLos viáticos, en general, buscan **cubrir gastos** generados por el desplazamiento por trabajo, no remunerar el trabajo. Aun así, pueden generar inequidad.\n\n**Riesgos de sesgo:**\n- Montos diferenciados por persona y no por destino o tipo de viaje.\n- Asignación preferente de viajes de representación o capacitación a ciertos grupos, lo que afecta la visibilidad y la trayectoria profesional.\n\n**Buenas prácticas:** tabla de viáticos por destino y tipo de comisión, aplicada por igual; registro de quién viaja y por qué.\n\n## Asignaciones por función y encargos\n\nCuando una persona asume temporalmente funciones de un puesto superior (un 'encargo'), es frecuente que reciba una asignación adicional. Un sesgo habitual es que a las mujeres se les pida cubrir funciones sin formalizar el encargo y, por lo tanto, sin la asignación correspondiente.\n\n**Buena práctica:** todo encargo se formaliza por escrito, con fechas y con la asignación que corresponda según la política de la empresa.\n\n## Ejemplo ficticio: el básico es igual, el total no\n\n*Ejemplo ficticio — Petroandes Servicios S.A., bloque de operación en la Amazonía.*\n\n| Componente (USD mensuales, ficticios) | Técnico de instrumentación (H) | Técnica de instrumentación (M) |\n|---|---|---|\n| Sueldo básico | 1.400 | 1.400 |\n| Bonificación de campo | 300 | 300 |\n| Horas extra promedio | 280 | 60 |\n| Bono por metas | 150 | 90 |\n| **Total** | **2.130** | **1.850** |\n\n*(Datos ficticios con fines didácticos.)*\n\nAmbas personas ocupan el mismo puesto, con igual básico y bonificación de campo. La diferencia se concentra en horas extra y bono por metas. Preguntas que debe hacerse la empresa: ¿se ofrecieron las horas extra a ambas personas por igual? ¿La técnica tuvo una licencia que redujo indebidamente su bono? ¿Las metas fueron las mismas? Si las respuestas muestran un trato distinto sin justificación, la empresa debe corregir el criterio y, cuando corresponda, la diferencia.\n\n## Lista de verificación rápida\n\n- ¿Cada componente tiene una política escrita con criterios objetivos?\n- ¿Se conoce quién decide y con qué información?\n- ¿Se registran ofrecimientos, aceptaciones y rechazos (horas extra, rotaciones, viajes)?\n- ¿Las licencias protegidas están excluidas de las penalizaciones?\n- ¿Se analiza periódicamente la distribución de cada componente por sexo y por nivel?\n\nSi alguna respuesta es 'no', allí hay una oportunidad de mejora concreta."
+    },
+    {
+      "title": "5.5 Transparencia salarial, lectura de la tabla salarial y cultura de cumplimiento",
+      "estimated_minutes": 11,
+      "content_md": "## Transparencia salarial: qué es y qué no es\n\nLa **transparencia salarial** consiste en que las personas trabajadoras conozcan **cómo se determina** la remuneración: la estructura de niveles o bandas, los criterios para ubicar a alguien en una banda, las reglas de los componentes variables y los mecanismos para consultar o pedir revisión. No significa publicar el sueldo de cada persona con su nombre; el respeto a la confidencialidad de los datos personales sigue siendo indispensable.\n\nLa transparencia reduce las brechas porque disminuye la discrecionalidad, permite detectar errores y genera confianza. Cuando nadie conoce los criterios, las diferencias se explican con rumores y las personas que negocian menos, o a las que se les ofrece menos, quedan en desventaja.\n\n## Cómo leer una tabla salarial: ejemplo ficticio\n\n*Ejemplo ficticio — Metalmecánica del Pichincha Cía. Ltda., tabla de bandas salariales (USD mensuales, ficticios).*\n\n| Nivel | Puestos de referencia | Mínimo de banda | Punto medio | Máximo de banda | Personas (H/M) |\n|---|---|---|---|---|---|\n| 1 | Auxiliar de producción; Auxiliar de bodega; Asistente administrativo/a | 800 | 900 | 1.000 | 18 / 14 |\n| 2 | Operador/a de máquina CNC; Asistente de control de calidad; Asistente contable | 1.000 | 1.150 | 1.300 | 22 / 9 |\n| 3 | Técnico/a de mantenimiento; Analista de calidad; Analista de talento humano | 1.300 | 1.500 | 1.700 | 10 / 4 |\n| 4 | Supervisor/a de turno; Jefe/a de bodega | 1.700 | 1.950 | 2.200 | 6 / 1 |\n\n*(Datos ficticios con fines didácticos.)*\n\n### Pasos para interpretar la tabla\n\n1. **Verifique que puestos de igual valor estén en el mismo nivel.** En el nivel 2 conviven el operador/a de CNC y el asistente de control de calidad; eso indica que la valoración los consideró equivalentes.\n2. **Revise la composición por sexo de cada nivel.** Las mujeres disminuyen a medida que sube el nivel (14, 9, 4, 1). Esto sugiere segregación vertical y debe analizarse junto con los procesos de promoción.\n3. **Ubique a las personas dentro de la banda.** Pregunte: dentro del nivel 2, ¿los hombres están cerca del máximo y las mujeres cerca del mínimo? Si así fuera, se necesita conocer el criterio (antigüedad, desempeño, certificaciones).\n4. **Compare con la remuneración total.** Una tabla de básicos equilibrada puede ocultar diferencias en bonos y horas extra (lección 5.4).\n5. **Busque excepciones.** Personas fuera de banda (por encima del máximo o por debajo del mínimo) requieren una justificación documentada.\n\n### Ejemplo de hallazgo ficticio\n\nEn el nivel 2, el promedio de los operadores es USD 1.240 y el de las asistentes de control de calidad, USD 1.060 (datos ficticios). Ambos puestos tienen igual valor. La empresa revisa y encuentra que los operadores ingresaron con un sueldo negociado más alto y que no existe un criterio escrito de ubicación en banda. Medidas razonables: definir criterios de ubicación, revisar las remuneraciones que no se justifican y planificar ajustes.\n\n## Comunicación responsable\n\nUna buena comunicación sobre remuneraciones:\n\n- explica la estructura de bandas y los criterios de ubicación y progresión;\n- informa las reglas de bonos, horas extra y bonificaciones antes de que se apliquen;\n- ofrece un canal para consultas y solicitudes de revisión, con respuesta fundamentada;\n- comunica resultados agregados de los análisis de brecha y las medidas adoptadas;\n- evita represalias contra quien pregunta o pide revisión.\n\nLas jefaturas necesitan preparación para responder preguntas sobre remuneración sin evasivas ni comentarios que reproduzcan estereotipos ('es que ellos tienen familia que mantener').\n\n## El rol del directorio y del representante legal\n\nEl reglamento de la Ley Orgánica para la Igualdad Salarial establece que, en el sector privado, la capacitación anual está dirigida a **todos los trabajadores, a los miembros del directorio y al representante legal**. No es casual: las decisiones que más influyen en la igualdad salarial se toman en esos niveles.\n\n**El directorio** puede:\n- aprobar una política de remuneraciones con criterios objetivos y neutrales;\n- solicitar informes periódicos de brecha salarial y de distribución de componentes variables;\n- asignar presupuesto para corregir diferencias injustificadas;\n- dar seguimiento a las medidas y a los indicadores.\n\n**El representante legal**, como responsable de la gestión de la empresa, debe:\n- asegurar que las políticas se apliquen en la práctica;\n- garantizar que se cumpla la capacitación anual obligatoria; su falta se califica como **infracción grave** (las sanciones específicas están pendientes de validación jurídica);\n- dotar a talento humano de herramientas para valorar puestos y analizar remuneraciones;\n- responder a las alertas con decisiones documentadas.\n\n## Cultura de cumplimiento\n\nCumplir no es solo evitar sanciones. Una **cultura de cumplimiento** en igualdad salarial significa que las decisiones sobre pago se toman con criterios conocidos, se documentan, se revisan y se corrigen cuando no se sostienen. Sus pilares son:\n\n1. **Liderazgo visible**: el directorio y la gerencia hablan del tema y piden resultados.\n2. **Políticas claras**: remuneración, bonos, horas extra, campo y viáticos con reglas escritas.\n3. **Datos y revisión periódica**: análisis de brecha y de componentes, con responsables.\n4. **Formación continua**: la capacitación anual, que puede ser presencial, virtual o híbrida, sincrónica o asincrónica.\n5. **Canales de consulta y mejora**: espacios para preguntar sin temor.\n6. **Rendición de cuentas**: medidas con plazos internos definidos por la propia empresa y seguimiento.\n\nLa igualdad salarial se construye en decisiones cotidianas: cómo se fija un sueldo de ingreso, a quién se ofrece una hora extra, qué se considera 'responsabilidad'. Cada persona, desde su puesto, tiene un papel en esa construcción."
+    }
+  ],
+  "cases": [
+    {
+      "title": "Caso 1: Dos puestos distintos, ¿igual valor? (Planta industrial)",
+      "estimated_minutes": 10,
+      "context": "Metalmecánica del Pichincha Cía. Ltda. (empresa ficticia) opera una planta en el sur de Quito. En el área de producción trabajan doce operadores de prensa, todos hombres; en el laboratorio, cinco asistentes de control dimensional, todas mujeres. Las asistentes miden piezas con instrumentos de precisión, interpretan planos, registran no conformidades y pueden detener un lote si detectan fallas; su error puede provocar la devolución de un pedido completo. Los operadores manejan prensas hidráulicas, cumplen normas de seguridad estrictas y trabajan con ruido y calor. Los operadores ganan un sueldo básico mensual ficticio de USD 1.150 y las asistentes de USD 950. Una de las asistentes, Lucía, presenta una consulta escrita a Talento Humano: pregunta por qué existe esa diferencia si, según ella, su trabajo exige igual o mayor preparación y responsabilidad. La jefa de Talento Humano, Andrea, revisa los archivos y descubre que los sueldos se fijaron hace años, que no existe una valoración de puestos documentada y que la diferencia 'siempre ha sido así'. El gerente de planta le sugiere responder que 'son trabajos distintos y no se pueden comparar'.",
+      "decision_prompt": "¿Qué debería hacer Andrea, como responsable de Talento Humano?",
+      "options": [
+        {
+          "text": "Responder a Lucía que la consulta será analizada, conformar un comité diverso para valorar ambos puestos con factores neutrales (competencias, esfuerzo, responsabilidad y condiciones de trabajo) y presentar los resultados y una propuesta de ajuste a la gerencia.",
+          "consequence": "La valoración ficticia da a ambos puestos un puntaje equivalente. La gerencia aprueba ubicar los dos puestos en el mismo nivel y un plan de ajuste gradual del sueldo de las asistentes. Lucía recibe una respuesta fundamentada y el resto del personal percibe que las consultas se atienden con seriedad.",
+          "feedback": "Es la mejor opción. El principio de igual remuneración por trabajo de igual valor (Convenio 100 de la OIT) exige comparar el valor del trabajo aunque las tareas sean distintas. La afirmación 'no se pueden comparar' solo se sostiene si una valoración objetiva lo demuestra. Documentar el proceso y responder por escrito fortalece la cultura de cumplimiento.",
+          "is_best": true
+        },
+        {
+          "text": "Seguir la sugerencia del gerente y responder que se trata de puestos distintos, por lo que la diferencia salarial es legítima.",
+          "consequence": "Lucía recibe una respuesta sin sustento. El malestar se extiende en el laboratorio, dos asistentes buscan empleo en otra empresa y la diferencia sin justificación objetiva se mantiene, con el riesgo de que la empresa no pueda explicarla ante una revisión.",
+          "feedback": "Que dos puestos tengan tareas distintas no significa que tengan distinto valor. Sin una valoración documentada, la empresa no puede demostrar que la diferencia responde a criterios objetivos y no al sexo de quienes ocupan cada puesto.",
+          "is_best": false
+        },
+        {
+          "text": "Subir de inmediato el sueldo de Lucía a USD 1.150, sin revisar los demás puestos, para cerrar el tema rápidamente.",
+          "consequence": "Lucía queda conforme, pero sus cuatro compañeras, con el mismo puesto, siguen ganando menos. Se genera una nueva diferencia entre personas del mismo puesto y la causa estructural (falta de valoración) permanece.",
+          "feedback": "Corregir solo el caso de quien reclamó crea nuevas inequidades. La igualdad salarial requiere revisar el puesto y aplicar el mismo criterio a todas las personas que lo ocupan.",
+          "is_best": false
+        },
+        {
+          "text": "Pedir a Lucía que retire su consulta escrita y conversarlo de manera informal para evitar que quede un registro.",
+          "consequence": "Lucía se siente presionada y desconfía de Talento Humano. La consulta queda sin respuesta y la empresa pierde la evidencia de que actuó de buena fe; el clima laboral se deteriora.",
+          "feedback": "Desalentar las consultas o evitar dejar registro es contrario a la transparencia y puede percibirse como represalia. Las consultas sobre remuneración deben recibir una respuesta fundamentada.",
+          "is_best": false
+        }
+      ]
+    },
+    {
+      "title": "Caso 2: Horas extra y rotación en campo (Campo petrolero)",
+      "estimated_minutes": 10,
+      "context": "Petroandes Servicios S.A. (empresa ficticia) presta servicios de mantenimiento en un bloque petrolero de la Amazonía, con un régimen de rotación definido por la empresa. En la cuadrilla de instrumentación trabajan siete técnicos y dos técnicas, todos con el mismo puesto, sueldo básico y bonificación de campo. Al revisar la nómina del último semestre, la analista de compensaciones, Gabriela, nota que la remuneración total de las técnicas es en promedio bastante menor que la de sus compañeros (datos ficticios internos). La diferencia proviene casi por completo de las horas extra. Al consultar con el supervisor de la cuadrilla, Marco, este explica que asigna las horas extra 'a quien está más a mano' y que no se las ofrece a las técnicas porque 'el trabajo nocturno en planta de procesos es pesado' y porque 'una de ellas tiene un hijo pequeño en Quito'. Ninguna de las dos técnicas ha rechazado horas extra; simplemente nunca se las ofrecieron. Además, el campamento no tiene un baño cercano a la planta de procesos adecuado para mujeres, lo que Marco menciona como otra razón.",
+      "decision_prompt": "¿Qué debería recomendar Gabriela a la gerencia de operaciones?",
+      "options": [
+        {
+          "text": "Mantener la práctica actual, porque el supervisor conoce mejor la operación y busca proteger a las técnicas.",
+          "consequence": "Las técnicas siguen recibiendo menos remuneración total por el mismo puesto. Una de ellas solicita traslado a otra empresa. La diferencia se profundiza cada mes y la empresa no puede justificarla con un criterio objetivo.",
+          "feedback": "La intención 'protectora' basada en estereotipos (que el trabajo nocturno es demasiado pesado para mujeres, o que una madre no querrá horas extra) es una forma de discriminación. Las personas deben decidir por sí mismas si aceptan horas extra ofrecidas en igualdad de condiciones.",
+          "is_best": false
+        },
+        {
+          "text": "Establecer una lista de disponibilidad voluntaria y un sistema de rotación transparente para ofrecer horas extra a todo el equipo, registrar ofrecimientos y respuestas, adecuar las instalaciones sanitarias y capacitar al supervisor en criterios no discriminatorios.",
+          "consequence": "Las técnicas se inscriben en la lista; una acepta horas extra con frecuencia y la otra lo hace en los ciclos que le resultan compatibles con sus responsabilidades familiares. La brecha en remuneración total se reduce y la empresa cuenta con registros que demuestran un trato igualitario.",
+          "feedback": "Es la mejor opción. Ataca la causa (asignación discrecional y sesgada) y no solo el síntoma. Adecuar las instalaciones elimina una barrera material, y el registro de ofrecimientos permite verificar la igualdad de acceso. Respeta además la autonomía de quienes tienen responsabilidades familiares (Convenio 156 de la OIT).",
+          "is_best": true
+        },
+        {
+          "text": "Pagar a las técnicas un bono compensatorio equivalente a las horas extra que no trabajaron, sin cambiar la forma de asignarlas.",
+          "consequence": "La diferencia económica se reduce temporalmente, pero el personal masculino considera injusto el bono, el supervisor sigue asignando con el mismo criterio y las técnicas continúan excluidas de experiencias de trabajo en planta de procesos.",
+          "feedback": "Compensar sin corregir el criterio de asignación crea un pago sin fundamento objetivo y mantiene la exclusión. La solución debe garantizar igualdad de acceso a las oportunidades, no solo igualar cifras.",
+          "is_best": false
+        }
+      ]
+    },
+    {
+      "title": "Caso 3: El informe de brecha llega al directorio (Planta industrial y campo)",
+      "estimated_minutes": 10,
+      "context": "Andina Energía y Montajes S.A. (empresa ficticia) tiene una planta de fabricación de estructuras en Guayaquil y personal en dos campos petroleros. Por primera vez, Talento Humano presenta al directorio un análisis interno de remuneraciones. Los resultados, ficticios, muestran: una brecha bruta importante, explicada en buena parte porque casi no hay mujeres en supervisión; una brecha ajustada pequeña en sueldos básicos; y una diferencia mayor en la bonificación de campo, que se paga a puestos técnicos pero no al personal de enfermería ni de logística de campamento, mayoritariamente femenino, que trabaja en el mismo lugar y bajo el mismo régimen de rotación. Además, el informe señala que el 40 % del personal (dato ficticio) no completó la capacitación anual sobre igualdad salarial del año. Un miembro del directorio, Esteban, propone 'tomar nota' del informe y revisarlo el próximo año, porque 'la brecha ajustada es pequeña y la empresa cumple la ley'. El representante legal, Rodrigo, debe proponer una respuesta.",
+      "decision_prompt": "¿Qué debería proponer el representante legal al directorio?",
+      "options": [
+        {
+          "text": "Aceptar la propuesta de Esteban: la brecha ajustada es pequeña y basta con revisar el tema el próximo año.",
+          "consequence": "Las diferencias en la bonificación de campo y la falta de mujeres en supervisión se mantienen. La capacitación incompleta continúa, lo que expone a la empresa a una infracción grave. El personal de campamento percibe que su trabajo vale menos.",
+          "feedback": "Una brecha ajustada pequeña en el básico no significa que no haya problemas: el informe muestra una inequidad clara en un componente variable y una barrera de promoción. Además, la falta de capacitación se califica como infracción grave; postergar la respuesta no es una opción responsable.",
+          "is_best": false
+        },
+        {
+          "text": "Pedir que Talento Humano elimine del informe los datos de bonificación de campo, porque generan controversia, y aprobar solo un plan de capacitación.",
+          "consequence": "El directorio pierde información relevante para decidir. La inequidad en la bonificación sigue sin atención y, si sale a la luz, la empresa queda en una posición de falta de transparencia y buena fe.",
+          "feedback": "Ocultar hallazgos contradice la transparencia y la cultura de cumplimiento. El rol del directorio es recibir información completa y decidir con base en ella.",
+          "is_best": false
+        },
+        {
+          "text": "Proponer un plan con responsables y plazos internos: redefinir la bonificación de campo según la condición de trabajo y no el título del puesto, revisar los procesos de promoción a supervisión, completar la capacitación anual obligatoria del personal pendiente y presentar avances periódicos al directorio.",
+          "consequence": "El directorio aprueba el plan y asigna presupuesto. La bonificación de campo se extiende al personal que trabaja bajo las mismas condiciones, se abre un programa de formación para supervisión con participación equilibrada y la capacitación se completa. El directorio recibe un seguimiento periódico de indicadores.",
+          "feedback": "Es la mejor opción. Integra los hallazgos del informe con decisiones concretas, aplica criterios objetivos a los componentes variables, atiende la segregación vertical y asegura el cumplimiento de la capacitación anual obligatoria, cuya omisión es infracción grave. Muestra el liderazgo que se espera del representante legal y del directorio.",
+          "is_best": true
+        }
+      ]
+    }
+  ],
+  "reflection": {
+    "title": "Actividad de reflexión: valore su propio puesto",
+    "estimated_minutes": 15,
+    "prompt": "Elija su propio puesto (o, si supervisa personas o integra el directorio, un puesto de su área o empresa) y otro puesto de la misma organización con distinta composición por sexo. Para cada uno, describa brevemente lo que exige en los cuatro factores neutrales: competencias, esfuerzo (físico, mental y emocional), responsabilidad y condiciones de trabajo. Luego responda: ¿considera que ambos puestos tienen un valor similar o distinto? ¿Qué componentes de la remuneración (bonos, horas extra, bonificaciones de campo, viáticos, encargos) podrían estar asignándose de forma desigual en su entorno? Proponga una acción concreta y realista que usted podría impulsar o apoyar desde su rol.",
+    "guidance": "Una buena respuesta: (1) describe tareas reales de ambos puestos, sin referirse a las personas que los ocupan; (2) considera también el esfuerzo mental y emocional y las habilidades de coordinación o atención, no solo la fuerza física o los títulos; (3) distingue entre una diferencia justificada por criterios objetivos y una que se explica por costumbre o estereotipos; (4) evita incluir sueldos o datos personales identificables de compañeras o compañeros; (5) propone una acción concreta acorde con su rol (por ejemplo, solicitar criterios escritos para asignar horas extra, proponer actualizar descripciones de puesto, o pedir al directorio un informe de distribución de bonos). No se califica con nota; se registra la entrega."
+  },
+  "summary_md": "## Resumen del módulo 5\n\n**Igual remuneración por trabajo de igual valor.** El Convenio 100 de la OIT amplía la igualdad salarial más allá del 'mismo puesto': dos trabajos distintos que tienen igual valor deben recibir igual remuneración, salvo que una diferencia se justifique con criterios objetivos y no relacionados con el sexo. En Ecuador, este principio se enmarca en la Constitución, el Código del Trabajo y la Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres, cuyo reglamento (Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo MTDH-2026-049) permite incluir temas de trabajo de igual valor en la capacitación anual obligatoria.\n\n**La remuneración es más que el básico.** Incluye bonos, horas extra, bonificaciones de campo o de rotación, beneficios en especie y asignaciones por encargo. Las brechas suelen esconderse en los componentes más discrecionales.\n\n**Brecha bruta y brecha ajustada.** La brecha bruta compara promedios generales y revela, entre otras cosas, segregación ocupacional; la ajustada compara personas en situación similar y señala diferencias más difíciles de justificar. Ambas son indicadores que deben investigarse, no veredictos. Calcular con promedio y mediana, y por remuneración total, ofrece una imagen más completa.\n\n**Valoración de puestos con factores neutrales.** Competencias, esfuerzo, responsabilidad y condiciones de trabajo permiten comparar puestos distintos con la misma regla. Los sesgos más comunes son sobrevalorar la fuerza física, invisibilizar habilidades de coordinación y cuidado, y confundir el puesto con la persona o con su título.\n\n**Asignación de componentes variables.** Metas escritas, listas de disponibilidad para horas extra, bonificaciones definidas por la condición de trabajo, viáticos por destino y encargos formalizados reducen la discrecionalidad. Las licencias protegidas no deben penalizar bonos.\n\n**Transparencia y lectura de la tabla salarial.** Transparencia es conocer cómo se fija la remuneración, no exponer sueldos individuales. Al leer una tabla, verifique que puestos de igual valor estén en el mismo nivel, la composición por sexo de cada nivel, la ubicación dentro de la banda y las excepciones.\n\n**Cultura de cumplimiento.** El directorio y el representante legal, destinatarios obligatorios de la capacitación, aprueban políticas, piden informes, asignan recursos y garantizan la capacitación anual, cuya falta se califica como infracción grave. La igualdad salarial se construye en decisiones cotidianas y documentadas.",
+  "glossary": [
+    {
+      "term": "Trabajo de igual valor",
+      "definition": "Trabajo que, aunque tenga tareas o denominación distintas, exige un nivel equivalente de competencias, esfuerzo y responsabilidad y se realiza en condiciones de trabajo comparables, según una valoración objetiva."
+    },
+    {
+      "term": "Remuneración total",
+      "definition": "Conjunto de pagos y beneficios que una persona recibe por causa del empleo: sueldo básico, bonos, horas extra, bonificaciones, beneficios en especie y otras asignaciones."
+    },
+    {
+      "term": "Brecha salarial bruta",
+      "definition": "Diferencia porcentual entre la remuneración promedio (o mediana) de hombres y mujeres de una organización, sin ajustar por puesto, antigüedad ni jornada."
+    },
+    {
+      "term": "Brecha salarial ajustada",
+      "definition": "Diferencia de remuneración entre mujeres y hombres que persiste al comparar personas con características similares (mismo nivel de valoración, antigüedad, jornada)."
+    },
+    {
+      "term": "Segregación ocupacional",
+      "definition": "Concentración de mujeres y hombres en ocupaciones distintas (segregación horizontal) o en niveles jerárquicos distintos (segregación vertical)."
+    },
+    {
+      "term": "Valoración de puestos",
+      "definition": "Proceso sistemático que analiza el contenido de los puestos, no a sus ocupantes, para determinar su valor relativo y agruparlos en niveles."
+    },
+    {
+      "term": "Factores neutrales de valoración",
+      "definition": "Criterios aplicados por igual a todos los puestos (competencias, esfuerzo, responsabilidad y condiciones de trabajo) definidos de forma que no favorezcan características asociadas a un solo sexo."
+    },
+    {
+      "term": "Discriminación indirecta",
+      "definition": "Situación en que una regla o práctica aparentemente neutral produce un resultado desfavorable para un grupo sin estar justificada por una necesidad real y proporcionada."
+    },
+    {
+      "term": "Banda salarial",
+      "definition": "Rango de remuneración, con un mínimo, un punto medio y un máximo, asignado a un nivel de la estructura salarial de la empresa."
+    },
+    {
+      "term": "Transparencia salarial",
+      "definition": "Práctica de dar a conocer la estructura salarial, los criterios de ubicación y progresión y las reglas de los componentes variables, respetando la confidencialidad de los datos individuales."
+    },
+    {
+      "term": "Encargo de funciones",
+      "definition": "Asignación temporal y formal a una persona de las funciones de otro puesto, generalmente superior, que puede conllevar una asignación adicional según la política de la empresa."
+    },
+    {
+      "term": "Cultura de cumplimiento",
+      "definition": "Conjunto de valores, políticas y prácticas mediante el cual una organización toma decisiones con criterios conocidos, las documenta, las revisa y corrige lo que no se sostiene."
+    }
+  ],
+  "references": [
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 100 sobre igualdad de remuneración.",
+      "status": "verificado",
+      "note": "Fundamento del principio de igual remuneración por trabajo de igual valor y de la definición amplia de remuneración."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 111 sobre la discriminación (empleo y ocupación).",
+      "status": "verificado",
+      "note": "Marco de no discriminación en el empleo y la ocupación, aplicable a la asignación de oportunidades y componentes de la remuneración."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 156 sobre los trabajadores con responsabilidades familiares.",
+      "status": "verificado",
+      "note": "Relevante para analizar prácticas de horas extra, disponibilidad y rotación que afectan a personas con responsabilidades de cuidado."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 190 sobre la violencia y el acoso.",
+      "status": "verificado",
+      "note": "Marco complementario para entornos de trabajo libres de violencia y represalias, incluido frente a consultas sobre remuneración."
+    },
+    {
+      "citation": "Constitución de la República del Ecuador.",
+      "status": "verificado",
+      "note": "Citada de forma general: principio de igualdad y no discriminación."
+    },
+    {
+      "citation": "Código del Trabajo del Ecuador.",
+      "status": "verificado",
+      "note": "Citado de forma general: regulación de la relación laboral, la remuneración y las horas suplementarias y extraordinarias."
+    },
+    {
+      "citation": "Acuerdo Ministerial MDT-2025-006, Reglamento para operativizar las obligaciones de la Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres.",
+      "status": "verificado",
+      "note": "Norma base de la capacitación anual, continua y obligatoria; permite incluir otros temas sobre trabajo de igual valor."
+    },
+    {
+      "citation": "Acuerdo Ministerial MTDH-2026-049, reforma al Acuerdo Ministerial MDT-2025-006 (Registro Oficial No. 429).",
+      "status": "verificado",
+      "note": "Reforma el art. 3 (temas obligatorios a) a d)), vigente desde su suscripción el 30 de noviembre de 2026; deroga el Acuerdo MDT-2025-185."
+    },
+    {
+      "citation": "Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres.",
+      "status": "pendiente_validacion",
+      "note": "Citada de forma general; las obligaciones específicas aplicables a cada empresa deben validarse con el área jurídica."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Guías sobre igualdad salarial y evaluación de puestos de trabajo sin discriminación por razón de género.",
+      "status": "pendiente_validacion",
+      "note": "Referencia metodológica para los factores neutrales de valoración; validar título, edición y año antes de su publicación."
+    }
+  ],
+  "video_script": "GUION DE VIDEO — Módulo 5: Igualdad salarial y trabajo de igual valor (duración estimada: 6 minutos)\n\n[ESCENA 1 — 0:00-0:40]\nPANTALLA: Logo de HIGIASA ACADEMY. Título del módulo sobre fondo de una planta industrial y un campo petrolero (imágenes genéricas).\nNARRACIÓN: \"Bienvenida, bienvenido al módulo 5. Hoy hablaremos de una pregunta sencilla y a la vez exigente: ¿cómo sabemos si dos trabajos distintos valen lo mismo? Y si valen lo mismo, ¿por qué a veces se pagan diferente?\"\n\n[ESCENA 2 — 0:40-1:40]\nPANTALLA: Texto animado: \"Mismo trabajo\" se transforma en \"Trabajo de igual valor\". Iconos del Convenio 100 de la OIT y del marco ecuatoriano (Constitución, Código del Trabajo, Ley Orgánica para la Igualdad Salarial, Acuerdo MDT-2025-006 reformado por el MTDH-2026-049).\nNARRACIÓN: \"El Convenio 100 de la OIT establece la igual remuneración por trabajo de igual valor. No basta con pagar igual a dos personas con el mismo cargo: también deben compararse puestos diferentes que exigen competencias, esfuerzo y responsabilidad equivalentes. En Ecuador, este principio se enmarca en la Constitución, el Código del Trabajo y la Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres, cuyo reglamento permite incluir estos temas en la capacitación anual obligatoria.\"\n\n[ESCENA 3 — 1:40-2:40]\nPANTALLA: Gráfico de barras con datos rotulados 'EJEMPLO FICTICIO'. Primero, promedio general de hombres y mujeres; luego, desagregado por niveles.\nNARRACIÓN: \"La brecha salarial bruta compara promedios generales. La brecha ajustada compara personas en situaciones similares. En este ejemplo ficticio, la mayor parte de la brecha se explica porque pocas mujeres llegan a los niveles altos, pero en un nivel intermedio persiste una diferencia entre puestos de igual valor. Ese es el punto que hay que investigar. Recuerde: la brecha es un indicador, no un veredicto.\"\n\n[ESCENA 4 — 2:40-3:50]\nPANTALLA: Dos tarjetas: 'Operador/a de montacargas' y 'Asistente de control de calidad'. Aparecen los cuatro factores con puntuaciones ficticias que suman 14 en ambos casos.\nNARRACIÓN: \"Para comparar, usamos cuatro factores neutrales: competencias, esfuerzo, responsabilidad y condiciones de trabajo. Cuidado con los sesgos: el esfuerzo no es solo físico; también es mental y emocional. Y la responsabilidad no es solo supervisar personas: también es liberar un lote que llegará a miles de consumidores. En este ejemplo, ambos puestos obtienen el mismo puntaje.\"\n\n[ESCENA 5 — 3:50-4:50]\nPANTALLA: Tabla de remuneración total de dos personas con el mismo puesto en un campo petrolero (datos ficticios). Se resaltan horas extra y bono por metas.\nNARRACIÓN: \"La remuneración es más que el sueldo básico. En este ejemplo ficticio, el básico y la bonificación de campo son iguales, pero las horas extra y el bono no. ¿Se ofrecieron por igual? ¿Una licencia redujo indebidamente un bono? Las brechas suelen esconderse en los componentes variables. Listas de disponibilidad, metas escritas y bonificaciones definidas por la condición de trabajo ayudan a evitarlas.\"\n\n[ESCENA 6 — 4:50-5:30]\nPANTALLA: Tabla de bandas salariales ficticia; se resaltan la columna de composición por sexo y la ubicación dentro de la banda.\nNARRACIÓN: \"Al leer la tabla salarial, verifique que los puestos de igual valor estén en el mismo nivel, observe cuántas mujeres y hombres hay en cada nivel y dónde se ubican dentro de la banda. La transparencia salarial consiste en conocer los criterios, no en exponer los sueldos de cada persona.\"\n\n[ESCENA 7 — 5:30-6:10]\nPANTALLA: Iconos de directorio, representante legal y equipo de trabajo. Texto: 'Capacitación anual obligatoria — su falta es infracción grave'.\nNARRACIÓN: \"El directorio y el representante legal también son destinatarios de esta capacitación, porque allí se aprueban las políticas y los recursos. Su tarea es pedir informes, decidir con base en datos y asegurar el cumplimiento, incluida la capacitación anual, cuya falta se califica como infracción grave. La igualdad salarial se construye en decisiones cotidianas. Continúe ahora con las lecciones, los casos prácticos y la evaluación.\"\nPANTALLA FINAL: Logo de HIGIASA ACADEMY.",
+  "questions": [
+    {
+      "statement": "¿Qué establece el principio de igual remuneración por trabajo de igual valor?",
+      "options": [
+        "Que solo deben ganar lo mismo quienes ocupan exactamente el mismo cargo",
+        "Que todas las personas de la empresa deben recibir el mismo sueldo",
+        "Que trabajos distintos de igual valor deben recibir igual remuneración",
+        "Que la remuneración depende únicamente de la antigüedad de cada persona"
+      ],
+      "correct_index": 2,
+      "justification": "El Convenio 100 de la OIT extiende la igualdad de remuneración a trabajos de contenido distinto pero de igual valor. No exige sueldos idénticos para todos ni se limita al mismo cargo, y la antigüedad es solo uno de los criterios objetivos posibles.",
+      "topic": "Principio de igual valor",
+      "difficulty": "baja",
+      "legal_source": "Convenio 100 de la OIT"
+    },
+    {
+      "statement": "¿Qué instrumento internacional de la OIT se refiere específicamente a la igualdad de remuneración?",
+      "options": [
+        "Convenio 100",
+        "Convenio 156",
+        "Convenio 190",
+        "Convenio 111"
+      ],
+      "correct_index": 0,
+      "justification": "El Convenio 100 trata la igualdad de remuneración. El 111 aborda la discriminación en el empleo y la ocupación, el 156 a trabajadores con responsabilidades familiares y el 190 la violencia y el acoso.",
+      "topic": "Marco internacional",
+      "difficulty": "baja",
+      "legal_source": "Convenio 100 de la OIT"
+    },
+    {
+      "statement": "Según el enfoque del Convenio 100, ¿qué debe considerarse al comparar la remuneración?",
+      "options": [
+        "Solo el sueldo básico registrado en la tabla salarial",
+        "Solo los pagos en dinero, excluyendo los beneficios en especie",
+        "Solo los pagos fijos, excluyendo bonos y horas extra",
+        "El sueldo básico y cualquier otro pago o beneficio por causa del empleo"
+      ],
+      "correct_index": 3,
+      "justification": "El concepto de remuneración del Convenio 100 es amplio: incluye el salario ordinario y cualquier otro emolumento pagado directa o indirectamente, en dinero o en especie. Limitarse al básico o a pagos fijos oculta brechas en los componentes variables.",
+      "topic": "Concepto de remuneración",
+      "difficulty": "media",
+      "legal_source": "Convenio 100 de la OIT"
+    },
+    {
+      "statement": "En el reglamento de la Ley Orgánica para la Igualdad Salarial, ¿cómo se ubica un módulo sobre trabajo de igual valor?",
+      "options": [
+        "Reemplaza al tema obligatorio de igualdad de género",
+        "Es un tema adicional que el empleador puede incluir según sus necesidades",
+        "Es el único tema obligatorio para el directorio",
+        "Solo puede impartirse de forma presencial y sincrónica"
+      ],
+      "correct_index": 1,
+      "justification": "El Acuerdo MDT-2025-006, reformado por el MTDH-2026-049, fija cuatro temas obligatorios (literales a) a d)) y permite agregar otros temas sobre trabajo de igual valor según las necesidades del empleador. No reemplaza los obligatorios y la modalidad puede ser presencial, virtual o híbrida.",
+      "topic": "Marco reglamentario",
+      "difficulty": "media",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006 reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "¿Quiénes son destinatarios de la capacitación anual obligatoria en el sector privado?",
+      "options": [
+        "Todos los trabajadores, los miembros del directorio y el representante legal",
+        "Solo el personal de Talento Humano y las jefaturas",
+        "Solo las trabajadoras y quienes supervisan personal femenino",
+        "Solo el representante legal y los miembros del directorio"
+      ],
+      "correct_index": 0,
+      "justification": "El reglamento reformado establece que, en el sector privado, la capacitación se dirige a todos los trabajadores, a los miembros del directorio y al representante legal.",
+      "topic": "Destinatarios",
+      "difficulty": "baja",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006 reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "¿Cómo se califica la falta de la capacitación anual obligatoria?",
+      "options": [
+        "Como una recomendación sin consecuencias",
+        "Como una falta leve que solo genera un llamado de atención",
+        "Como un asunto interno que no tiene calificación legal",
+        "Como una infracción grave"
+      ],
+      "correct_index": 3,
+      "justification": "La normativa reglamentaria califica la falta de capacitación como infracción grave. Las sanciones específicas están pendientes de validación jurídica.",
+      "topic": "Cumplimiento",
+      "difficulty": "baja",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006 reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "¿Qué diferencia a la brecha salarial bruta de la brecha salarial ajustada?",
+      "options": [
+        "La bruta compara promedios generales; la ajustada compara personas en situación similar",
+        "La bruta incluye bonos; la ajustada solo incluye el sueldo básico",
+        "La bruta se calcula con la mediana; la ajustada, con el promedio",
+        "La bruta es obligatoria; la ajustada es solo para empresas grandes"
+      ],
+      "correct_index": 0,
+      "justification": "La brecha bruta compara el promedio o la mediana de todas las mujeres y todos los hombres; la ajustada controla factores como el nivel de valoración, la antigüedad o la jornada. La diferencia no está en los componentes incluidos ni en la medida de tendencia central.",
+      "topic": "Brecha salarial",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "Ejemplo ficticio: los hombres de una empresa ganan en promedio USD 1.250 y las mujeres USD 1.000. ¿Cuál es la brecha bruta calculada sobre el promedio masculino?",
+      "options": [
+        "25 %",
+        "12,5 %",
+        "20 %",
+        "15 %"
+      ],
+      "correct_index": 2,
+      "justification": "(1.250 − 1.000) ÷ 1.250 × 100 = 20 %. El 25 % resultaría de dividir entre el promedio femenino, que no es la fórmula usada en el módulo.",
+      "topic": "Cálculo de brecha",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "Ejemplo ficticio: una empresa tiene brecha bruta alta, pero dentro de cada nivel de valoración la brecha es casi nula. ¿Qué es lo más probable?",
+      "options": [
+        "Las mujeres se concentran en niveles de menor valoración (segregación vertical)",
+        "La empresa no tiene ningún problema de igualdad que atender",
+        "Se cometió necesariamente un error de cálculo en la brecha bruta",
+        "A las mujeres se les paga menos dentro de cada nivel"
+      ],
+      "correct_index": 0,
+      "justification": "Si la brecha desaparece dentro de cada nivel, la diferencia general se explica por la distribución de mujeres y hombres entre niveles. Es un problema de igualdad de oportunidades (promoción, acceso) que también requiere atención.",
+      "topic": "Interpretación de brecha",
+      "difficulty": "alta",
+      "legal_source": null
+    },
+    {
+      "statement": "¿Por qué se recomienda calcular también la mediana además del promedio?",
+      "options": [
+        "Porque la mediana siempre muestra una brecha menor",
+        "Porque la mediana es la única medida aceptada por la normativa",
+        "Porque la mediana es menos sensible a valores extremos",
+        "Porque la mediana permite identificar el sueldo de cada persona"
+      ],
+      "correct_index": 2,
+      "justification": "El promedio puede distorsionarse por unas pocas remuneraciones muy altas o muy bajas; la mediana es más estable. No necesariamente muestra una brecha menor ni identifica sueldos individuales.",
+      "topic": "Medidas estadísticas",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "¿Cuáles son los cuatro factores de referencia para una valoración de puestos neutral al género?",
+      "options": [
+        "Antigüedad, título académico, edad y desempeño",
+        "Fuerza física, horario, ubicación y jerarquía",
+        "Mercado, negociación, presupuesto y antigüedad",
+        "Competencias, esfuerzo, responsabilidad y condiciones de trabajo"
+      ],
+      "correct_index": 3,
+      "justification": "La valoración analítica neutral usa competencias, esfuerzo, responsabilidad y condiciones de trabajo. Las otras opciones mezclan características de la persona o factores externos que no describen el valor del puesto.",
+      "topic": "Valoración de puestos",
+      "difficulty": "baja",
+      "legal_source": null
+    },
+    {
+      "statement": "Un sistema de valoración asigna mucho peso al esfuerzo físico y no incluye el esfuerzo mental ni el emocional. ¿Qué efecto puede tener?",
+      "options": [
+        "Ninguno, porque el esfuerzo físico es el único medible",
+        "Subvalorar puestos con alta exigencia mental o emocional, a menudo ocupados por mujeres",
+        "Sobrevalorar los puestos administrativos frente a los operativos",
+        "Mejorar la neutralidad, porque el esfuerzo físico es objetivo"
+      ],
+      "correct_index": 1,
+      "justification": "Omitir el esfuerzo mental y emocional es un sesgo clásico: favorece puestos tradicionalmente masculinos y subvalora otros con exigencias igualmente reales, como la concentración sostenida o la atención a personas.",
+      "topic": "Sesgos en valoración",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "En un proceso de valoración de puestos, ¿qué se debe valorar?",
+      "options": [
+        "El desempeño de la persona que ocupa el puesto",
+        "La denominación o el título del cargo",
+        "El sueldo que el puesto tiene actualmente",
+        "El contenido del puesto según una descripción actualizada"
+      ],
+      "correct_index": 3,
+      "justification": "Se valora el puesto, no a la persona ni su título. Partir del sueldo actual reproduciría las diferencias existentes en lugar de evaluarlas.",
+      "topic": "Valoración de puestos",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "Ejemplo ficticio: dos puestos obtienen el mismo puntaje en una valoración neutral, pero uno de ellos tiene un sueldo básico mayor. ¿Qué corresponde?",
+      "options": [
+        "Que la empresa justifique la diferencia con un criterio objetivo o la corrija",
+        "Mantener la diferencia, porque los puestos tienen tareas distintas",
+        "Reducir el sueldo del puesto mejor pagado de forma inmediata",
+        "Repetir la valoración hasta que los puntajes sean distintos"
+      ],
+      "correct_index": 0,
+      "justification": "Igual puntaje indica igual valor. La diferencia de pago solo se sostiene si existe un criterio objetivo, documentado y no relacionado con el sexo; de lo contrario, debe corregirse, normalmente elevando la remuneración menor y no reduciendo la otra.",
+      "topic": "Igual valor",
+      "difficulty": "alta",
+      "legal_source": "Convenio 100 de la OIT"
+    },
+    {
+      "statement": "Un supervisor no ofrece horas extra a una técnica porque 'tiene un hijo pequeño y no le va a interesar'. ¿Cómo se califica esta práctica?",
+      "options": [
+        "Es una medida de protección adecuada",
+        "Es un trato basado en estereotipos que limita su acceso a remuneración",
+        "Es aceptable si el supervisor tiene buena intención",
+        "Es correcta porque las horas extra son voluntarias"
+      ],
+      "correct_index": 1,
+      "justification": "Excluir a una persona sin preguntarle, por suposiciones sobre sus responsabilidades familiares, es un trato discriminatorio basado en estereotipos. Que las horas extra sean voluntarias significa que la persona decide, no que se le niegue la oportunidad. Se relaciona con los Convenios 111 y 156 de la OIT.",
+      "topic": "Horas extra y sesgos",
+      "difficulty": "media",
+      "legal_source": "Convenios 111 y 156 de la OIT"
+    },
+    {
+      "statement": "Ejemplo ficticio: en un campamento petrolero, la bonificación de campo se paga a técnicos, pero no al personal de enfermería que trabaja en el mismo lugar y bajo el mismo régimen de rotación. ¿Qué buena práctica corrige mejor esta situación?",
+      "options": [
+        "Eliminar la bonificación de campo para todo el personal",
+        "Definir la bonificación según la condición de trabajo y no según el título del puesto",
+        "Pagar a enfermería un bono distinto con otro nombre",
+        "Mantener la regla, porque enfermería no es un puesto técnico"
+      ],
+      "correct_index": 1,
+      "justification": "Si la bonificación compensa una condición de trabajo (lugar remoto, aislamiento, rotación), debe pagarse a quienes la viven, sin importar el título del cargo. Cambiar el nombre del pago no corrige el criterio, y eliminarla no atiende la inequidad.",
+      "topic": "Beneficios de campo",
+      "difficulty": "alta",
+      "legal_source": null
+    },
+    {
+      "statement": "Una política de bonos reduce el bono anual de las personas que tomaron licencia por maternidad o paternidad, como si fueran faltas injustificadas. ¿Qué se debe hacer?",
+      "options": [
+        "Mantenerla, porque esas personas trabajaron menos días",
+        "Aplicarla solo a la licencia por paternidad",
+        "Revisarla para que las licencias protegidas no se penalicen",
+        "Sustituir el bono por un aumento general"
+      ],
+      "correct_index": 2,
+      "justification": "Penalizar licencias protegidas como si fueran ausencias injustificadas genera discriminación indirecta, especialmente contra mujeres. Los criterios de prorrateo deben excluirlas de las penalizaciones; el tratamiento específico debe validarse con el área legal.",
+      "topic": "Bonos y licencias",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "¿Qué significa transparencia salarial en el contexto de este módulo?",
+      "options": [
+        "Publicar la nómina completa con el nombre y sueldo de cada persona",
+        "Permitir que cada jefatura fije sueldos según su criterio",
+        "Dar a conocer la estructura salarial, los criterios de ubicación y las reglas de pago",
+        "Informar sobre remuneraciones solo a los miembros del directorio"
+      ],
+      "correct_index": 2,
+      "justification": "La transparencia consiste en conocer cómo se determina la remuneración, respetando la confidencialidad de los datos individuales. No implica exponer sueldos con nombre ni limitar la información al directorio.",
+      "topic": "Transparencia salarial",
+      "difficulty": "baja",
+      "legal_source": null
+    },
+    {
+      "statement": "Al revisar una tabla de bandas salariales ficticia, observa que en un mismo nivel los hombres se ubican cerca del máximo y las mujeres cerca del mínimo. ¿Cuál es el paso más adecuado?",
+      "options": [
+        "Concluir que la tabla es neutral porque todos están dentro de la banda",
+        "Mover a todas las personas al punto medio sin análisis",
+        "Eliminar las bandas para evitar comparaciones",
+        "Verificar qué criterio explica la ubicación y corregir lo que no se justifique"
+      ],
+      "correct_index": 3,
+      "justification": "Estar dentro de la banda no garantiza equidad. Hay que conocer el criterio de ubicación (antigüedad, desempeño, certificaciones) y corregir diferencias sin justificación objetiva. Mover a todos sin análisis o eliminar bandas no atiende la causa.",
+      "topic": "Lectura de tabla salarial",
+      "difficulty": "alta",
+      "legal_source": null
+    },
+    {
+      "statement": "Ante un informe que muestra inequidades en un componente variable y capacitación incompleta, ¿qué conducta refleja mejor el rol del directorio y del representante legal?",
+      "options": [
+        "Tomar nota y revisar el tema el año siguiente",
+        "Aprobar un plan con responsables y seguimiento, y asegurar la capacitación pendiente",
+        "Retirar del informe los datos que generan controversia",
+        "Delegar todo a Talento Humano sin pedir informes posteriores"
+      ],
+      "correct_index": 1,
+      "justification": "El directorio y el representante legal deben decidir con base en información completa, asignar recursos, dar seguimiento y garantizar la capacitación anual obligatoria, cuya falta se califica como infracción grave. Postergar, ocultar o delegar sin seguimiento contradice una cultura de cumplimiento.",
+      "topic": "Rol del directorio",
+      "difficulty": "alta",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006 reformado por el Acuerdo Ministerial MTDH-2026-049"
+    }
+  ]
+}

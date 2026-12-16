@@ -1,0 +1,515 @@
+{
+  "code": "M4",
+  "position": 4,
+  "title": "Igualdad de oportunidades, inclusión y conciliación laboral y familiar",
+  "topic_code": "d",
+  "description": "Este módulo desarrolla el tema obligatorio d) del artículo 3 reformado del Acuerdo Ministerial MDT-2025-006. Ofrece herramientas para garantizar igualdad de oportunidades en el reclutamiento, la promoción y la capacitación; para incluir a personas con discapacidad y a una plantilla diversa, y para conciliar el trabajo con las responsabilidades familiares en operaciones con turnos rotativos y campamentos.",
+  "objectives": [
+    "Al finalizar, la persona participante podrá diseñar requisitos de puesto, avisos y entrevistas libres de sesgos, basados en las tareas reales del cargo.",
+    "Al finalizar, la persona participante podrá identificar fenómenos como la segregación horizontal y vertical, el techo de cristal y la penalización por cuidado en los procesos de promoción y capacitación.",
+    "Al finalizar, la persona participante podrá proponer ajustes razonables y medidas de accesibilidad para personas con discapacidad en entornos industriales.",
+    "Al finalizar, la persona participante podrá explicar los principios del Convenio 156 de la OIT y la diferencia entre conciliación y corresponsabilidad.",
+    "Al finalizar, la persona participante podrá seleccionar medidas organizacionales de conciliación aplicables a turnos rotativos y campamentos petroleros."
+  ],
+  "minutes_plan": {
+    "lectura": 50,
+    "casos": 30,
+    "actividades": 15,
+    "evaluacion": 25
+  },
+  "instructional_rationale": "Las cuatro lecciones suman alrededor de 3.800 palabras con tablas comparativas y ejemplos aplicados. A 150 a 180 palabras por minuto, una lectura lineal tomaría entre 21 y 25 minutos; se asignan 50 minutos porque se espera una lectura de estudio, con pausas para contrastar los ejemplos con los procesos de selección, capacitación y planificación de turnos de la propia empresa, lo que aproximadamente duplica el tiempo de lectura simple. Los tres casos prácticos se planifican a 10 minutos cada uno (30 en total) para leer el contexto, analizar tres alternativas y revisar las consecuencias y la retroalimentación. La actividad de reflexión dispone de 15 minutos para elaborar una propuesta concreta aplicada al área de trabajo. La evaluación de 20 preguntas recibe 25 minutos, algo más de un minuto por pregunta, considerando que varias plantean situaciones de análisis. El total suma exactamente 120 minutos.",
+  "lessons": [
+    {
+      "title": "4.1 Igualdad de oportunidades en el reclutamiento y la selección",
+      "estimated_minutes": 13,
+      "content_md": "## La igualdad empieza antes del primer día de trabajo\n\nMuchas desigualdades que luego se observan en una empresa, como áreas sin mujeres, jefaturas homogéneas o brechas salariales, se originan en la puerta de entrada. Si el proceso de reclutamiento filtra a ciertos grupos desde el inicio, ningún programa posterior podrá corregir del todo esa desventaja.\n\nLa **igualdad de oportunidades** significa que todas las personas que cumplen los requisitos reales de un puesto tengan las mismas posibilidades de acceder a él, ser evaluadas con los mismos criterios y ser elegidas por su mérito. El **Convenio 111 de la OIT** incluye expresamente el acceso al empleo dentro de los ámbitos donde debe garantizarse la igualdad de oportunidades y de trato, y la **Constitución de la República del Ecuador** reconoce el derecho al trabajo en condiciones de igualdad y sin discriminación.\n\n## Paso 1: un perfil de puesto basado en tareas reales\n\nEl perfil es el filtro más poderoso del proceso. Un perfil mal diseñado puede excluir a muchas personas sin que nadie lo note.\n\n**Preguntas para revisar cada requisito:**\n\n- ¿Qué tareas esenciales realiza la persona en este puesto?\n- ¿Qué conocimientos, certificaciones y habilidades son indispensables para esas tareas?\n- ¿El requisito se refiere a la capacidad para hacer el trabajo o a una característica personal?\n- ¿Existe una forma alternativa de cumplir la misma función, por ejemplo con ayudas mecánicas?\n\n| Requisito problemático | Alternativa centrada en el puesto |\n|---|---|\n| \"Varón, entre 25 y 35 años\" | \"Experiencia comprobable en mantenimiento de bombas centrífugas\" |\n| \"Buena presencia\" | \"Atención cordial al cliente interno y externo\" |\n| \"Fuerza física para trabajo pesado\" | \"Capacidad para manipular cargas con apoyo de equipos de izaje, según evaluación ocupacional del puesto\" |\n| \"Disponibilidad total, sin compromisos familiares\" | \"Disponibilidad para trabajar en el esquema de rotación del proyecto\" |\n| \"Residencia en Quito\" | \"Disponibilidad para trasladarse al lugar de trabajo\" |\n\n## Paso 2: avisos de empleo inclusivos\n\n- Use lenguaje neutro o mencione ambos géneros cuando sea natural: \"se busca persona técnica en electricidad industrial\" o \"técnico o técnica\".\n- Describa las condiciones reales del puesto, incluidas las rotaciones y el campamento, sin dramatizarlas ni presentarlas como \"trabajo para hombres\".\n- Incluya una declaración de igualdad de oportunidades y la posibilidad de solicitar ajustes durante el proceso.\n- Difunda la vacante en canales diversos: institutos técnicos, universidades, organizaciones de mujeres en ingeniería, bolsas de empleo para personas con discapacidad y comunidades de las zonas de influencia.\n\n## Paso 3: entrevistas estructuradas\n\nLa entrevista libre es donde más operan los sesgos. Se recomienda que la entrevista sea **estructurada**: las mismas preguntas, en el mismo orden, para todas las personas candidatas, con criterios de calificación definidos antes de comenzar.\n\n**Preguntas que deben evitarse**, porque no se relacionan con la capacidad para el puesto y pueden dar lugar a decisiones discriminatorias:\n\n- ¿Está casada? ¿Piensa tener hijos? ¿Está embarazada?\n- ¿Quién cuida a sus hijos cuando usted trabaja?\n- ¿Cuál es su religión o su orientación política?\n- ¿Tiene alguna enfermedad? (salvo la evaluación médica ocupacional pertinente, realizada por personal de salud y con reserva)\n\n**Preguntas adecuadas**, centradas en competencias:\n\n- \"Describa una ocasión en la que detectó una falla en un equipo rotativo. ¿Qué hizo?\"\n- \"Este puesto trabaja en rotación con estadía en campamento. ¿Tiene alguna pregunta sobre esas condiciones?\"\n- \"¿Qué procedimiento sigue antes de ingresar a un espacio confinado?\"\n\nNote la diferencia: preguntar si la persona puede cumplir el esquema de trabajo es legítimo y se hace a todas las personas por igual; preguntar por su vida familiar asume que solo ciertas personas tendrán dificultades.\n\n## Paso 4: paneles diversos y decisiones documentadas\n\n- Integre paneles de selección con personas de distinto género y áreas.\n- Califique por separado antes de deliberar, para evitar que la opinión de la persona de mayor jerarquía arrastre al resto.\n- Documente las razones de la decisión con base en los criterios definidos.\n- Si una persona candidata solicita retroalimentación, ofrézcala de forma objetiva.\n\n## Los sesgos más frecuentes en la selección\n\n- **Sesgo de afinidad:** preferir a quien se parece a uno mismo, estudió en la misma universidad o comparte aficiones.\n- **Efecto halo:** dejar que una característica positiva, como la seguridad al hablar, opaque la evaluación de las competencias técnicas.\n- **Estereotipos de género:** asumir que una mujer no querrá trabajar en campo o que un hombre no será adecuado para un cargo administrativo o de bienestar.\n- **Sesgo de confirmación:** buscar en la entrevista datos que confirmen la primera impresión.\n\n## Ejemplo ficticio: Planta Norte\n\nEn Planta Norte (empresa ficticia), las vacantes de operador de caldero siempre se cubrían con varones referidos por el propio personal. Al revisar el proceso, Talento Humano reemplazó el requisito de \"fuerza física\" por una evaluación ocupacional relacionada con las tareas reales, publicó la vacante en institutos técnicos y aplicó entrevistas estructuradas. En el siguiente proceso, por primera vez llegaron candidatas a la terna final y una de ellas obtuvo la mejor calificación técnica. La empresa adecuó vestidores y baños antes de su ingreso.\n\n> La pregunta no es si una persona \"encaja\" con el equipo actual, sino si puede hacer el trabajo y aportar a lo que el equipo necesita.\n\n## Idea clave para su puesto\n\nSi participa en procesos de selección, cada requisito, pregunta y decisión debe poder explicarse por las tareas reales del puesto. Si no participa, puede contribuir refiriendo a personas diversas y rechazando comentarios como \"ese puesto no es para ella\"."
+    },
+    {
+      "title": "4.2 Promoción, capacitación y desarrollo profesional sin sesgos",
+      "estimated_minutes": 12,
+      "content_md": "## Entrar no basta: hay que poder crecer\n\nUna empresa puede contratar con equidad y, aun así, reproducir desigualdades si las oportunidades de crecimiento se distribuyen de forma desigual. Las trayectorias profesionales se construyen con decisiones pequeñas y cotidianas: quién va al curso de certificación, quién reemplaza al supervisor en vacaciones, a quién se le asigna el proyecto visible, a quién se considera \"con potencial\".\n\nEstas decisiones tienen consecuencias salariales. El **Convenio 100 de la OIT** establece el principio de **igual remuneración por trabajo de igual valor**, y la normativa ecuatoriana sobre igualdad salarial busca que las diferencias de remuneración respondan a criterios objetivos. Si una persona no accede a capacitaciones o ascensos por razones de género u otras condiciones, su remuneración futura también se verá afectada.\n\n## Fenómenos que frenan las trayectorias\n\n- **Segregación horizontal:** concentración de mujeres u hombres en ciertas áreas. Por ejemplo, mujeres en administración, laboratorio o bienestar, y hombres en operaciones y mantenimiento.\n- **Segregación vertical:** a medida que se sube en la jerarquía, disminuye la presencia de ciertos grupos.\n- **Techo de cristal:** barreras invisibles, no escritas, que impiden a personas calificadas llegar a cargos de dirección.\n- **Suelo pegajoso:** dificultad para salir de los puestos de menor remuneración, a menudo vinculada a cargas de cuidado y falta de acceso a capacitación.\n- **Penalización por cuidado:** percepción de que quien usa licencias, permisos o pide flexibilidad está \"menos comprometido\".\n\n## Capacitación con acceso equitativo\n\nLa capacitación técnica, como certificaciones en soldadura, control de pozos, trabajo en altura, instrumentación o manejo de grúas, es una puerta hacia mejores puestos. Para que esa puerta esté abierta a todas las personas:\n\n1. **Defina criterios públicos de selección** para cada programa: antigüedad, desempeño, plan de carrera, necesidades del área.\n2. **Planifique con anticipación** y en horarios compatibles con las rotaciones; evite que la única opción sea en días de descanso.\n3. **Considere modalidades virtuales o híbridas** cuando el contenido lo permita.\n4. **Revise quién se capacita**, con datos desagregados por sexo, área y otras variables relevantes, para detectar patrones.\n5. **No excluya a quien regresa de una licencia** por maternidad, paternidad, enfermedad u otra causa. Al contrario, planifique su reincorporación con una actualización técnica.\n\n## Promociones basadas en evidencia\n\nLas decisiones de ascenso son vulnerables a los sesgos, sobre todo cuando dependen de la opinión de una sola persona. Buenas prácticas:\n\n| Práctica | Para qué sirve |\n|---|---|\n| Publicar internamente las vacantes | Que todas las personas interesadas puedan postular, no solo las que la jefatura tiene en mente |\n| Criterios y ponderaciones definidos de antemano | Evitar ajustar el perfil a una persona ya elegida |\n| Comités con integrantes diversos | Contrastar percepciones y reducir el sesgo individual |\n| Evaluaciones de desempeño con evidencias | Basarse en resultados y conductas observables, no en impresiones |\n| Revisión de resultados por sexo | Detectar si algún grupo se queda sistemáticamente atrás |\n\n## Evaluación del desempeño: cuidado con el lenguaje\n\nLos estudios sobre evaluación del desempeño muestran que las mismas conductas a veces se describen de forma distinta según quién las realiza: un hombre firme es visto como \"líder\", mientras una mujer con la misma conducta es vista como \"conflictiva\". Para evitarlo:\n\n- Describa hechos concretos: \"redujo en el trimestre los tiempos de parada de la línea 2\" en lugar de \"es muy dedicado\".\n- Evalúe los resultados del periodo efectivamente trabajado, sin castigar las ausencias por licencias legales.\n- Evite comentarios sobre personalidad, apariencia o vida personal.\n\n## Mentoría y patrocinio\n\nLa **mentoría** consiste en acompañar a una persona con orientación y consejo; el **patrocinio** va más allá: una persona con influencia recomienda activamente a otra para oportunidades concretas. En entornos industriales, donde muchas oportunidades se deciden por recomendación informal, los programas de mentoría y patrocinio para grupos subrepresentados ayudan a equilibrar el acceso a redes de contacto.\n\n## Ejemplo ficticio: Metalmecánica del Pichincha\n\nEn Metalmecánica del Pichincha Cía. Ltda. (empresa ficticia), una revisión interna mostró que, en tres años, ninguna trabajadora había sido enviada a la certificación de soldadura avanzada, aunque varias tenían evaluaciones de desempeño altas. La razón era informal: los cupos los asignaba el jefe de taller entre \"los que siempre se quedan hasta tarde\". La empresa estableció criterios públicos, programó los cursos dentro de la jornada y abrió postulaciones. Al año siguiente, el grupo certificado fue mixto y dos trabajadoras accedieron a puestos de mayor categoría.\n\n> Lo que no se mide no se puede corregir. Revisar quién accede a las oportunidades es tan importante como crearlas.\n\n## Idea clave para su puesto\n\nSi usted asigna tareas, cupos de capacitación o recomienda ascensos, pregúntese: ¿con qué criterio lo hago?, ¿lo podría explicar a todo el equipo?, ¿estoy considerando a todas las personas que cumplen el perfil o solo a las de siempre?"
+    },
+    {
+      "title": "4.3 Inclusión laboral: personas con discapacidad y diversidad en la organización",
+      "estimated_minutes": 13,
+      "content_md": "## De la igualdad formal a la inclusión real\n\nLa inclusión va más allá de contratar a personas de grupos históricamente excluidos. Una organización inclusiva es aquella en la que esas personas **pueden trabajar en condiciones de igualdad, participar, ser escuchadas y desarrollarse**. Incluir no es \"hacer un favor\": es reconocer derechos y aprovechar el talento de una plantilla diversa.\n\nLa **Constitución de la República del Ecuador** reconoce la igualdad material y la prohibición de discriminación por discapacidad, etnia, identidad cultural, orientación sexual, identidad de género, edad, condición migratoria y estado de salud, entre otras. La normativa ecuatoriana sobre discapacidades establece además obligaciones específicas de inclusión laboral para los empleadores; su alcance concreto y sus requisitos deben consultarse con el área jurídica de la empresa (referencia pendiente de validación jurídica).\n\n## Inclusión de personas con discapacidad\n\n### Del modelo médico al modelo social\n\nTradicionalmente se veía la discapacidad como un problema individual de salud que la persona debía \"superar\". El **modelo social** propone otra mirada: la discapacidad surge de la interacción entre una persona con una deficiencia y las **barreras** del entorno, físicas, de comunicación, tecnológicas o de actitud. Si se eliminan las barreras, la participación es posible.\n\n### Ajustes razonables\n\nUn **ajuste razonable** es una modificación o adaptación necesaria y adecuada del puesto, del entorno o de la forma de trabajo para que una persona con discapacidad pueda desempeñarse en igualdad de condiciones, sin imponer una carga desproporcionada.\n\nEjemplos en el sector industrial y petrolero:\n\n| Situación | Ajuste posible |\n|---|---|\n| Trabajador con discapacidad auditiva en planta | Alarmas con señal luminosa y vibratoria, comunicación escrita en las charlas de seguridad, intérprete de lengua de señas en capacitaciones clave |\n| Analista con discapacidad visual en oficina de operaciones | Software lector de pantalla, documentos en formatos accesibles |\n| Técnico que usa silla de ruedas en área administrativa del campo | Rampas, baño accesible, escritorio a altura adecuada, ubicación en planta baja |\n| Persona con discapacidad psicosocial | Instrucciones claras por escrito, pausas planificadas, un punto de contacto estable en la jefatura |\n\n### Seguridad industrial inclusiva\n\nUn error frecuente es descartar a una persona con discapacidad \"por seguridad\" sin evaluar el puesto concreto. La evaluación correcta analiza **las tareas reales y los riesgos del puesto**, y determina qué ajustes permiten que la persona trabaje de forma segura. La decisión debe ser individual y apoyarse en el criterio del servicio de salud ocupacional, no en suposiciones.\n\nAdemás, los planes de emergencia deben considerar a todas las personas: rutas de evacuación accesibles, alarmas perceptibles por distintos sentidos y personas designadas para apoyar la evacuación de quien lo necesite.\n\n### Confidencialidad de la información de salud\n\nLa información sobre la condición de salud o discapacidad de una persona es reservada. Solo debe conocerla el personal que la necesita para implementar ajustes o garantizar la seguridad, y la persona decide qué desea compartir con su equipo.\n\n## Diversidad en sus distintas dimensiones\n\n- **Diversidad étnica y cultural.** En muchas operaciones petroleras trabajan personas de pueblos y nacionalidades de las zonas de influencia. La inclusión implica respetar su idioma y cultura, ofrecer información comprensible y evitar estereotipos o bromas sobre su origen.\n- **Diversidad etaria.** Equipos con personas jóvenes y con trayectoria larga se benefician de la transferencia de conocimiento. Descartar por edad, en cualquier sentido, desperdicia talento.\n- **Orientación sexual e identidad de género.** Toda persona tiene derecho a trabajar sin ocultar quién es por miedo a burlas o exclusión. Respetar el nombre y los pronombres con los que una persona se identifica, y no hacer comentarios sobre su vida privada, son prácticas básicas.\n- **Condición migratoria y nacionalidad.** Las personas trabajadoras extranjeras tienen los mismos derechos laborales y no deben ser asignadas sistemáticamente a las tareas menos deseables.\n- **Personas que viven con VIH u otras condiciones de salud.** No pueden ser excluidas por su diagnóstico; la información es confidencial.\n\n## Barreras actitudinales: las más difíciles de ver\n\nLas barreras físicas se ven; las de actitud, no tanto. Son frases como \"no creo que pueda\", \"mejor no lo mandemos al campo, por su bien\" o \"no entendería las instrucciones\". La sobreprotección también excluye: decidir por la persona qué puede o no puede hacer le quita oportunidades.\n\n## Medidas organizacionales para la inclusión\n\n1. Revisar la accesibilidad de instalaciones, documentos y plataformas digitales.\n2. Incluir en la inducción información sobre diversidad e inclusión.\n3. Formar a las jefaturas en ajustes razonables y comunicación inclusiva.\n4. Crear un procedimiento claro para solicitar ajustes, con respuesta oportuna y reserva.\n5. Escuchar a las personas: grupos de afinidad, encuestas de clima con preguntas sobre inclusión.\n\n## Ejemplo ficticio: Petroandes Servicios\n\nEn Petroandes Servicios S.A. (empresa ficticia), un técnico de mantenimiento perdió parcialmente la audición. La primera reacción de su jefe fue trasladarlo a bodega. Tras una evaluación del puesto con salud ocupacional, se instalaron alarmas luminosas en su área, se acordaron señales manuales con su cuadrilla y se le entregaron radios con vibración. Continuó en su puesto con su experiencia intacta.\n\n> La pregunta correcta no es \"¿puede esta persona hacer el trabajo como siempre se ha hecho?\", sino \"¿qué necesitamos cambiar para que pueda hacerlo?\".\n\n## Idea clave para su puesto\n\nLa inclusión se construye con decisiones concretas: un documento accesible, una alarma visible, una broma que no se repite, una oportunidad que no se niega por suposiciones."
+    },
+    {
+      "title": "4.4 Conciliación y corresponsabilidad: Convenio 156, turnos rotativos y campamentos",
+      "estimated_minutes": 12,
+      "content_md": "## Trabajo y familia no son mundos separados\n\nLas personas no dejan de ser madres, padres, hijas, hijos o cuidadores cuando ingresan a la planta o suben al campamento. Las responsabilidades de cuidado, de niños, personas adultas mayores, personas con discapacidad o familiares enfermos, influyen en la disponibilidad, la salud y la permanencia en el empleo. Cuando la organización ignora esta realidad, el costo recae sobre todo en quienes asumen la mayor parte del cuidado, que con frecuencia son mujeres, y esto se traduce en abandono de carreras técnicas, menor acceso a ascensos y brechas salariales.\n\n## Qué propone el Convenio 156 de la OIT\n\nEl **Convenio 156 de la OIT sobre los trabajadores con responsabilidades familiares** busca crear igualdad efectiva de oportunidades y de trato entre trabajadoras y trabajadores. Sus ideas centrales son:\n\n- Las personas con responsabilidades hacia hijos a su cargo y hacia otros miembros directos de su familia que necesiten cuidado deben poder ejercer su derecho a trabajar **sin ser discriminadas** y, en la medida de lo posible, **sin conflicto entre sus responsabilidades familiares y profesionales**.\n- Las **responsabilidades familiares no deben constituir, por sí mismas, una causa justificada para terminar la relación de trabajo**.\n- Se deben tener en cuenta las necesidades de estas personas en las condiciones de empleo y en los servicios de apoyo.\n- El Convenio se aplica **por igual a hombres y mujeres**.\n\n## Conciliación y corresponsabilidad: dos conceptos complementarios\n\n- **Conciliación** es la posibilidad de armonizar la vida laboral, familiar y personal.\n- **Corresponsabilidad** es el reparto equitativo de las tareas de cuidado entre mujeres y hombres, y también entre familias, empresas y Estado.\n\nUna política que solo ofrece medidas de conciliación a las mujeres refuerza la idea de que el cuidado es \"cosa de ellas\". Por eso es importante que los hombres también usen los permisos y medidas disponibles, y que nadie sea penalizado por hacerlo.\n\n## Licencias y permisos: lo que la empresa debe garantizar\n\nLa legislación ecuatoriana reconoce licencias y permisos vinculados a la maternidad, la paternidad, la lactancia y el cuidado. Sus duraciones y condiciones específicas deben consultarse en la normativa vigente con el área jurídica (referencia pendiente de validación jurídica). Desde la gestión organizacional, lo esencial es:\n\n- informar a todas las personas sobre los permisos a los que tienen derecho;\n- facilitar su uso sin trámites innecesarios;\n- planificar el reemplazo para no sobrecargar al equipo;\n- garantizar que el uso de un permiso no afecte evaluaciones, bonos, ascensos ni acceso a capacitación.\n\n## El reto particular de los turnos rotativos y los campamentos\n\nEn el sector petrolero y en muchas operaciones industriales, el trabajo se organiza en esquemas de rotación con varios días seguidos en campo y un periodo de descanso, o en turnos rotativos de día y de noche. Estos esquemas tienen beneficios, como bloques largos de descanso, pero también generan tensiones:\n\n- ausencia prolongada del hogar y dificultad para atender emergencias familiares;\n- conectividad limitada en campamentos alejados;\n- dificultad para continuar la lactancia durante la estadía en campo;\n- cambios de rotación de último momento que desarman la organización familiar;\n- fatiga acumulada que reduce la calidad del tiempo en casa.\n\n## Medidas organizacionales aplicables\n\n| Medida | Ejemplo de aplicación |\n|---|---|\n| Planificación anticipada de rotaciones | Publicar el calendario con varias semanas de anticipación y limitar los cambios de último momento |\n| Intercambio de turnos entre pares | Procedimiento simple y aprobado para cambiar turnos cuando hay compromisos familiares |\n| Protocolo de emergencias familiares | Reglas claras para salir del campamento ante una emergencia grave en la familia, con transporte coordinado |\n| Conectividad en campamento | Acceso razonable a internet o telefonía en horarios de descanso para mantener contacto con la familia |\n| Espacios para la lactancia | Ambientes privados, higiénicos y con refrigeración para la extracción y conservación de leche, en planta y en campamento |\n| Flexibilidad en puestos que lo permiten | Horarios escalonados o trabajo remoto parcial en funciones administrativas |\n| Reincorporación planificada | Plan de regreso tras licencias, con actualización técnica y sin pérdida de proyectos |\n| Cultura de corresponsabilidad | Jefaturas varones que usan y promueven los permisos de paternidad y cuidado |\n\n## Lo que no se debe hacer\n\n- Preguntar en una entrevista si la persona tiene hijos para \"evaluar su disponibilidad\".\n- Excluir a una madre o padre de proyectos en campo asumiendo que \"no podrá\".\n- Negar sistemáticamente cambios de turno a quien tiene responsabilidades familiares.\n- Considerar el uso de permisos como falta de compromiso en la evaluación de desempeño.\n- Organizar reuniones importantes o capacitaciones obligatorias siempre fuera de la jornada.\n\n## Ejemplo ficticio: Oleoducto Andino Servicios\n\nEn Oleoducto Andino Servicios S.A. (empresa ficticia), varios técnicos con hijos pequeños pedían cambios de rotación de forma informal, lo que generaba favoritismos y conflictos. La empresa creó un sistema de intercambio de turnos con reglas claras, publicó el calendario con anticipación y habilitó una sala de lactancia en el campamento. La rotación de personal calificado disminuyó y el número de solicitudes de última hora se redujo.\n\n> La conciliación no es un beneficio para unas pocas personas: es una condición para que todo el talento pueda permanecer y crecer en la organización.\n\n## Idea clave para su puesto\n\nSi planifica turnos o dirige equipos, la previsibilidad es una de las medidas de conciliación más poderosas y menos costosas. Si usted tiene responsabilidades de cuidado, conocer y usar sus permisos, sea mujer u hombre, contribuye a una cultura de corresponsabilidad."
+    }
+  ],
+  "cases": [
+    {
+      "title": "Caso 1: La mejor candidata para operar la grúa",
+      "estimated_minutes": 10,
+      "context": "Petroandes Servicios S.A. (empresa ficticia) abrió una vacante de operador u operadora de grúa para un proyecto de perforación en la Amazonía, con un esquema de rotación y estadía en campamento. Talento Humano aplicó entrevistas estructuradas y una prueba práctica en simulador y en campo. Mariela, operadora certificada con experiencia en una empresa de construcción, obtuvo la calificación más alta del proceso; el segundo lugar lo ocupó Fabián, con una calificación algo menor. En la reunión de decisión, el gerente del proyecto, Ricardo, manifiesta sus dudas: el campamento no tiene baños ni dormitorios separados para mujeres, «los muchachos son bruscos» y teme que ella «no se adapte» o que «haya problemas». Propone contratar a Fabián y «tener en cuenta a Mariela para una vacante en la base de Quito más adelante». La jefa de Talento Humano, Andrea, recuerda que la empresa se ha comprometido con la igualdad de oportunidades, pero también sabe que el proyecto empieza en tres semanas y que adecuar las instalaciones tiene un costo.",
+      "decision_prompt": "¿Qué decisión debería tomar la empresa?",
+      "options": [
+        {
+          "text": "Contratar a Fabián para no retrasar el proyecto y ofrecer a Mariela una vacante administrativa en Quito, que es un entorno más cómodo para ella.",
+          "consequence": "Mariela rechaza la oferta, porque no corresponde a su perfil. La empresa pierde a la candidata mejor calificada y refuerza la idea de que el campo «no es para mujeres». Queda expuesta a un reclamo por discriminación en el acceso al empleo.",
+          "feedback": "Descartar a la mejor candidata por su sexo y por la falta de instalaciones adecuadas es discriminación. La carencia de baños o dormitorios es un problema de la empresa que debe resolver, no una razón para excluir a una persona calificada.",
+          "is_best": false
+        },
+        {
+          "text": "Contratar a Mariela por su calificación y, antes de su ingreso, adecuar baños, vestidores y dormitorios con privacidad y seguridad; además, reforzar con la cuadrilla las normas de convivencia y la política contra el acoso.",
+          "consequence": "Mariela se incorpora al proyecto en la fecha prevista con instalaciones adecuadas, que también benefician a otras trabajadoras y visitantes. La cuadrilla recibe una charla sobre convivencia. La empresa cumple con la igualdad de oportunidades y amplía su base de talento para futuros proyectos.",
+          "feedback": "Es la mejor opción. La decisión se basa en el mérito demostrado con criterios objetivos. La empresa asume su responsabilidad de adecuar el entorno y prevenir riesgos de acoso, en lugar de trasladar a la candidata las consecuencias de esas carencias.",
+          "is_best": true
+        },
+        {
+          "text": "Contratar a Mariela, pero sin hacer cambios en el campamento, explicándole que deberá adaptarse a las condiciones existentes como cualquier otro trabajador.",
+          "consequence": "Mariela ingresa, pero comparte baños y vestidores sin privacidad. Se producen situaciones incómodas y un episodio de acoso en el área de duchas. Al poco tiempo, solicita su salida del proyecto y la empresa enfrenta una denuncia.",
+          "feedback": "Contratar sin adecuar las condiciones no es igualdad real. Tratar igual a personas en situaciones distintas puede generar desigualdad y exponer a riesgos. La igualdad de oportunidades exige garantizar condiciones dignas y seguras para todas las personas.",
+          "is_best": false
+        }
+      ]
+    },
+    {
+      "title": "Caso 2: Las alarmas que Wilson no escucha",
+      "estimated_minutes": 10,
+      "context": "Wilson trabaja desde hace doce años como técnico de mantenimiento en la planta de tratamiento de crudo de Refinadora del Litoral S.A. (empresa ficticia). Es uno de los técnicos más experimentados y forma a los nuevos ingresos. Tras una enfermedad, Wilson perdió buena parte de su capacidad auditiva y recibió la calificación de discapacidad correspondiente. Al reincorporarse, su jefe, el ingeniero Patricio, expresa su preocupación en la reunión de coordinación: en la planta las alarmas de emergencia son sonoras, el ruido ambiental es alto y teme que Wilson no se entere a tiempo de una evacuación. Un coordinador propone trasladarlo de forma definitiva a la bodega de repuestos, «donde no corre peligro». Otro sugiere que se acoja a una jubilación anticipada. Wilson, informado de estas opciones por un compañero, dice que quiere seguir en su puesto y que en sus doce años ha aprendido a leer la planta «con los ojos». Salud ocupacional aún no ha evaluado el puesto. La gerencia pide una decisión rápida porque se acerca una parada programada de mantenimiento.",
+      "decision_prompt": "¿Cómo debería proceder la empresa?",
+      "options": [
+        {
+          "text": "Trasladar a Wilson a la bodega de repuestos de forma definitiva, porque la seguridad está primero y allí no estará expuesto a riesgos de la planta.",
+          "consequence": "Wilson pierde su rol técnico y de formador, y lo vive como una degradación. La planta pierde a uno de sus técnicos más experimentados justo antes de la parada. El clima del equipo se resiente y otros trabajadores ocultan problemas de salud por temor a ser trasladados.",
+          "feedback": "Decidir por la persona, sin evaluar el puesto ni consultar, es una forma de exclusión basada en suposiciones. La seguridad es prioritaria, pero debe garantizarse con ajustes, no con la exclusión automática.",
+          "is_best": false
+        },
+        {
+          "text": "Sugerirle a Wilson que se acoja a una jubilación anticipada, ya que tiene muchos años en la empresa y así se evitan riesgos y costos de adaptación.",
+          "consequence": "Wilson se siente presionado y rechaza la sugerencia. La relación con su jefatura se deteriora. La empresa se expone a un reclamo por discriminación por discapacidad y pierde la transferencia de conocimiento que Wilson aportaba.",
+          "feedback": "Presionar a una persona para que deje su empleo por su discapacidad es discriminatorio. La salida no debe ser el primer recurso; la empresa debe explorar los ajustes razonables que permitan su permanencia.",
+          "is_best": false
+        },
+        {
+          "text": "Pedir a salud ocupacional una evaluación del puesto con participación de Wilson, implementar ajustes razonables como alarmas luminosas y dispositivos vibratorios, señales manuales acordadas con la cuadrilla y un apoyo designado para evacuación, y mantenerlo en su puesto con reserva sobre su información de salud.",
+          "consequence": "Con los ajustes instalados, Wilson participa en la parada de mantenimiento y sigue formando a los nuevos técnicos. Las alarmas luminosas mejoran además la seguridad de todo el personal en zonas de ruido alto. El equipo percibe que la empresa cuida a su gente.",
+          "feedback": "Es la mejor opción. Aplica el modelo social de la discapacidad: identifica las barreras del entorno y las elimina mediante ajustes razonables. La decisión es individual, se basa en una evaluación técnica, considera la voluntad de Wilson y resguarda la confidencialidad.",
+          "is_best": true
+        }
+      ]
+    },
+    {
+      "title": "Caso 3: El cambio de rotación que nadie quiere aprobar",
+      "estimated_minutes": 10,
+      "context": "En Oleoducto Andino Servicios S.A. (empresa ficticia), el personal de operación de las estaciones trabaja en un esquema de rotación con estadía en campamento. Esteban, operador de estación desde hace seis años, es padre de dos niños pequeños; su pareja, también trabajadora, acaba de iniciar un tratamiento médico que durará algunos meses y no puede hacerse cargo sola del cuidado. Esteban solicita a su coordinadora, Gabriela, que le permita ajustar temporalmente su rotación o intercambiar turnos con un compañero, Luis, que ya ha manifestado que está dispuesto. Gabriela duda: teme que otros pidan lo mismo, la empresa no tiene un procedimiento escrito para intercambios y, en una ocasión anterior, el gerente comentó en una reunión que «quien tiene problemas en casa debería buscar otro trabajo». Además, un compañero de Esteban bromea diciendo que «eso le toca a la mujer» y que él debería «ponerse firme». Gabriela sabe que Esteban es un operador confiable y que perderlo sería costoso para la estación, donde cuesta mucho cubrir vacantes calificadas.",
+      "decision_prompt": "¿Qué debería hacer Gabriela?",
+      "options": [
+        {
+          "text": "Aprobar el intercambio con Luis, verificando que se cumplan los requisitos técnicos y de descanso del turno, documentar la decisión y proponer a la gerencia un procedimiento escrito de intercambio de turnos aplicable a todo el personal; además, corregir el comentario de que el cuidado «le toca a la mujer».",
+          "consequence": "Esteban puede acompañar a su familia durante el tratamiento sin perder su empleo. La operación no se afecta porque Luis cubre el turno. La propuesta de procedimiento reduce los favoritismos y da reglas claras para futuras solicitudes. El equipo recibe un mensaje claro sobre corresponsabilidad.",
+          "feedback": "Es la mejor opción. Aplica el espíritu del Convenio 156: las responsabilidades familiares no deben ser causa de exclusión, y se buscan soluciones compatibles con la operación. También convierte una decisión individual en una política equitativa y promueve la corresponsabilidad de los hombres en el cuidado.",
+          "is_best": true
+        },
+        {
+          "text": "Negar la solicitud porque no existe un procedimiento escrito y aprobarla podría generar una ola de pedidos similares en la estación.",
+          "consequence": "Esteban se ve obligado a pedir días sin remuneración y, finalmente, presenta su renuncia. La estación pierde a un operador calificado y tarda meses en cubrir la vacante. Otros trabajadores con responsabilidades de cuidado dejan de pedir apoyo y aumenta el ausentismo.",
+          "feedback": "La ausencia de un procedimiento no justifica negar una solución viable que no afecta la operación. Negarla sistemáticamente penaliza a quien tiene responsabilidades familiares y contradice los principios de conciliación y no discriminación.",
+          "is_best": false
+        },
+        {
+          "text": "Aprobar el intercambio de manera informal, sin registrarlo, y pedirle a Esteban que no lo comente con nadie para evitar que otros compañeros pidan lo mismo.",
+          "consequence": "El intercambio funciona al inicio, pero un cambio no registrado genera confusión en el control de asistencia y en la planificación del descanso. Otros compañeros se enteran y perciben favoritismo. La coordinadora queda expuesta por una decisión no documentada.",
+          "feedback": "La intención de ayudar es correcta, pero la informalidad genera inequidad y riesgos operativos. La conciliación debe gestionarse con reglas transparentes que se apliquen a todas las personas por igual.",
+          "is_best": false
+        }
+      ]
+    }
+  ],
+  "reflection": {
+    "title": "Actividad de reflexión: una medida concreta para mi área",
+    "estimated_minutes": 15,
+    "prompt": "Analice su área de trabajo (planta, campamento, taller, bodega, oficina o directorio) e identifique una barrera concreta que limite la igualdad de oportunidades, la inclusión de personas con discapacidad o diversas, o la conciliación entre el trabajo y las responsabilidades familiares. Describa la barrera, a quiénes afecta y por qué existe. Luego proponga una medida organizacional específica y realista para reducirla, indicando quién debería impulsarla, qué recursos requiere y cómo se sabría si funcionó.",
+    "guidance": "Una buena respuesta: 1) identifica una barrera observable, por ejemplo un requisito de perfil, un horario de capacitación, una instalación inaccesible o una regla de rotación; 2) explica a qué grupo afecta y cómo; 3) relaciona la situación con algún concepto del módulo, como discriminación indirecta, ajuste razonable, corresponsabilidad o segregación; 4) propone una medida concreta, con responsable y recursos; 5) sugiere un indicador sencillo para verificar el resultado; 6) no identifica a personas reales. Extensión sugerida: 150 a 300 palabras. La actividad no se califica con nota; se registra la entrega."
+  },
+  "summary_md": "## Resumen del módulo 4\n\nEste módulo abordó el tema obligatorio **d) Igualdad de oportunidades, inclusión y conciliación laboral y familiar**, previsto en el artículo 3 reformado del Acuerdo Ministerial MDT-2025-006.\n\n**Reclutamiento y selección.** La igualdad de oportunidades empieza en la puerta de entrada. Los perfiles deben basarse en tareas reales y no en características personales; los avisos deben ser inclusivos y difundirse en canales diversos; las entrevistas deben ser estructuradas, con criterios definidos de antemano, y evitar preguntas sobre embarazo, estado civil, hijos, religión u otras características ajenas al puesto. Los paneles diversos y las decisiones documentadas reducen los sesgos de afinidad, halo, estereotipo y confirmación.\n\n**Promoción y capacitación.** Las trayectorias se frenan por la segregación horizontal y vertical, el techo de cristal, el suelo pegajoso y la penalización por cuidado. Para contrarrestarlos se requieren criterios públicos de acceso a capacitación y ascensos, evaluaciones basadas en evidencias, revisión de datos desagregados y programas de mentoría y patrocinio. Estas decisiones tienen efectos salariales y se vinculan con el principio de igual remuneración por trabajo de igual valor del Convenio 100 de la OIT.\n\n**Inclusión.** El modelo social de la discapacidad ubica el problema en las barreras del entorno. Los ajustes razonables, como alarmas luminosas, software accesible o rampas, permiten trabajar en igualdad. La seguridad debe garantizarse evaluando el puesto, no excluyendo por suposiciones, y la información de salud es confidencial. La diversidad étnica, etaria, sexual, de género y migratoria exige respeto y la eliminación de barreras actitudinales.\n\n**Conciliación y corresponsabilidad.** El Convenio 156 de la OIT protege a trabajadoras y trabajadores con responsabilidades familiares frente a la discriminación y establece que esas responsabilidades no son, por sí mismas, causa justificada de terminación. La corresponsabilidad implica que hombres y mujeres compartan el cuidado. En turnos rotativos y campamentos, son clave la planificación anticipada, el intercambio de turnos con reglas claras, los protocolos de emergencias familiares, la conectividad y los espacios de lactancia.\n\n> Igualdad de oportunidades, inclusión y conciliación son condiciones para que todo el talento pueda ingresar, permanecer y crecer en la organización.",
+  "glossary": [
+    {
+      "term": "Igualdad de oportunidades",
+      "definition": "Condición en la que todas las personas que cumplen los requisitos reales de un puesto tienen las mismas posibilidades de acceder a él, desarrollarse y ser promovidas, sin barreras por características personales."
+    },
+    {
+      "term": "Entrevista estructurada",
+      "definition": "Entrevista de selección en la que se formulan las mismas preguntas, en el mismo orden, a todas las personas candidatas, con criterios de calificación definidos antes de comenzar."
+    },
+    {
+      "term": "Sesgo de afinidad",
+      "definition": "Tendencia a valorar mejor a las personas que se parecen a uno mismo por origen, formación, intereses o forma de ser."
+    },
+    {
+      "term": "Segregación horizontal",
+      "definition": "Concentración de mujeres u hombres en determinadas áreas, ocupaciones o sectores de actividad."
+    },
+    {
+      "term": "Segregación vertical",
+      "definition": "Disminución de la presencia de un grupo a medida que se asciende en la jerarquía de la organización."
+    },
+    {
+      "term": "Techo de cristal",
+      "definition": "Conjunto de barreras invisibles y no escritas que impiden a personas calificadas, con frecuencia mujeres, acceder a cargos de dirección."
+    },
+    {
+      "term": "Modelo social de la discapacidad",
+      "definition": "Enfoque que entiende la discapacidad como resultado de la interacción entre una persona con una deficiencia y las barreras del entorno, y no como un problema exclusivamente individual."
+    },
+    {
+      "term": "Ajuste razonable",
+      "definition": "Modificación o adaptación necesaria y adecuada del puesto, el entorno o la forma de trabajo que permite a una persona con discapacidad desempeñarse en igualdad de condiciones, sin imponer una carga desproporcionada."
+    },
+    {
+      "term": "Barrera actitudinal",
+      "definition": "Prejuicio, suposición o conducta, incluida la sobreprotección, que limita la participación de una persona por su condición."
+    },
+    {
+      "term": "Conciliación",
+      "definition": "Posibilidad de armonizar la vida laboral con la vida familiar y personal mediante medidas organizacionales y derechos laborales."
+    },
+    {
+      "term": "Corresponsabilidad",
+      "definition": "Reparto equitativo de las tareas de cuidado entre mujeres y hombres, y entre familias, empresas y Estado."
+    },
+    {
+      "term": "Responsabilidades familiares",
+      "definition": "Obligaciones de cuidado hacia hijos a cargo y otros miembros directos de la familia que necesitan atención, en el sentido del Convenio 156 de la OIT."
+    }
+  ],
+  "references": [
+    {
+      "citation": "Ministerio del Trabajo del Ecuador. Acuerdo Ministerial MDT-2025-006, Reglamento para operativizar las obligaciones de la Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres.",
+      "status": "verificado",
+      "note": "Norma base de la capacitación obligatoria; el tema d) corresponde a este módulo."
+    },
+    {
+      "citation": "Acuerdo Ministerial MTDH-2026-049, reforma al Acuerdo Ministerial MDT-2025-006 (suscrito el 30 de noviembre de 2026; Registro Oficial No. 429).",
+      "status": "verificado",
+      "note": "Reforma el artículo 3 y define los temas obligatorios a) a d)."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 156 sobre los trabajadores con responsabilidades familiares.",
+      "status": "verificado",
+      "note": "Principios de no discriminación y conciliación para personas con responsabilidades familiares."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 111 sobre la discriminación (empleo y ocupación).",
+      "status": "verificado",
+      "note": "Igualdad de oportunidades y de trato en el acceso al empleo, la formación y las condiciones de trabajo."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 100 sobre igualdad de remuneración.",
+      "status": "verificado",
+      "note": "Principio de igual remuneración por trabajo de igual valor, vinculado al acceso equitativo a promociones y capacitación."
+    },
+    {
+      "citation": "Constitución de la República del Ecuador.",
+      "status": "verificado",
+      "note": "Principios de igualdad, no discriminación y derecho al trabajo, citados de forma general."
+    },
+    {
+      "citation": "Código del Trabajo del Ecuador.",
+      "status": "verificado",
+      "note": "Marco general de licencias, permisos y condiciones de trabajo, citado sin artículos específicos."
+    },
+    {
+      "citation": "Ley Orgánica de Discapacidades del Ecuador y su normativa de aplicación.",
+      "status": "pendiente_validacion",
+      "note": "Obligaciones de inclusión laboral de personas con discapacidad; su alcance y requisitos concretos requieren validación jurídica."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Recomendación 165 sobre los trabajadores con responsabilidades familiares.",
+      "status": "pendiente_validacion",
+      "note": "Complementa el Convenio 156 con orientaciones sobre medidas de conciliación; uso referencial."
+    },
+    {
+      "citation": "Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres.",
+      "status": "pendiente_validacion",
+      "note": "Ley que el Acuerdo Ministerial MDT-2025-006 operativiza; no se citan artículos específicos."
+    }
+  ],
+  "video_script": "[ESCENA 1 – 0:00 a 0:40. Pantalla: imágenes de una planta industrial, un campamento petrolero y una oficina de operaciones. Texto: «Módulo 4. Igualdad de oportunidades, inclusión y conciliación laboral y familiar».]\nNARRACIÓN: El talento está repartido en toda la sociedad. Las oportunidades, no siempre. En este módulo veremos cómo lograr que todas las personas puedan ingresar, crecer y permanecer en la organización.\n\n[ESCENA 2 – 0:40 a 1:50. Pantalla: un perfil de puesto tachado («varón, 25 a 35 años, buena presencia») que se transforma en uno basado en competencias.]\nNARRACIÓN: La igualdad empieza en el perfil del puesto. Requisitos como «varón» o «buena presencia» no describen el trabajo; describen prejuicios. Defina las tareas reales, use avisos inclusivos y aplique entrevistas estructuradas: las mismas preguntas y los mismos criterios para todas las personas. Y nunca pregunte por embarazo, hijos o estado civil.\n\n[ESCENA 3 – 1:50 a 2:50. Pantalla: una escalera corporativa con un techo transparente; íconos de certificaciones técnicas.]\nNARRACIÓN: Entrar no basta. Las trayectorias se frenan por la segregación, el techo de cristal y la penalización por cuidado. Publique las vacantes internas, use criterios claros para asignar capacitaciones y revise quién accede a ellas. Recuerde que estas decisiones afectan la remuneración y el principio de igual pago por trabajo de igual valor.\n\n[ESCENA 4 – 2:50 a 4:00. Pantalla: técnico con audífono en planta; aparece una alarma luminosa. Texto: «Modelo social: eliminar barreras».]\nNARRACIÓN: La discapacidad aparece cuando el entorno pone barreras. Una alarma luminosa, un lector de pantalla o una rampa son ajustes razonables que permiten trabajar en igualdad. La seguridad se garantiza evaluando el puesto y haciendo ajustes, no excluyendo por suposiciones. Y la información de salud es confidencial.\n\n[ESCENA 5 – 4:00 a 5:20. Pantalla: calendario de rotaciones, un padre en videollamada desde el campamento, una sala de lactancia.]\nNARRACIÓN: El Convenio 156 de la OIT protege a trabajadoras y trabajadores con responsabilidades familiares: esas responsabilidades no deben ser motivo de discriminación ni, por sí mismas, causa para terminar la relación de trabajo. En operaciones con turnos y campamentos, la previsibilidad es clave: calendarios anticipados, intercambio de turnos con reglas claras, protocolo de emergencias familiares, conectividad y espacios de lactancia.\n\n[ESCENA 6 – 5:20 a 6:10. Pantalla: un supervisor varón tomando su permiso de paternidad; texto «Corresponsabilidad».]\nNARRACIÓN: Conciliación no es solo un tema de mujeres. La corresponsabilidad significa que hombres y mujeres comparten el cuidado. Cuando los líderes usan y promueven estos permisos, toda la cultura cambia.\n\n[CIERRE – 6:10 a 6:30. Pantalla: logotipo de HIGIASA ACADEMY.]\nNARRACIÓN: Igualdad de oportunidades, inclusión y conciliación: condiciones para que todo el talento pueda dar lo mejor de sí.",
+  "questions": [
+    {
+      "statement": "¿Cuál de los siguientes requisitos de un aviso de empleo para técnico de mantenimiento está centrado en el puesto y no en características personales?",
+      "options": [
+        "Varón entre 25 y 35 años, con buena presencia y residencia en la ciudad.",
+        "Persona soltera, sin compromisos familiares y con disponibilidad total.",
+        "Experiencia comprobable en mantenimiento de bombas centrífugas y equipos rotativos.",
+        "Persona joven, de contextura fuerte, preferiblemente egresada de colegio militar."
+      ],
+      "correct_index": 2,
+      "justification": "Solo la experiencia técnica se relaciona con las tareas del puesto. Sexo, edad, estado civil, apariencia o contextura son características personales que no describen la capacidad para el trabajo.",
+      "topic": "Perfil de puesto",
+      "difficulty": "baja",
+      "legal_source": "Convenio 111 de la OIT"
+    },
+    {
+      "statement": "¿Qué caracteriza a una entrevista estructurada?",
+      "options": [
+        "Se formulan las mismas preguntas, en el mismo orden, con criterios de calificación definidos de antemano.",
+        "Cada entrevistador formula las preguntas que considere más oportunas según la persona candidata.",
+        "Se conversa libremente para conocer la vida personal y familiar de la persona candidata.",
+        "La persona de mayor jerarquía del panel decide sola, después de una conversación informal."
+      ],
+      "correct_index": 0,
+      "justification": "La entrevista estructurada reduce los sesgos porque aplica las mismas preguntas y criterios a todas las personas candidatas.",
+      "topic": "Selección sin sesgos",
+      "difficulty": "baja",
+      "legal_source": null
+    },
+    {
+      "statement": "En una entrevista para un puesto con rotación en campamento, ¿cuál es la pregunta adecuada?",
+      "options": [
+        "¿Tiene hijos pequeños que dependan de usted y que podrían dificultar su trabajo?",
+        "¿Su pareja está de acuerdo con que usted pase varios días fuera de casa?",
+        "¿Piensa formar una familia en los próximos años, ahora que está recién casada?",
+        "Este puesto trabaja en rotación con estadía en campamento: ¿tiene preguntas sobre esas condiciones?"
+      ],
+      "correct_index": 3,
+      "justification": "Informar las condiciones del puesto y preguntar por ellas a todas las personas es legítimo. Indagar sobre hijos, pareja o planes familiares no se relaciona con la capacidad y puede llevar a decisiones discriminatorias.",
+      "topic": "Entrevistas",
+      "difficulty": "media",
+      "legal_source": "Convenio 156 de la OIT"
+    },
+    {
+      "statement": "¿Qué describe el sesgo de afinidad en un proceso de selección?",
+      "options": [
+        "La tendencia a valorar a una persona solo por sus certificaciones técnicas.",
+        "La preferencia por candidatos que se parecen a quien evalúa por origen, formación o intereses.",
+        "La aplicación de pruebas prácticas idénticas a todas las personas candidatas.",
+        "La revisión de los datos de selección desagregados por sexo y por área."
+      ],
+      "correct_index": 1,
+      "justification": "El sesgo de afinidad consiste en favorecer a quienes se parecen a uno mismo, lo que tiende a reproducir equipos homogéneos.",
+      "topic": "Sesgos",
+      "difficulty": "baja",
+      "legal_source": null
+    },
+    {
+      "statement": "En una empresa industrial, casi todas las mujeres trabajan en administración, laboratorio y bienestar, mientras que operaciones y mantenimiento son áreas casi exclusivamente masculinas. ¿Qué fenómeno describe esta situación?",
+      "options": [
+        "Techo de cristal, porque las mujeres no llegan a cargos de dirección.",
+        "Suelo pegajoso, porque las mujeres permanecen en puestos de menor remuneración.",
+        "Efecto halo, porque se valora a las personas por una sola característica.",
+        "Segregación horizontal, por la concentración de cada sexo en determinadas áreas."
+      ],
+      "correct_index": 3,
+      "justification": "La segregación horizontal es la concentración de mujeres u hombres en ciertas áreas u ocupaciones. El techo de cristal y el suelo pegajoso se refieren a la movilidad vertical.",
+      "topic": "Segregación ocupacional",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "Una ingeniera regresa de su licencia de maternidad y su jefe la excluye del curso de certificación «porque estará muy ocupada con el bebé». ¿Cómo se califica esta decisión?",
+      "options": [
+        "Como una medida de protección adecuada que favorece a la trabajadora.",
+        "Como una decisión de gestión neutral que corresponde a la jefatura.",
+        "Como penalización por cuidado y posible discriminación en el acceso a la capacitación.",
+        "Como una práctica aceptable si la trabajadora no reclama formalmente."
+      ],
+      "correct_index": 2,
+      "justification": "Excluir de oportunidades de desarrollo por responsabilidades familiares, sin consultar a la persona, es penalización por cuidado y puede ser discriminatorio. La reincorporación debe planificarse con acceso a capacitación.",
+      "topic": "Capacitación y licencias",
+      "difficulty": "media",
+      "legal_source": "Convenio 156 de la OIT"
+    },
+    {
+      "statement": "¿Por qué el acceso desigual a capacitación y ascensos se relaciona con la igualdad salarial?",
+      "options": [
+        "Porque la capacitación técnica no influye en la categoría ni en la remuneración.",
+        "Porque limita la progresión hacia puestos mejor remunerados y puede generar brechas.",
+        "Porque la ley exige que todas las personas reciban el mismo salario sin importar su cargo.",
+        "Porque los ascensos dependen exclusivamente de la antigüedad en la empresa."
+      ],
+      "correct_index": 1,
+      "justification": "Si un grupo accede menos a capacitación y ascensos, su remuneración futura será menor. Esto se relaciona con el principio de igual remuneración por trabajo de igual valor del Convenio 100, que no implica salarios idénticos para cargos distintos.",
+      "topic": "Promoción e igualdad salarial",
+      "difficulty": "media",
+      "legal_source": "Convenio 100 de la OIT"
+    },
+    {
+      "statement": "¿Cuál es una buena práctica para que los ascensos se decidan con equidad?",
+      "options": [
+        "Publicar las vacantes internas y definir criterios y ponderaciones antes de evaluar.",
+        "Dejar que cada jefatura elija libremente a su sucesor según su confianza personal.",
+        "Ascender siempre a quien más horas extra ha trabajado durante el año.",
+        "Ajustar el perfil del puesto a la persona que la gerencia ya tiene en mente."
+      ],
+      "correct_index": 0,
+      "justification": "Publicar vacantes y fijar criterios previos permite que todas las personas interesadas postulen y reduce la influencia de sesgos individuales.",
+      "topic": "Promoción",
+      "difficulty": "baja",
+      "legal_source": null
+    },
+    {
+      "statement": "En una evaluación de desempeño, un trabajador firme en las reuniones es descrito como «buen líder», mientras que una trabajadora con la misma conducta es descrita como «conflictiva». ¿Qué medida corrige mejor este problema?",
+      "options": [
+        "Eliminar las evaluaciones de desempeño para evitar cualquier tipo de sesgo.",
+        "Pedir a la trabajadora que modere su conducta para no generar conflictos.",
+        "Basar la evaluación en hechos y resultados observables, sin juicios sobre la personalidad.",
+        "Asignar la evaluación únicamente a jefaturas del mismo sexo que la persona evaluada."
+      ],
+      "correct_index": 2,
+      "justification": "Describir hechos y resultados concretos reduce la influencia de los estereotipos de género en el lenguaje de la evaluación. Las demás opciones no corrigen el sesgo o lo trasladan a la trabajadora.",
+      "topic": "Evaluación del desempeño",
+      "difficulty": "alta",
+      "legal_source": null
+    },
+    {
+      "statement": "Según el modelo social de la discapacidad, ¿dónde se ubica principalmente el problema que limita la participación laboral?",
+      "options": [
+        "En la falta de esfuerzo de la persona para adaptarse al puesto de trabajo.",
+        "En el diagnóstico médico, que determina qué puede o no puede hacer la persona.",
+        "En la decisión de la persona de solicitar o no un certificado de discapacidad.",
+        "En las barreras físicas, de comunicación y de actitud del entorno."
+      ],
+      "correct_index": 3,
+      "justification": "El modelo social sostiene que la discapacidad resulta de la interacción entre la persona y las barreras del entorno; eliminarlas hace posible la participación.",
+      "topic": "Modelo social",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "¿Qué es un ajuste razonable?",
+      "options": [
+        "Una adaptación necesaria del puesto o del entorno para que una persona con discapacidad trabaje en igualdad, sin carga desproporcionada.",
+        "Una reducción del salario proporcional a las tareas que la persona con discapacidad no puede realizar.",
+        "Un traslado automático de la persona con discapacidad a un puesto administrativo de menor riesgo.",
+        "Un beneficio voluntario que la empresa otorga solo cuando le sobra presupuesto."
+      ],
+      "correct_index": 0,
+      "justification": "El ajuste razonable es una modificación adecuada y necesaria que permite trabajar en igualdad de condiciones, sin imponer una carga desproporcionada.",
+      "topic": "Ajustes razonables",
+      "difficulty": "baja",
+      "legal_source": null
+    },
+    {
+      "statement": "Un técnico de planta pierde parte de su audición. ¿Cuál es la actuación correcta de la empresa?",
+      "options": [
+        "Trasladarlo de inmediato a bodega, porque la seguridad está primero.",
+        "Evaluar el puesto con salud ocupacional y con él, e implementar ajustes como alarmas luminosas.",
+        "Sugerirle una jubilación anticipada para evitar riesgos y costos de adaptación.",
+        "Mantenerlo en su puesto sin cambios y pedirle que esté más atento a las alarmas."
+      ],
+      "correct_index": 1,
+      "justification": "La decisión debe basarse en una evaluación individual del puesto, con participación de la persona, y en ajustes razonables que garanticen su seguridad, sin excluirla por suposiciones ni dejarla expuesta a riesgos.",
+      "topic": "Seguridad industrial inclusiva",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "Una jefatura decide no enviar al campo a un ingeniero con discapacidad física «por su propio bien», sin preguntarle ni evaluar el puesto. ¿Qué tipo de barrera representa esta decisión?",
+      "options": [
+        "Barrera arquitectónica, porque el campamento no cuenta con rampas.",
+        "Barrera actitudinal, por sobreprotección basada en suposiciones.",
+        "Barrera tecnológica, porque faltan programas accesibles en el campo.",
+        "Barrera de comunicación, porque no existe intérprete en el proyecto."
+      ],
+      "correct_index": 1,
+      "justification": "La sobreprotección que decide por la persona sin evaluar ni consultar es una barrera actitudinal: limita oportunidades a partir de suposiciones sobre lo que la persona puede hacer.",
+      "topic": "Barreras actitudinales",
+      "difficulty": "alta",
+      "legal_source": null
+    },
+    {
+      "statement": "¿Quién debe conocer la información sobre la condición de salud o discapacidad de una persona trabajadora?",
+      "options": [
+        "Todo el equipo de trabajo, para que sepa cómo tratarla en el día a día.",
+        "Todas las jefaturas de la empresa, para planificar futuros traslados.",
+        "Los compañeros de cuadrilla, aunque la persona no haya dado su autorización.",
+        "Solo el personal que la necesita para implementar ajustes o garantizar la seguridad."
+      ],
+      "correct_index": 3,
+      "justification": "La información de salud es reservada. Solo debe conocerla quien la necesita para fines concretos, y la persona decide qué compartir con su equipo.",
+      "topic": "Confidencialidad de datos de salud",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "Según el Convenio 156 de la OIT, ¿qué afirmación sobre las responsabilidades familiares es correcta?",
+      "options": [
+        "No constituyen, por sí mismas, una causa justificada para terminar la relación de trabajo.",
+        "Solo protegen a las trabajadoras que tienen hijos menores a su cargo.",
+        "Permiten al empleador reducir la remuneración de quien las tiene.",
+        "Justifican excluir a la persona de trabajos en campo sin consultarla."
+      ],
+      "correct_index": 0,
+      "justification": "El Convenio 156 establece que las responsabilidades familiares no deben constituir, por sí mismas, causa justificada para terminar la relación de trabajo, y se aplica por igual a hombres y mujeres.",
+      "topic": "Convenio 156",
+      "difficulty": "baja",
+      "legal_source": "Convenio 156 de la OIT"
+    },
+    {
+      "statement": "¿Cuál es la diferencia entre conciliación y corresponsabilidad?",
+      "options": [
+        "Son sinónimos y se refieren a los permisos de maternidad que otorga la empresa.",
+        "La conciliación es obligatoria y la corresponsabilidad está prohibida en el sector privado.",
+        "La conciliación armoniza trabajo y vida familiar; la corresponsabilidad reparte el cuidado entre mujeres y hombres, familias, empresas y Estado.",
+        "La conciliación aplica solo a hombres y la corresponsabilidad solo a mujeres trabajadoras."
+      ],
+      "correct_index": 2,
+      "justification": "La conciliación busca armonizar las esferas laboral y familiar; la corresponsabilidad asegura que el cuidado se reparta de forma equitativa, evitando que las medidas recaigan solo en las mujeres.",
+      "topic": "Conciliación y corresponsabilidad",
+      "difficulty": "alta",
+      "legal_source": "Convenio 156 de la OIT"
+    },
+    {
+      "statement": "En una operación petrolera con rotaciones, ¿cuál de las siguientes medidas favorece más la conciliación con un costo organizacional bajo?",
+      "options": [
+        "Cambiar las rotaciones según las necesidades de cada semana, sin aviso previo.",
+        "Prohibir el uso de teléfonos y de internet en el campamento en horas de descanso.",
+        "Concentrar las capacitaciones obligatorias en los días de descanso del personal.",
+        "Publicar el calendario de rotaciones con varias semanas de anticipación."
+      ],
+      "correct_index": 3,
+      "justification": "La previsibilidad permite a las familias organizarse y tiene un costo bajo. Las demás medidas dificultan la conciliación.",
+      "topic": "Turnos rotativos",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "Un operador solicita intercambiar turnos con un compañero dispuesto para cuidar a su familia durante un tratamiento médico. No existe procedimiento escrito. ¿Cuál es la respuesta más adecuada de la coordinación?",
+      "options": [
+        "Negarlo para evitar que otros trabajadores presenten pedidos similares.",
+        "Aprobarlo verificando los requisitos técnicos y de descanso, documentarlo y proponer un procedimiento general.",
+        "Aprobarlo de manera informal y pedir que no se comente con el resto del equipo.",
+        "Recomendarle que su pareja asuma el cuidado, porque esa tarea le corresponde a ella."
+      ],
+      "correct_index": 1,
+      "justification": "La solución documentada y viable respeta el Convenio 156 y la corresponsabilidad, y proponer un procedimiento general evita favoritismos. Negar sin razón operativa, actuar de forma informal o asignar el cuidado a la mujer son prácticas inadecuadas.",
+      "topic": "Intercambio de turnos",
+      "difficulty": "alta",
+      "legal_source": "Convenio 156 de la OIT"
+    },
+    {
+      "statement": "¿Qué indica el Acuerdo Ministerial MDT-2025-006, reformado, sobre la modalidad de la capacitación obligatoria?",
+      "options": [
+        "Que debe ser exclusivamente presencial y sincrónica en las instalaciones del empleador.",
+        "Que solo puede impartirse en línea mediante plataformas certificadas por el Estado.",
+        "Que puede ser presencial, virtual o híbrida, y sincrónica o asincrónica.",
+        "Que solo es válida si se realiza en una única jornada de 40 horas consecutivas."
+      ],
+      "correct_index": 2,
+      "justification": "La norma permite modalidades presencial, virtual o híbrida, sincrónica o asincrónica, con una carga horaria entre 10 y 40 horas anuales según la planificación del empleador.",
+      "topic": "Modalidad de la capacitación",
+      "difficulty": "media",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "Una empresa ofrece medidas de flexibilidad horaria y permisos de cuidado solo a sus trabajadoras, bajo el argumento de que «son ellas quienes cuidan». ¿Cuál es el análisis más acertado?",
+      "options": [
+        "Reproduce el estereotipo de que el cuidado es tarea femenina y contradice la corresponsabilidad.",
+        "Es una buena práctica, porque protege a quienes asumen la mayor parte del cuidado.",
+        "Es indiferente, porque los hombres no suelen solicitar este tipo de medidas.",
+        "Es correcta, porque el Convenio 156 se aplica únicamente a las mujeres."
+      ],
+      "correct_index": 0,
+      "justification": "El Convenio 156 se aplica por igual a hombres y mujeres. Limitar las medidas a las mujeres refuerza la división sexual del cuidado y puede perjudicar su trayectoria profesional.",
+      "topic": "Corresponsabilidad",
+      "difficulty": "alta",
+      "legal_source": "Convenio 156 de la OIT"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+
+ RUN  v5.1.2 /home/user/higiasa-academy
+
+ ✓ tests/unit/schemas.test.ts > registro de participante > acepta datos válidos y normaliza correo y código 6ms
+ ✓ tests/unit/schemas.test.ts > registro de participante > rechaza contraseñas débiles 1ms
+ ✓ tests/unit/schemas.test.ts > registro de participante > no permite usar la cédula como contraseña 0ms
+ ✓ tests/unit/schemas.test.ts > registro de participante > exige aceptar el aviso de privacidad y una cédula válida 0ms
+ ✓ tests/unit/schemas.test.ts > registro de participante > exige que las contraseñas coincidan 0ms
+ ✓ tests/unit/schemas.test.ts > empresa > acepta horas entre 10 y 40 1ms
+ ✓ tests/unit/schemas.test.ts > empresa > rechaza RUC inválido 0ms
+ ✓ tests/unit/schemas.test.ts > regla normativa > separa periodo de ejecución y plazo de reporte 1ms
+ ✓ tests/unit/schemas.test.ts > regla normativa > máximo ≥ mínimo; máximo vacío = sin máximo 0ms
+ ✓ tests/unit/schemas.test.ts > capacitación externa > exige al menos un literal y duración positiva 17ms
+ ✓ tests/unit/storage-time.test.ts > validación de evidencias por firma del archivo > detecta PDF, PNG y JPEG por contenido 1ms
+ ✓ tests/unit/storage-time.test.ts > validación de evidencias por firma del archivo > rechaza un ejecutable renombrado como PDF y archivos grandes 7ms
+ ✓ tests/unit/storage-time.test.ts > zona horaria America/Guayaquil > formatea en hora de Ecuador (UTC-5) 11ms
+ ✓ tests/unit/storage-time.test.ts > zona horaria America/Guayaquil > ecToday devuelve AAAA-MM-DD 1ms
+ ✓ tests/unit/certificado.test.ts > 8. QR del certificado > el QR decodifica la URL pública de verificación del código 83ms
+ ✓ tests/unit/reports.test.ts > matriz por empresa y periodo > respeta el mapeo configurable (orden, etiquetas, inclusión) 6ms
+ ✓ tests/unit/reports.test.ts > matriz por empresa y periodo > CSV con BOM, escapado y protección contra fórmulas 1ms
+ ✓ tests/unit/reports.test.ts > matriz por empresa y periodo > Excel legible con los encabezados y valores 70ms
+ ✓ tests/unit/reports.test.ts > matriz por empresa y periodo > PDF válido 36ms
+ ✓ tests/unit/totp.test.ts > TOTP de pruebas (vectores RFC 6238, SHA-1) > coincide con los vectores oficiales 2ms
+ ✓ tests/unit/certificado.test.ts > 8. QR del certificado > genera un PDF A4 horizontal de una página 131ms
+ ✓ tests/unit/ec.test.ts > cédula ecuatoriana (módulo 10) > acepta cédulas con dígito verificador correcto 1ms
+ ✓ tests/unit/ec.test.ts > cédula ecuatoriana (módulo 10) > rechaza dígito verificador incorrecto, provincia o longitud inválidas 0ms
+ ✓ tests/unit/ec.test.ts > RUC > acepta RUC de sociedad privada y persona natural 0ms
+ ✓ tests/unit/ec.test.ts > RUC > rechaza establecimiento 000, longitud y persona natural con cédula inválida 0ms
+ ✓ tests/unit/ec.test.ts > pasaporte y enmascarado > valida pasaportes alfanuméricos 0ms
+ ✓ tests/unit/ec.test.ts > pasaporte y enmascarado > enmascara la identificación 0ms
+
+ Test Files  6 passed (6)
+      Tests  27 passed (27)
+   Start at  20:04:44
+   Duration  636ms (import 43%, tests 32%, transform 24%, worker 1%)
+

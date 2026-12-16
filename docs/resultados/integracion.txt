@@ -1,0 +1,54 @@
+
+ RUN  v5.1.2 /home/user/higiasa-academy
+
+seed.sql generado: 5 módulos, 13 usuarios.
+◇ injected env (16) from .env.local
+Aplicando 20261216000001_core.sql... ok
+Aplicando 20261216000002_course.sql... ok
+Aplicando 20261216000003_external_certs_reports.sql... ok
+Aplicando 20261216000004_functions.sql... ok
+Aplicando 20261216000005_storage.sql... ok
+Aplicando 20261216000006_company_logo.sql... ok
+Cargando semilla... ok
+ ✓ tests/integration/01-registro.test.ts > 1-3. Registro con código, aprobación y códigos inválidos o revocados > rechaza un código inexistente, revocado o con RUC que no coincide 86ms
+ ✓ tests/integration/01-registro.test.ts > 1-3. Registro con código, aprobación y códigos inválidos o revocados > las funciones de registro no están disponibles para usuarios anónimos 6ms
+ ✓ tests/integration/01-registro.test.ts > 1-3. Registro con código, aprobación y códigos inválidos o revocados > un registro con código válido queda PENDIENTE, con aceptación del aviso versionada 97ms
+ ✓ tests/integration/01-registro.test.ts > 1-3. Registro con código, aprobación y códigos inválidos o revocados > detecta duplicados por identificación y por correo 8ms
+ ✓ tests/integration/01-registro.test.ts > 1-3. Registro con código, aprobación y códigos inválidos o revocados > un participante registrado no puede unirse con un código revocado 72ms
+ ✓ tests/integration/01-registro.test.ts > 1-3. Registro con código, aprobación y códigos inválidos o revocados > solo el administrador de la empresa, con MFA, aprueba el registro 161ms
+ ✓ tests/integration/02-aislamiento.test.ts > 9. Aislamiento entre empresas y entre personas (RLS) > un participante solo ve su propia membresía y perfil 66ms
+ ✓ tests/integration/02-aislamiento.test.ts > 9. Aislamiento entre empresas y entre personas (RLS) > un participante no puede operar sobre la membresía de otra persona 31ms
+ ✓ tests/integration/02-aislamiento.test.ts > 9. Aislamiento entre empresas y entre personas (RLS) > un participante no puede auto-aprobarse ni cambiar su empresa 16ms
+ ✓ tests/integration/02-aislamiento.test.ts > 9. Aislamiento entre empresas y entre personas (RLS) > el administrador de una empresa no ve datos de otra 42ms
+ ✓ tests/integration/02-aislamiento.test.ts > 9. Aislamiento entre empresas y entre personas (RLS) > anónimos no leen datos personales 14ms
+ ✓ tests/integration/02-aislamiento.test.ts > 9. Aislamiento entre empresas y entre personas (RLS) > las preguntas y la retroalimentación de casos no son legibles por participantes 17ms
+ ✓ tests/integration/02-aislamiento.test.ts > 9. Aislamiento entre empresas y entre personas (RLS) > no se publica un listado de empresas ni de códigos 48ms
+ ✓ tests/integration/03-curso.test.ts > 4-6. Curso: avance, calificación en servidor y horas sin duplicar > no permite la evaluación del módulo sin completar las lecciones, ni lecciones bloqueadas 66ms
+ ✓ tests/integration/03-curso.test.ts > 4-6. Curso: avance, calificación en servidor y horas sin duplicar > 5. las preguntas llegan sin respuestas correctas y se califican en el servidor 108ms
+ ✓ tests/integration/03-curso.test.ts > 4-6. Curso: avance, calificación en servidor y horas sin duplicar > agota intentos y requiere recuperación autorizada por el administrador 98ms
+ ✓ tests/integration/03-curso.test.ts > 4-6. Curso: avance, calificación en servidor y horas sin duplicar > 6. el tiempo activo no se duplica con sesiones simultáneas ni cuenta inactividad 2247ms
+ ✓ tests/integration/03-curso.test.ts > 4-6. Curso: avance, calificación en servidor y horas sin duplicar > 6. las horas reconocidas por módulo no se duplican 30ms
+ ✓ tests/integration/03-curso.test.ts > 4-6. Curso: avance, calificación en servidor y horas sin duplicar > 4. se retoma el curso desde otro dispositivo en la misma lección 47ms
+ ✓ tests/integration/03-curso.test.ts > 4-6. Curso: avance, calificación en servidor y horas sin duplicar > los casos devuelven consecuencia y retroalimentación solo después de responder 145ms
+ ✓ tests/integration/04-certificado.test.ts > 7-8. Certificado: emisión condicionada y verificación pública con datos mínimos > 7. no se emite si falta alguna condición; se emite al cumplir todas 787ms
+ ✓ tests/integration/04-certificado.test.ts > 7-8. Certificado: emisión condicionada y verificación pública con datos mínimos > 8. la verificación devuelve solo nombre, curso, horas, fecha y estado 11ms
+ ✓ tests/integration/04-certificado.test.ts > 7-8. Certificado: emisión condicionada y verificación pública con datos mínimos > 8. límite de consultas por IP 71ms
+ ✓ tests/integration/04-certificado.test.ts > 7-8. Certificado: emisión condicionada y verificación pública con datos mínimos > revocación y reemisión con motivo, autor y fecha 57ms
+ ✓ tests/integration/05-externas-reglas.test.ts > 6. Capacitaciones externas: evidencia, validación y sin duplicar horas > exige evidencia, fecha del periodo y no futura 64ms
+ ✓ tests/integration/05-externas-reglas.test.ts > 6. Capacitaciones externas: evidencia, validación y sin duplicar horas > no duplica la misma capacitación y solo cuentan las validadas 76ms
+ ✓ tests/integration/05-externas-reglas.test.ts > 6. Capacitaciones externas: evidencia, validación y sin duplicar horas > una capacitación rechazada no cuenta y puede volver a cargarse con nueva evidencia 55ms
+ ✓ tests/integration/05-externas-reglas.test.ts > 11. Reglas normativas editables y separadas por periodo > el superadministrador edita la regla; otros roles no 68ms
+ ✓ tests/integration/05-externas-reglas.test.ts > 11. Reglas normativas editables y separadas por periodo > 2025 y 2026 tienen reglas y plazos de reporte distintos 3ms
+ ✓ tests/integration/05-externas-reglas.test.ts > 11. Reglas normativas editables y separadas por periodo > las horas planificadas se validan contra la regla del periodo 48ms
+ ✓ tests/integration/05-externas-reglas.test.ts > 11. Reglas normativas editables y separadas por periodo > las políticas internas son configurables solo por el superadministrador 57ms
+ ✓ tests/integration/06-reportes.test.ts > 10. Exportaciones y reporte SUT > la matriz contiene solo personas de la empresa y del periodo 116ms
+ ✓ tests/integration/06-reportes.test.ts > 10. Exportaciones y reporte SUT > no se puede marcar el reporte SUT como presentado sin comprobante 48ms
+ ✓ tests/integration/06-reportes.test.ts > 10. Exportaciones y reporte SUT > formulario de derechos del titular con límite diario 21ms
+ ✓ tests/integration/06-reportes.test.ts > 10. Exportaciones y reporte SUT > las correcciones manuales quedan auditadas con motivo 48ms
+ ✓ tests/integration/07-persistencia.test.ts > 12. Los datos persisten tras reiniciar los servicios > detiene y vuelve a iniciar PostgreSQL, Auth y PostgREST sin perder datos 5017ms
+
+ Test Files  7 passed (7)
+      Tests  36 passed (36)
+   Start at  20:03:01
+   Duration  11.49s (tests 95%, import 4%)
+

@@ -1,0 +1,28 @@
+seed.sql generado: 5 módulos, 13 usuarios.
+◇ injected env (16) from .env.local
+Aplicando 20261216000001_core.sql... ok
+Aplicando 20261216000002_course.sql... ok
+Aplicando 20261216000003_external_certs_reports.sql... ok
+Aplicando 20261216000004_functions.sql... ok
+Aplicando 20261216000005_storage.sql... ok
+Aplicando 20261216000006_company_logo.sql... ok
+Cargando semilla... ok
+
+Running 14 tests using 1 worker
+
+  ✓   1 [chromium] › tests/e2e/01-registro.spec.ts:22:7 › Registro con código de empresa › 3. rechaza un código inexistente o revocado (1.0s)
+  ✓   2 [chromium] › tests/e2e/01-registro.spec.ts:29:7 › Registro con código de empresa › valida en el cliente la cédula y la contraseña (313ms)
+  ✓   3 [chromium] › tests/e2e/01-registro.spec.ts:38:7 › Registro con código de empresa › 1. registro con código válido → correo de verificación → queda PENDIENTE (887ms)
+  ✓   4 [chromium] › tests/e2e/01-registro.spec.ts:53:7 › Registro con código de empresa › detecta registro duplicado (505ms)
+  ✓   5 [chromium] › tests/e2e/02-aprobacion.spec.ts:5:7 › Aprobación por el administrador de empresa › el panel de empresa exige MFA (600ms)
+  ✓   6 [chromium] › tests/e2e/02-aprobacion.spec.ts:12:7 › Aprobación por el administrador de empresa › 2. el administrador aprueba el registro pendiente (1.9s)
+  ✓   7 [chromium] › tests/e2e/02-aprobacion.spec.ts:31:7 › Aprobación por el administrador de empresa › un administrador no accede al panel de otra empresa (766ms)
+  ✓   8 [chromium] › tests/e2e/03-curso-movil.spec.ts:5:7 › Curso › 4. se retoma desde el celular con «CONTINUAR MI CAPACITACIÓN» (1.6s)
+  ✓   9 [chromium] › tests/e2e/03-curso-movil.spec.ts:32:7 › Curso › 5. la evaluación no expone respuestas correctas y se califica en el servidor (1.8s)
+  ✓  10 [chromium] › tests/e2e/04-certificado.spec.ts:5:7 › Certificado y verificación pública › 7-8. descarga el PDF y la verificación muestra solo datos mínimos (992ms)
+  ✓  11 [chromium] › tests/e2e/04-certificado.spec.ts:33:7 › Certificado y verificación pública › 7. sin todas las condiciones no hay certificado (572ms)
+  ✓  12 [chromium] › tests/e2e/05-exportaciones.spec.ts:6:7 › Exportaciones y configuración › 10. matriz en CSV, Excel y PDF solo con datos de la empresa (1.0s)
+  ✓  13 [chromium] › tests/e2e/05-exportaciones.spec.ts:37:7 › Exportaciones y configuración › un participante no puede exportar (424ms)
+  ✓  14 [chromium] › tests/e2e/05-exportaciones.spec.ts:43:7 › Exportaciones y configuración › 11. el superadministrador edita la regla normativa desde la interfaz (1.5s)
+
+  14 passed (17.2s)

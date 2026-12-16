@@ -1,0 +1,510 @@
+{
+  "code": "M3",
+  "position": 3,
+  "title": "Erradicación de la violencia y no discriminación laboral",
+  "topic_code": "c",
+  "description": "Este módulo desarrolla el tema obligatorio c) del artículo 3 reformado del Acuerdo Ministerial MDT-2025-006. Explica cómo reconocer la violencia, el acoso y la discriminación en el entorno industrial y petrolero, qué deben hacer el empleador y las jefaturas para prevenirlos y cómo actuar frente a un caso con confidencialidad y sin represalias.",
+  "objectives": [
+    "Al finalizar, la persona participante podrá identificar las formas de violencia y acoso laboral y sexual descritas en el Convenio 190 de la OIT en situaciones propias de plantas, talleres y campamentos.",
+    "Al finalizar, la persona participante podrá diferenciar la discriminación directa, indirecta e interseccional de los requisitos inherentes a un puesto de trabajo.",
+    "Al finalizar, la persona participante podrá explicar las obligaciones preventivas del empleador, incluido el Protocolo de prevención y la capacitación anual obligatoria.",
+    "Al finalizar, la persona participante podrá aplicar los pasos de actuación y denuncia respetando la confidencialidad, el debido proceso y la prohibición de represalias.",
+    "Al finalizar, la persona participante podrá seleccionar estrategias de intervención como testigo y como jefatura ante situaciones de violencia o discriminación."
+  ],
+  "minutes_plan": {
+    "lectura": 50,
+    "casos": 30,
+    "actividades": 15,
+    "evaluacion": 25
+  },
+  "instructional_rationale": "Las cuatro lecciones suman cerca de 3.700 palabras de texto técnico-normativo. A una velocidad de lectura comprensiva de 150 a 180 palabras por minuto, la lectura lineal tomaría entre 21 y 25 minutos; se asignan 50 minutos porque el contenido exige lectura de estudio: pausas para revisar tablas, relacionar los conceptos con la propia operación y tomar notas, lo que duplica aproximadamente el tiempo de lectura simple. Los tres casos prácticos reciben 10 minutos cada uno (30 en total), tiempo suficiente para leer un contexto de unas 200 palabras, analizar tres alternativas, elegir y revisar la retroalimentación de cada consecuencia. La actividad de reflexión dispone de 15 minutos para que la persona redacte una respuesta aplicada a su puesto. La evaluación de 20 preguntas de opción múltiple recibe 25 minutos, a razón de algo más de un minuto por pregunta, considerando que varias presentan situaciones que requieren análisis. La distribución total suma exactamente 120 minutos.",
+  "lessons": [
+    {
+      "title": "3.1 Violencia y acoso en el mundo del trabajo: conceptos, formas y espacios",
+      "estimated_minutes": 13,
+      "content_md": "## Por qué hablar de violencia en el trabajo\n\nLa violencia laboral rara vez empieza con un golpe. Casi siempre comienza con conductas que se toleran porque \"así ha sido siempre\": un apodo humillante en la cuadrilla, un comentario sobre el cuerpo de una compañera en el comedor del campamento, un supervisor que grita frente a todos o un mensaje insinuante enviado de madrugada. Cuando estas conductas se normalizan, escalan, y terminan afectando la salud de las personas, la seguridad de la operación y el clima de toda la organización.\n\nEn el sector industrial y petrolero el riesgo tiene rasgos propios: equipos mayoritariamente masculinos, jerarquías muy marcadas, jornadas largas, turnos rotativos, aislamiento geográfico, convivencia prolongada en campamentos y presencia constante de contratistas. Ninguno de estos factores causa violencia por sí mismo, pero todos pueden facilitarla si la organización no actúa de manera preventiva.\n\n## Qué entiende el Convenio 190 de la OIT por violencia y acoso\n\nEl **Convenio 190 de la OIT sobre la eliminación de la violencia y el acoso en el mundo del trabajo** ofrece el marco internacional de referencia. Define la violencia y el acoso como un conjunto de comportamientos y prácticas inaceptables, o de amenazas de tales comportamientos y prácticas, ya sea que se manifiesten **una sola vez o de manera repetida**, que tengan por objeto, causen o sean susceptibles de causar un **daño físico, psicológico, sexual o económico**. Incluye expresamente la violencia y el acoso por razón de género.\n\nDe esta definición se desprenden tres ideas prácticas:\n\n1. **No hace falta repetición para que exista violencia.** Un solo hecho grave, como un tocamiento no consentido, basta.\n2. **Importa el efecto, no solo la intención.** La frase \"era una broma\" no elimina el daño causado.\n3. **El daño puede ser económico.** Negar turnos, horas extra o bonos como castigo también es una forma de violencia.\n\n## Formas frecuentes de violencia y acoso\n\n| Forma | Ejemplos en el entorno industrial o petrolero |\n|---|---|\n| Física | Empujones, bloqueo del paso en una pasarela, lanzar herramientas, sujetar a alguien contra su voluntad |\n| Psicológica | Gritos, insultos, humillaciones públicas en la charla de seguridad, amenazas de despido, aislamiento deliberado de una persona del equipo |\n| Sexual | Comentarios sobre el cuerpo, chistes sexuales, exhibir pornografía en el cuarto de control, tocamientos, propuestas insistentes, condicionar beneficios a favores sexuales |\n| Económica | Asignar sistemáticamente menos horas extra, retener viáticos, negar la rotación que corresponde como represalia |\n| Digital | Difundir fotos sin consentimiento en grupos de mensajería, mensajes insistentes fuera de horario, burlas en redes sociales sobre un compañero |\n\n## Acoso laboral y acoso sexual: dos figuras distintas\n\n**Acoso laboral** es el comportamiento hostil, reiterado o de especial gravedad, dirigido contra una persona o un grupo, que menoscaba su dignidad, la aísla, la desacredita o la empuja a abandonar el puesto. Puede ser descendente (de jefatura a trabajador), horizontal (entre pares) o ascendente (de un equipo contra su jefatura).\n\n**Acoso sexual** es toda conducta de naturaleza sexual no deseada. Suele presentarse de dos formas:\n\n- **Chantaje o \"quid pro quo\":** quien tiene poder condiciona un beneficio (contratación, renovación, cambio de turno, ascenso) o evita un perjuicio a cambio de un favor sexual.\n- **Ambiente hostil:** conductas sexuales que vuelven el entorno intimidante u ofensivo, aunque no exista una petición directa: calendarios con desnudos en el taller, comentarios constantes, miradas lascivas en el comedor.\n\nEl acoso sexual puede afectar a cualquier persona, pero de forma desproporcionada afecta a mujeres, sobre todo en ocupaciones donde son minoría. Por eso el Convenio 190 pide abordar la violencia con **perspectiva de género**.\n\n## Dónde ocurre: el \"mundo del trabajo\" es más que el lugar de trabajo\n\nEl Convenio 190 adopta una noción amplia. La violencia y el acoso que deben prevenirse son los que ocurren **durante el trabajo, en relación con el trabajo o como resultado de él**, por ejemplo:\n\n- en la planta, el pozo, la bodega o la oficina;\n- en lugares donde se paga a la persona, donde descansa o come, y en vestidores e instalaciones sanitarias;\n- en desplazamientos, viajes, capacitaciones y eventos relacionados con el trabajo, incluida la fiesta de fin de año;\n- en las comunicaciones de trabajo, incluidas las realizadas por medios digitales;\n- en el alojamiento proporcionado por el empleador, como los campamentos;\n- en los trayectos entre el domicilio y el lugar de trabajo.\n\nEsto es especialmente relevante para quienes viven varios días en un campamento: el dormitorio, la sala de recreación y el transporte en buseta forman parte del mundo del trabajo.\n\n## A quiénes protege\n\nLa protección no depende del tipo de contrato. Alcanza a trabajadores con cualquier modalidad contractual, personas en formación, pasantes y aprendices, personas cuyo empleo ha terminado, voluntarios, postulantes a un empleo y también a quienes ejercen la autoridad del empleador. Además, la violencia puede provenir de **terceros**: personal de contratistas, clientes, proveedores, fiscalizadores o miembros de la comunidad.\n\n## Señales de alerta para reconocerla a tiempo\n\n- Una persona que antes participaba deja de hablar en reuniones o pide cambiar de cuadrilla sin explicación.\n- Aumento de ausencias, errores o incidentes de seguridad en alguien que antes era confiable.\n- Bromas recurrentes dirigidas siempre a la misma persona.\n- Grupos de mensajería donde circulan imágenes o comentarios sobre compañeras.\n- Una jefatura que solo asigna tareas degradantes o imposibles a una persona concreta.\n\n> La violencia que se tolera se convierte en norma. Reconocerla con precisión es el primer paso para prevenirla.\n\n## Idea clave para su puesto\n\nPregúntese siempre: ¿esta conducta es no deseada?, ¿afecta la dignidad, la salud o las condiciones de trabajo de alguien?, ¿ocurre en un espacio o canal vinculado al trabajo? Si la respuesta es sí, está frente a una situación que la organización debe atender, sin importar el cargo de quien la comete."
+    },
+    {
+      "title": "3.2 Discriminación laboral: directa, indirecta e interseccional",
+      "estimated_minutes": 12,
+      "content_md": "## Qué es discriminar en el trabajo\n\nDiscriminar es dar un **trato diferente y desfavorable** a una persona, sin una justificación objetiva y razonable, por una característica personal que no tiene relación con su capacidad para hacer el trabajo. También se discrimina cuando se aplica la misma regla a personas en situaciones distintas y eso produce un resultado desigual.\n\nLa **Constitución de la República del Ecuador** reconoce la igualdad formal y material y prohíbe la discriminación por razones como etnia, lugar de nacimiento, edad, sexo, identidad de género, identidad cultural, estado civil, idioma, religión, ideología, filiación política, condición socioeconómica, condición migratoria, orientación sexual, estado de salud, portar VIH, discapacidad o diferencia física, entre otras. En el plano internacional, el **Convenio 111 de la OIT** sobre la discriminación en el empleo y la ocupación obliga a promover la igualdad de oportunidades y de trato en el acceso al empleo, la formación profesional y las condiciones de trabajo.\n\n## Discriminación directa\n\nOcurre cuando una persona recibe un trato menos favorable **de manera explícita** por una característica protegida. Es la más fácil de identificar.\n\nEjemplos:\n\n- Un aviso de empleo para técnico instrumentista que dice \"solo varones\".\n- Descartar a una postulante para operadora de planta porque está embarazada.\n- No renovar el contrato de un trabajador después de que comunicó que vive con VIH.\n- Negar el ascenso a supervisor a un trabajador \"porque ya pasa de los cincuenta\".\n\n## Discriminación indirecta\n\nEs más sutil. Se produce cuando una regla, criterio o práctica **aparentemente neutral** coloca en desventaja particular a un grupo de personas y no está justificada por una necesidad real del puesto, o cuando existe otra forma menos perjudicial de lograr el mismo objetivo.\n\nEjemplos:\n\n- Exigir una estatura mínima para operar un montacargas, cuando la cabina es regulable y la estatura no tiene relación con la seguridad.\n- Programar todas las capacitaciones de certificación técnica fuera del horario y en otra ciudad, lo que excluye de hecho a quienes tienen responsabilidades de cuidado.\n- Otorgar el bono de desempeño solo a quienes no tuvieron ninguna ausencia en el año, incluyendo las ausencias por licencias legales.\n- Entregar equipos de protección personal en una sola talla \"estándar\", lo que deja a muchas mujeres y personas de contextura pequeña con equipos que no ajustan y que, por tanto, no protegen.\n\nLa pregunta útil para detectarla es: **¿a quién deja afuera esta regla y es realmente necesaria tal como está redactada?**\n\n## Requisitos inherentes al puesto: lo que no es discriminación\n\nEl Convenio 111 aclara que las distinciones basadas en las **calificaciones exigidas para un empleo determinado** no se consideran discriminación. Exigir una licencia profesional para conducir un tanquero, una certificación para trabajos en altura o una evaluación médica ocupacional vinculada a riesgos concretos del puesto es legítimo, siempre que:\n\n- el requisito responda a una tarea real y esencial;\n- se aplique a todas las personas por igual;\n- sea proporcional al riesgo que busca controlar;\n- se evalúe a la persona individualmente y no por estereotipos sobre su grupo.\n\nDecir \"las mujeres no aguantan el campo\" es un estereotipo. Exigir que quien ocupe el puesto apruebe una prueba de aptitud física relacionada con las tareas reales, aplicada a todos, es un requisito objetivo.\n\n## Discriminación interseccional\n\nAlgunas personas enfrentan varias formas de discriminación al mismo tiempo, y esas formas se refuerzan entre sí. Una trabajadora indígena, madre soltera y con estudios técnicos puede encontrar barreras que no viven ni las mujeres mestizas de la empresa ni los hombres indígenas. Mirar cada factor por separado no basta: hay que preguntarse cómo se combinan.\n\n## Otras conductas relacionadas\n\n- **Discriminación por asociación:** tratar peor a alguien por su vínculo con otra persona, por ejemplo, al trabajador que tiene un hijo con discapacidad.\n- **Discriminación por error:** tratar peor a alguien por una característica que se le atribuye equivocadamente.\n- **Órdenes de discriminar:** la jefatura que instruye a Talento Humano \"no me mandes mujeres para este proyecto\" también incurre en discriminación, aunque no ejecute directamente la decisión.\n\n## Cómo se ve en la práctica: casos ficticios breves\n\n**Planta Norte (ficticio).** La jefatura de mantenimiento asigna los trabajos de calibración, mejor valorados para el ascenso, siempre a los mismos técnicos varones, y a la única técnica le asigna inventarios. No hay una regla escrita; hay un patrón. Eso puede constituir discriminación y además afecta la trayectoria salarial de la trabajadora.\n\n**Petroandes Servicios S.A. (ficticio).** Un coordinador de campo bromea sobre el acento de un ayudante kichwa y lo deja fuera del grupo de mensajería del turno, por donde llegan las instrucciones. La exclusión tiene efectos operativos y de seguridad, y combina discriminación con acoso.\n\n## Medidas que sí funcionan\n\n1. Revisar perfiles de puesto, avisos y requisitos con la pregunta \"¿es esencial?\".\n2. Documentar los criterios con los que se asignan horas extra, turnos, capacitaciones y ascensos.\n3. Analizar periódicamente datos desagregados por sexo y otras variables, con enfoque de mejora y sin exponer a personas.\n4. Adaptar equipos de protección, instalaciones sanitarias y dormitorios a la diversidad real de la plantilla.\n5. Capacitar a jefaturas para que reconozcan sus propios sesgos.\n\n> Tratar igual a quienes están en situaciones distintas también puede producir desigualdad. La igualdad material exige mirar los resultados.\n\n## Idea clave para su puesto\n\nAntes de aplicar o proponer un criterio, pregúntese si podría explicarlo con argumentos objetivos frente a cualquier persona afectada. Si la única justificación es \"siempre se ha hecho así\" o una creencia sobre un grupo, es momento de revisarlo."
+    },
+    {
+      "title": "3.3 Prevención: el Protocolo, las obligaciones del empleador y el papel de las jefaturas",
+      "estimated_minutes": 13,
+      "content_md": "## Prevenir es más eficaz que sancionar\n\nUna organización que solo reacciona cuando llega una denuncia ya llegó tarde: hay una persona dañada, un equipo afectado y, muchas veces, una pérdida de confianza difícil de recuperar. La prevención busca que la violencia y la discriminación **no ocurran**, y que, si ocurren, se detecten y atiendan pronto.\n\nEl **Convenio 190 de la OIT** propone un enfoque **inclusivo, integrado y con perspectiva de género**. En términos prácticos, pide que el empleador adopte medidas apropiadas y acordes con su grado de control, entre ellas: contar con una política sobre violencia y acoso elaborada en consulta con las personas trabajadoras; tener en cuenta la violencia y los riesgos psicosociales en la gestión de la seguridad y salud en el trabajo; identificar peligros y evaluar riesgos, con participación de los trabajadores, y proporcionar información y capacitación.\n\n## El Protocolo de prevención en el marco ecuatoriano\n\nEn Ecuador, el **Protocolo de prevención de discriminación, violencia y acoso laboral** es uno de los instrumentos que el empleador debe gestionar. El Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo Ministerial MTDH-2026-049, reconoce que las horas de capacitación sobre el Protocolo y sobre el Plan de Igualdad pueden contabilizarse dentro de la capacitación anual obligatoria, **siempre que cubran los temas de los literales a) a d)** del artículo 3 reformado.\n\nLos contenidos mínimos exactos y los procedimientos formales que el Protocolo debe tener según la normativa vigente deben verificarse con el área jurídica de cada empresa. Lo que sigue son **buenas prácticas** ampliamente reconocidas para que un protocolo sea útil y no un documento archivado:\n\n| Elemento | Qué debería lograr |\n|---|---|\n| Declaración de compromiso | Que la alta dirección exprese tolerancia cero de manera visible y firmada |\n| Definiciones claras | Que cualquier persona sepa qué conductas son violencia, acoso o discriminación, con ejemplos del propio entorno |\n| Ámbito amplio | Que cubra campamentos, transporte, eventos, medios digitales y personal de contratistas |\n| Canales de denuncia | Varios canales accesibles, incluso uno que no pase por la cadena de mando directa |\n| Procedimiento | Etapas, responsables y tiempos internos conocidos de antemano |\n| Medidas de protección | Acciones inmediatas para proteger a quien denuncia sin perjudicarla |\n| Garantías | Confidencialidad, no represalias, debido proceso y no revictimización |\n| Seguimiento | Revisión periódica, indicadores internos y lecciones aprendidas |\n\n## La capacitación como medida preventiva obligatoria\n\nEl Acuerdo Ministerial MDT-2025-006, reformado, establece que la capacitación es **anual, continua y obligatoria**, con una carga horaria **entre 10 y 40 horas anuales** según la planificación del empleador, y que en el sector privado debe llegar a **todas las personas trabajadoras, a los miembros del directorio y al representante legal**. La falta de capacitación se califica como **infracción grave**; las sanciones específicas están pendientes de validación jurídica.\n\nLa inclusión del directorio y del representante legal no es un detalle: la cultura de una organización se define en la cúpula. Si quienes toman las decisiones no conocen el problema, difícilmente asignarán recursos para resolverlo.\n\n## Gestión del riesgo psicosocial en operaciones industriales\n\nLa violencia también se previene desde la organización del trabajo. Algunas medidas concretas:\n\n- **Evaluar los riesgos** de cada frente: campamentos con pocas mujeres, turnos nocturnos con supervisión reducida, trabajos en solitario, contacto con comunidades o clientes.\n- **Diseñar espacios seguros:** dormitorios con cerradura, baños y vestidores diferenciados y bien iluminados, rutas de transporte que no dejen a una persona sola con otra al final del recorrido.\n- **Incluir a contratistas:** exigir en los contratos el cumplimiento de la política y la participación de su personal en las capacitaciones.\n- **Normas de convivencia digital:** reglas para los grupos de mensajería del trabajo y horarios razonables de comunicación.\n- **Integrar el tema en las charlas de seguridad**, igual que se habla de bloqueo y etiquetado o de espacios confinados.\n\n## Responsabilidades de las jefaturas\n\nSupervisores, coordinadores, jefes de turno y gerentes son la primera línea de prevención. Su conducta enseña más que cualquier política escrita.\n\n**Lo que se espera de una jefatura:**\n\n1. **Dar ejemplo:** no hacer ni festejar chistes sexistas, racistas u homofóbicos.\n2. **Intervenir a tiempo:** cortar una conducta inapropiada en el momento, con firmeza y respeto.\n3. **Escuchar sin juzgar:** cuando alguien se acerca a contar algo, agradecer la confianza y no minimizar.\n4. **Derivar correctamente:** informar por los canales establecidos y orientar a la persona sobre cómo presentar su denuncia.\n5. **Proteger:** evitar que la persona afectada quede expuesta a quien señala, coordinando con Talento Humano.\n6. **Guardar reserva:** compartir la información solo con quienes deben conocerla.\n\n**Lo que una jefatura no debe hacer:**\n\n- Disuadir: \"piénsalo bien, vas a dañar la carrera de él\".\n- Investigar por su cuenta, interrogar a testigos o confrontar a las partes.\n- Proponer una \"conciliación\" informal entre la víctima y la persona señalada.\n- Cambiar de puesto, turno o campamento a la persona que denunció sin su acuerdo.\n- Ignorar el tema porque la persona señalada es \"un excelente técnico\".\n\n> Una jefatura que calla frente a la violencia comunica a todo el equipo que esa conducta está permitida.\n\n## Rol del directorio y de la representación legal\n\nQuienes dirigen la empresa deben asegurar que el Protocolo exista, se conozca y funcione; asignar presupuesto para capacitación y adecuación de instalaciones; pedir informes periódicos sobre la gestión de casos, sin datos que identifiquen a las personas, y garantizar que ninguna persona, por alto que sea su cargo, quede fuera del alcance de las reglas.\n\n## Idea clave para su puesto\n\nLa prevención es tarea de todos, pero se exige con mayor intensidad a quien tiene personas a su cargo. Si usted supervisa a otros, su silencio también es una decisión."
+    },
+    {
+      "title": "3.4 Cómo actuar: rutas de denuncia, confidencialidad, no represalias y rol de testigos",
+      "estimated_minutes": 12,
+      "content_md": "## Qué hacer si usted vive una situación de violencia, acoso o discriminación\n\nNo existe una única forma correcta de reaccionar. Cada persona tiene su propio tiempo y sus propias circunstancias. Sin embargo, algunos pasos ayudan a proteger su bienestar y a que la organización pueda actuar.\n\n1. **Priorice su seguridad.** Si existe un riesgo inmediato, aléjese, busque a una persona de confianza y pida apoyo al personal de seguridad física o al supervisor de guardia. En un campamento, no se quede a solas con la persona agresora.\n2. **Registre lo ocurrido lo antes posible.** Anote fecha, hora, lugar, qué se dijo o se hizo, quiénes estaban presentes y cómo se sintió. Conserve mensajes, correos, audios o capturas de pantalla sin alterarlos.\n3. **Busque apoyo.** Puede hablar con una persona de confianza, con el servicio médico o de bienestar de la empresa, o con un representante de los trabajadores.\n4. **Presente su denuncia por los canales establecidos.** Usted puede hacerlo aunque no tenga todas las pruebas; la organización tiene el deber de recibirla y gestionarla.\n\n**Los canales de denuncia de su empresa se muestran al final de esta lección; fueron configurados por su empleador.**\n\nAdemás de los canales internos, las personas trabajadoras conservan su derecho a acudir a la autoridad laboral y, cuando los hechos puedan constituir un delito, a las autoridades de justicia. Las vías externas y sus requisitos deben consultarse con asesoría jurídica (referencia pendiente de validación jurídica).\n\n## Qué ocurre después de una denuncia: principios del proceso\n\nAunque cada empresa define su procedimiento en el Protocolo, un proceso adecuado se guía por principios ampliamente reconocidos:\n\n| Principio | En la práctica |\n|---|---|\n| **Confidencialidad** | La información se comparte solo con quienes intervienen en la gestión del caso. Los expedientes se guardan con acceso restringido. |\n| **Celeridad y debida diligencia** | La denuncia se atiende sin demoras injustificadas y con seriedad, aunque la persona señalada tenga un cargo alto. |\n| **No revictimización** | No se obliga a la persona a repetir su relato una y otra vez, ni se la confronta con la persona señalada, ni se cuestiona su forma de vestir o de actuar. |\n| **Debido proceso** | La persona señalada conoce los hechos, puede presentar su versión y no se la sanciona sin un análisis objetivo. |\n| **Imparcialidad** | Quien investiga no tiene relación de amistad, parentesco o subordinación con las partes. |\n| **Protección** | Se adoptan medidas inmediatas, como separar turnos o frentes de trabajo, priorizando que la persona denunciante no salga perjudicada. |\n| **No represalias** | Nadie puede sufrir consecuencias negativas por denunciar de buena fe o por participar como testigo. |\n\n## Confidencialidad: un deber de todos\n\nLa confidencialidad no es solo responsabilidad del área de Talento Humano. Cualquier persona que conozca un caso, sea testigo, compañero o jefatura, debe abstenerse de comentarlo en el comedor, en el bus o en los grupos de mensajería. Difundir detalles de una denuncia puede exponer a la víctima, contaminar la investigación y vulnerar el derecho a la defensa de la persona señalada.\n\nLa confidencialidad tampoco significa silencio absoluto: la persona afectada puede buscar apoyo, y quienes gestionan el caso deben compartir lo estrictamente necesario para proteger y resolver.\n\n## No represalias: la garantía que hace funcionar todo el sistema\n\nSi denunciar trae consecuencias negativas, nadie volverá a hacerlo. Son represalias, entre otras:\n\n- trasladar a la persona denunciante a un frente más lejano o a un turno menos deseable sin su consentimiento;\n- excluirla de horas extra, capacitaciones o proyectos;\n- evaluarla negativamente de forma repentina;\n- aislarla socialmente, hacer comentarios sobre \"los que causan problemas\" o difundir rumores;\n- no renovar su contrato por haber denunciado.\n\nLas represalias pueden provenir de la jefatura, de los compañeros o del entorno de la persona señalada. La organización debe vigilar activamente que no ocurran, también semanas o meses después de cerrado el caso.\n\n## El rol de los testigos: no ser parte del silencio\n\nLa mayoría de situaciones de acoso ocurre delante de otras personas. Lo que hagan los testigos marca la diferencia. Una herramienta útil es la de las **cinco D**:\n\n1. **Distraer:** interrumpir la situación de forma indirecta, por ejemplo, llamando a la persona afectada para una tarea: \"Ana, te necesitan en el cuarto de control\".\n2. **Delegar:** pedir ayuda a alguien con autoridad, como el jefe de turno o el supervisor de seguridad.\n3. **Documentar:** anotar lo ocurrido o conservar evidencia, siempre respetando la voluntad de la persona afectada y sin difundirla.\n4. **Dirigirse:** decir claramente que la conducta no es aceptable, si es seguro hacerlo: \"Eso no se dice, compañero\".\n5. **Después, acompañar:** acercarse a la persona afectada, preguntarle cómo está, ofrecer apoyo y ofrecerse como testigo.\n\nNo todas las D son adecuadas en todo momento. Lo importante es no mirar hacia otro lado y no reírse de la \"broma\".\n\n## Si usted es la persona señalada\n\nRecibir una denuncia es difícil. Lo adecuado es colaborar con el proceso, presentar su versión con respeto, abstenerse de contactar a la persona denunciante o a los testigos para influir en ellos y cumplir las medidas de protección que se dispongan. Cualquier acción de presión puede constituir una nueva falta.\n\n## Idea clave para su puesto\n\nUsted no necesita tener certeza absoluta para hablar. La organización necesita conocer los hechos para actuar. Conozca los canales de su empresa, respete la confidencialidad y nunca castigue a quien se atreve a denunciar."
+    }
+  ],
+  "cases": [
+    {
+      "title": "Caso 1: Mensajes de madrugada en el campamento",
+      "estimated_minutes": 10,
+      "context": "Petroandes Servicios S.A. (empresa ficticia) opera un campamento en un bloque de la Amazonía donde trabajan unas ochenta personas en rotación; solo seis son mujeres. Daniela, técnica de laboratorio de 24 años, llegó hace tres semanas. Una noche, en la sala de recreación, le cuenta a su compañero Jorge que Raúl, jefe de turno de producción, le escribe por mensajería casi todas las noches después de las once: primero le preguntaba si estaba cómoda en el campamento; ahora le envía comentarios sobre su cuerpo y le insiste en que vaya a «conversar» a su habitación. Daniela le muestra a Jorge algunos mensajes. Le dice que no quiere «hacer problema» porque su contrato es a prueba y Raúl tiene mucha influencia con la gerencia de campo; además, le pide a Jorge que no le cuente a nadie. Jorge conoce a Raúl desde hace años y lo considera buen compañero. Sabe que la empresa tiene un Protocolo de prevención y canales de denuncia, pero nunca los ha usado. Al día siguiente, Raúl hace un comentario en voz alta en el comedor: «la nueva del laboratorio ya se está adaptando bien», y varios se ríen.",
+      "decision_prompt": "¿Qué debería hacer Jorge?",
+      "options": [
+        {
+          "text": "Escuchar a Daniela sin juzgarla, explicarle que lo que describe es acoso sexual, informarle sobre los canales de denuncia y las garantías de confidencialidad y no represalias, ofrecerle acompañamiento y ofrecerse como testigo; además, no reírse del comentario en el comedor y marcar distancia.",
+          "consequence": "Daniela se siente respaldada. Con información clara sobre la confidencialidad y la prohibición de represalias, decide presentar la denuncia con los mensajes como respaldo. La empresa adopta medidas de protección, como separar los turnos y evitar que Raúl tenga autoridad sobre ella mientras se gestiona el caso.",
+          "feedback": "Es la mejor opción. Respeta la autonomía de Daniela, le da información para decidir y no deja que el miedo a perder el empleo la paralice. El rol del testigo es acompañar y apoyar, no reemplazar a la víctima ni callar. Reírse del comentario en el comedor habría reforzado el ambiente hostil.",
+          "is_best": true
+        },
+        {
+          "text": "Hablar directamente con Raúl, como amigo, para pedirle que deje de escribirle a Daniela y así evitar que el asunto llegue a la gerencia.",
+          "consequence": "Raúl se molesta, niega todo y deduce que Daniela habló. En los días siguientes empieza a asignarle tareas incómodas y a comentar que «la nueva es conflictiva». Daniela queda más expuesta y sin ninguna medida de protección.",
+          "feedback": "La intención es buena, pero confrontar por cuenta propia a la persona señalada sin el consentimiento de la víctima puede generar represalias y deja el problema fuera del sistema que tiene el deber de actuar. Los asuntos de acoso no se resuelven «entre amigos».",
+          "is_best": false
+        },
+        {
+          "text": "Respetar el pedido de Daniela de no decir nada y aconsejarle que bloquee el número de Raúl y que trate de no cruzarse con él hasta que termine su periodo de prueba.",
+          "consequence": "Daniela bloquea el número, pero Raúl empieza a buscarla en persona durante el turno nocturno. Ella pide cambiarse de rotación, pierde horas extra y, finalmente, renuncia antes de terminar el periodo de prueba.",
+          "feedback": "Respetar la voluntad de la víctima es importante, pero no significa dejarla sola ni sin información. Recomendarle que evite al agresor traslada toda la carga a ella. Jorge debió informarle sus derechos y los canales disponibles para que decidiera con conocimiento.",
+          "is_best": false
+        }
+      ]
+    },
+    {
+      "title": "Caso 2: Bromas sobre el acento en la planta",
+      "estimated_minutes": 10,
+      "context": "En Metalmecánica del Pichincha Cía. Ltda. (empresa ficticia), la línea de soldadura del turno de la tarde está a cargo de la supervisora Verónica. Hace dos meses ingresó Segundo, un soldador calificado de Otavalo, kichwa hablante. Desde su llegada, dos compañeros imitan su acento cada vez que habla en la charla de cinco minutos, lo llaman con un apodo que hace referencia a su origen y lo excluyeron del grupo de mensajería del turno, por donde se envían los cambios de orden de producción. La semana pasada Segundo soldó una pieza con una especificación antigua porque no recibió el cambio; el error se detectó en control de calidad. Hoy Segundo se acerca a Verónica, visiblemente afectado, y le dice que ya no aguanta, que ha pensado en renunciar y que no quiere «meter en problemas» a nadie, pero que necesita que esto pare. Verónica ha escuchado algunas de las imitaciones y, alguna vez, sonrió sin decir nada. El jefe de planta le ha pedido que cuide la productividad del turno, que viene bajando.",
+      "decision_prompt": "¿Cómo debería actuar Verónica como supervisora?",
+      "options": [
+        {
+          "text": "Reunir al turno, explicar que las bromas se acabaron y pedir a los dos compañeros que se disculpen públicamente con Segundo frente a todos, para cerrar el tema ese mismo día.",
+          "consequence": "Los compañeros se disculpan de mala gana. Segundo se siente expuesto ante todo el turno. En los días siguientes, el trato hacia él se vuelve frío y las burlas continúan cuando la supervisora no está presente.",
+          "feedback": "Cortar la conducta es necesario, pero exponer públicamente a la persona afectada y forzar una disculpa improvisada puede revictimizarla y no sustituye el procedimiento del Protocolo. Tampoco se analizan las consecuencias de la exclusión del canal de comunicación.",
+          "is_best": false
+        },
+        {
+          "text": "Agradecer a Segundo la confianza, reconocer que lo que describe es acoso y discriminación, orientarlo sobre los canales de denuncia y, con independencia de lo que él decida, reportar la situación a Talento Humano según el Protocolo, incorporarlo de inmediato a los canales de comunicación del turno y dejar claro ante el equipo que las burlas por origen o idioma no se toleran.",
+          "consequence": "Segundo se siente escuchado. Talento Humano gestiona el caso con reserva y aplica medidas. Segundo vuelve a recibir las órdenes de producción, el riesgo de errores de calidad baja y el equipo entiende que la supervisora no tolerará esas conductas.",
+          "feedback": "Es la mejor opción. La supervisora actúa en tres frentes: escucha y orienta a la persona afectada, deriva el caso por la vía formal y corrige de inmediato una condición de trabajo discriminatoria. Además, reconoce implícitamente que su silencio anterior contribuyó al problema y lo corrige.",
+          "is_best": true
+        },
+        {
+          "text": "Explicarle a Segundo que son bromas propias de la planta, que no lo hacen con mala intención y que debería integrarse más al grupo; a la vez, pedir que lo agreguen al chat para evitar nuevos errores de calidad.",
+          "consequence": "El error operativo se corrige, pero Segundo concluye que la empresa no lo protege. Su desempeño cae, presenta ausencias por problemas de salud y, meses después, renuncia. Otros trabajadores de origen indígena dejan de postular a la planta.",
+          "feedback": "Minimizar la conducta como «bromas» normaliza el acoso y la discriminación por origen étnico e idioma. Lo que importa es el efecto en la persona, no la intención de quien bromea. Resolver solo el problema operativo deja intacta la causa.",
+          "is_best": false
+        }
+      ]
+    },
+    {
+      "title": "Caso 3: La medida de protección que parecía razonable",
+      "estimated_minutes": 10,
+      "context": "En la estación de bombeo de Oleoducto Andino Servicios S.A. (empresa ficticia), Carolina, operadora de consola con cinco años de antigüedad, presentó una denuncia por acoso sexual contra Hernán, coordinador de mantenimiento con quien coincide en el turno. Talento Humano recibió la denuncia e inició el procedimiento previsto en el Protocolo. Mientras se desarrolla la investigación, el gerente de operaciones, Luis, debe decidir una medida de protección inmediata. Hernán es el único coordinador con experiencia en el sistema de bombas de esa estación y Luis teme que su salida afecte la operación. El asistente de Luis le sugiere trasladar a Carolina, «por su propio bien», a una estación más remota con un turno nocturno, donde no tendría contacto con Hernán. Carolina tiene un hijo pequeño y su red de cuidado está en la ciudad cercana a la estación actual. Algunos compañeros ya comentan en voz baja que «Carolina está causando problemas» y que el turno está tenso. Luis también recibe la llamada de un amigo de Hernán, otro gerente, que le pide «no exagerar».",
+      "decision_prompt": "¿Qué medida de protección debería adoptar Luis?",
+      "options": [
+        {
+          "text": "Trasladar a Carolina a la estación remota con turno nocturno, porque así se evita el contacto entre ambos sin afectar la operación del sistema de bombas.",
+          "consequence": "Carolina pierde su red de cuidado, ve afectada su vida familiar y percibe el traslado como castigo por haber denunciado. Otras trabajadoras concluyen que denunciar trae consecuencias y dejan de usar los canales. La empresa queda expuesta a un reclamo por represalia.",
+          "feedback": "Trasladar a la persona denunciante a una condición menos favorable y sin su consentimiento es una represalia, aunque se presente como protección. Las medidas deben recaer, en lo posible, sobre la persona señalada o sobre la organización del trabajo, nunca en perjuicio de quien denuncia.",
+          "is_best": false
+        },
+        {
+          "text": "Mantener a ambos en el mismo turno hasta que termine la investigación, para no anticipar culpabilidades, y pedirles que mantengan una relación estrictamente profesional.",
+          "consequence": "Carolina debe seguir trabajando a pocos metros de Hernán, lo que le genera ansiedad y afecta su concentración en la consola. Los comentarios de pasillo aumentan. La empresa no cumple su deber de proteger mientras investiga.",
+          "feedback": "El respeto a la presunción de inocencia no impide adoptar medidas de protección. Mantener a las partes juntas expone a la denunciante a riesgo, revictimización y presión. Las medidas cautelares no son sanciones, sino acciones para proteger y preservar la investigación.",
+          "is_best": false
+        },
+        {
+          "text": "Adoptar una medida que no perjudique a Carolina: reorganizar los turnos o asignar temporalmente a Hernán otro frente, con apoyo técnico remoto si es necesario; consultar a Carolina sobre la medida; recordar al equipo la confidencialidad y la prohibición de represalias, y no ceder a presiones externas.",
+          "consequence": "Carolina conserva su puesto, turno y red de cuidado. La operación se sostiene con ajustes temporales. Los comentarios en el turno se reducen cuando la gerencia deja claro que no se tolerarán represalias, y la investigación avanza sin interferencias.",
+          "feedback": "Es la mejor opción. Protege a la denunciante sin trasladarle costos, respeta el debido proceso de la persona señalada porque no la sanciona anticipadamente y resguarda la integridad de la investigación. Rechazar la presión de otro gerente también es parte de la debida diligencia.",
+          "is_best": true
+        }
+      ]
+    }
+  ],
+  "reflection": {
+    "title": "Actividad de reflexión: el silencio en mi entorno de trabajo",
+    "estimated_minutes": 15,
+    "prompt": "Piense en su área de trabajo: planta, taller, campamento, bodega u oficina. Describa una conducta que se tolere habitualmente y que, después de este módulo, usted reconoce como una posible forma de violencia, acoso o discriminación (sin mencionar nombres reales). Explique por qué se ha normalizado, qué efecto puede tener en las personas y en la operación, y qué acción concreta podría tomar usted desde su rol actual, como compañero, testigo, jefatura, miembro del directorio o representante legal, para prevenirla o atenderla.",
+    "guidance": "Una buena respuesta: 1) describe una conducta concreta y observable, no una idea general; 2) la relaciona con alguna de las formas estudiadas (física, psicológica, sexual, económica, digital o discriminación directa o indirecta); 3) identifica por qué se tolera, por ejemplo jerarquías, «bromas», aislamiento o miedo a represalias; 4) propone al menos una acción realista, coherente con su rol y con el Protocolo de su empresa; 5) respeta la confidencialidad y no identifica a personas reales. Extensión sugerida: 150 a 300 palabras. La actividad no se califica con nota; se registra la entrega."
+  },
+  "summary_md": "## Resumen del módulo 3\n\nEste módulo abordó el tema obligatorio **c) Erradicación de la violencia y no discriminación laboral**, previsto en el artículo 3 reformado del Acuerdo Ministerial MDT-2025-006.\n\n**Violencia y acoso.** El Convenio 190 de la OIT los define como comportamientos y prácticas inaceptables, o amenazas de ellos, que se manifiestan una sola vez o de forma repetida y que causan o pueden causar daño físico, psicológico, sexual o económico, incluida la violencia por razón de género. El ámbito es amplio: además de la planta o el pozo, comprende campamentos, transporte, eventos, comunicaciones digitales y trayectos. Protege a cualquier persona, sin importar su tipo de contrato, y reconoce que la violencia puede provenir de terceros.\n\n**Acoso laboral y acoso sexual.** El primero es un comportamiento hostil que menoscaba la dignidad o aísla a una persona; el segundo es cualquier conducta sexual no deseada, sea como chantaje o como ambiente hostil.\n\n**Discriminación.** Puede ser directa (trato desfavorable explícito), indirecta (reglas aparentemente neutrales que perjudican a un grupo sin justificación real) o interseccional (varios factores que se combinan). Los requisitos inherentes y objetivos del puesto, aplicados a todas las personas y evaluados individualmente, no son discriminación.\n\n**Prevención.** El empleador debe gestionar el Protocolo de prevención de discriminación, violencia y acoso laboral, integrar estos riesgos en la seguridad y salud en el trabajo y capacitar a todas las personas trabajadoras, al directorio y al representante legal. La capacitación es anual, continua y obligatoria, entre 10 y 40 horas anuales, y su falta es infracción grave. Las jefaturas deben dar ejemplo, intervenir, escuchar, derivar y proteger, sin investigar por su cuenta ni disuadir.\n\n**Actuación.** Ante un caso: priorizar la seguridad, registrar los hechos, buscar apoyo y denunciar por los canales configurados por la empresa. Los procesos deben respetar confidencialidad, celeridad, no revictimización, debido proceso, imparcialidad y no represalias. Los testigos pueden distraer, delegar, documentar, dirigirse a quien agrede y acompañar después.\n\n> Reconocer, prevenir, actuar y proteger: cuatro verbos que todas las personas de la organización deben poner en práctica.",
+  "glossary": [
+    {
+      "term": "Violencia y acoso en el mundo del trabajo",
+      "definition": "Comportamientos y prácticas inaceptables, o amenazas de ellos, que se manifiestan una vez o de forma repetida y que causan o pueden causar daño físico, psicológico, sexual o económico, según el Convenio 190 de la OIT."
+    },
+    {
+      "term": "Acoso laboral",
+      "definition": "Conducta hostil, reiterada o de especial gravedad, dirigida contra una persona o grupo, que menoscaba su dignidad, la aísla o la desacredita en el trabajo. Puede ser descendente, horizontal o ascendente."
+    },
+    {
+      "term": "Acoso sexual",
+      "definition": "Conducta de naturaleza sexual no deseada que afecta la dignidad de la persona; se presenta como chantaje (quid pro quo) o como ambiente hostil."
+    },
+    {
+      "term": "Violencia por razón de género",
+      "definition": "Violencia y acoso dirigidos contra las personas por su sexo o género, o que afectan de manera desproporcionada a personas de un sexo o género determinado."
+    },
+    {
+      "term": "Discriminación directa",
+      "definition": "Trato menos favorable dado de manera explícita a una persona por una característica protegida, como el sexo, la etnia o la discapacidad."
+    },
+    {
+      "term": "Discriminación indirecta",
+      "definition": "Regla, criterio o práctica aparentemente neutral que coloca en desventaja particular a un grupo y que no está justificada por una necesidad real y proporcional del puesto."
+    },
+    {
+      "term": "Discriminación interseccional",
+      "definition": "Discriminación que resulta de la combinación de varios factores, como sexo, etnia y condición socioeconómica, que se refuerzan entre sí."
+    },
+    {
+      "term": "Protocolo de prevención",
+      "definition": "Instrumento del empleador para prevenir y atender la discriminación, la violencia y el acoso laboral, que establece definiciones, canales, procedimiento, medidas de protección y garantías."
+    },
+    {
+      "term": "Represalia",
+      "definition": "Cualquier consecuencia negativa contra una persona por haber denunciado de buena fe o por haber participado como testigo en un proceso."
+    },
+    {
+      "term": "Revictimización",
+      "definition": "Daño adicional que sufre una persona afectada por la forma en que se gestiona su caso, por ejemplo, al obligarla a repetir su relato, confrontarla con el agresor o cuestionar su conducta."
+    },
+    {
+      "term": "Medida de protección",
+      "definition": "Acción inmediata y temporal que adopta el empleador para resguardar a la persona denunciante y la integridad del proceso, sin que constituya sanción anticipada ni perjuicio para quien denuncia."
+    },
+    {
+      "term": "Testigo activo",
+      "definition": "Persona que presencia una situación de violencia o acoso y decide intervenir de forma segura, por ejemplo, distrayendo, delegando, documentando, dirigiéndose a quien agrede o acompañando después."
+    }
+  ],
+  "references": [
+    {
+      "citation": "Ministerio del Trabajo del Ecuador. Acuerdo Ministerial MDT-2025-006, Reglamento para operativizar las obligaciones de la Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres.",
+      "status": "verificado",
+      "note": "Norma base de la capacitación obligatoria; el tema c) corresponde a este módulo."
+    },
+    {
+      "citation": "Acuerdo Ministerial MTDH-2026-049, reforma al Acuerdo Ministerial MDT-2025-006 (suscrito el 30 de noviembre de 2026; Registro Oficial No. 429).",
+      "status": "verificado",
+      "note": "Reforma el artículo 3 (temas a) a d)) y reconoce horas de capacitación sobre el Protocolo de prevención si cubren dichos temas."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 190 sobre la eliminación de la violencia y el acoso en el mundo del trabajo.",
+      "status": "verificado",
+      "note": "Definición, ámbito de aplicación, personas protegidas y medidas preventivas del empleador."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 111 sobre la discriminación (empleo y ocupación).",
+      "status": "verificado",
+      "note": "Concepto de discriminación y excepción de las calificaciones exigidas para un empleo determinado."
+    },
+    {
+      "citation": "Constitución de la República del Ecuador.",
+      "status": "verificado",
+      "note": "Principios de igualdad y no discriminación, citados de forma general."
+    },
+    {
+      "citation": "Código del Trabajo del Ecuador.",
+      "status": "verificado",
+      "note": "Marco general de las relaciones laborales, citado sin artículos específicos."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Recomendación 206 sobre la violencia y el acoso.",
+      "status": "pendiente_validacion",
+      "note": "Complementa el Convenio 190 con orientaciones prácticas; su uso en este módulo es referencial."
+    },
+    {
+      "citation": "Código Orgánico Integral Penal (COIP) del Ecuador, en lo relativo a delitos contra la integridad sexual.",
+      "status": "pendiente_validacion",
+      "note": "Se menciona de forma general la posibilidad de que algunos hechos constituyan delito; requiere validación jurídica."
+    },
+    {
+      "citation": "Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres.",
+      "status": "pendiente_validacion",
+      "note": "Ley que el Acuerdo Ministerial MDT-2025-006 operativiza; no se citan artículos específicos."
+    }
+  ],
+  "video_script": "[ESCENA 1 – 0:00 a 0:40. Pantalla: planos generales de una planta industrial y un campamento petrolero. Texto en pantalla: «Módulo 3. Erradicación de la violencia y no discriminación laboral».]\nNARRACIÓN: La violencia en el trabajo rara vez empieza con un golpe. Empieza con un apodo, con una «broma» repetida, con un mensaje fuera de horario. En este módulo aprenderemos a reconocerla, prevenirla y actuar frente a ella.\n\n[ESCENA 2 – 0:40 a 1:50. Pantalla: infografía con la definición del Convenio 190 y cuatro íconos: físico, psicológico, sexual, económico.]\nNARRACIÓN: El Convenio 190 de la OIT define la violencia y el acoso como comportamientos inaceptables, o amenazas de ellos, que ocurren una sola vez o de manera repetida y que causan o pueden causar daño físico, psicológico, sexual o económico. Un solo hecho grave basta. Y lo que importa es el efecto en la persona, no si quien lo hizo dice que era una broma.\n\n[ESCENA 3 – 1:50 a 2:40. Pantalla: mapa animado con íconos de planta, bus, comedor, dormitorio, teléfono móvil.]\nNARRACIÓN: El mundo del trabajo es más amplio que el puesto. Incluye el comedor, el vestidor, el campamento, el bus de personal, los eventos y los grupos de mensajería. Y protege a todas las personas: personal de planta, contratistas, pasantes y postulantes.\n\n[ESCENA 4 – 2:40 a 3:40. Pantalla: dos columnas, «Directa» e «Indirecta», con ejemplos ilustrados: aviso «solo varones» y EPP de talla única.]\nNARRACIÓN: La discriminación puede ser directa, como un aviso que pide «solo varones», o indirecta, como entregar equipos de protección en una sola talla que no ajusta a muchas mujeres. Pregúntese siempre: ¿a quién deja afuera esta regla y es realmente necesaria?\n\n[ESCENA 5 – 3:40 a 4:40. Pantalla: una supervisora conversando con un trabajador; listado «Lo que sí / Lo que no».]\nNARRACIÓN: El empleador debe gestionar el Protocolo de prevención y capacitar cada año a todo el personal, al directorio y al representante legal. Las jefaturas son la primera línea: dan ejemplo, intervienen, escuchan, derivan y protegen. No investigan por su cuenta, no disuaden y nunca trasladan a quien denuncia a una condición peor.\n\n[ESCENA 6 – 4:40 a 5:40. Pantalla: animación de las cinco D: distraer, delegar, documentar, dirigirse, después acompañar.]\nNARRACIÓN: Si usted es testigo, no es parte del silencio. Puede distraer, delegar en alguien con autoridad, documentar, decir que esa conducta no es aceptable y, después, acompañar a la persona afectada.\n\n[ESCENA 7 – 5:40 a 6:30. Pantalla: íconos de candado (confidencialidad) y escudo (no represalias). Texto: «Los canales de denuncia de su empresa se muestran en la plataforma».]\nNARRACIÓN: Si vive una situación de violencia, priorice su seguridad, registre lo ocurrido y denuncie por los canales que su empresa ha configurado, que encontrará en la lección correspondiente. Todo proceso debe garantizar confidencialidad, debido proceso y ausencia de represalias.\n\n[CIERRE – 6:30 a 6:50. Pantalla: logotipo de HIGIASA ACADEMY.]\nNARRACIÓN: Reconocer, prevenir, actuar y proteger. Una organización sin violencia se construye todos los días, desde cada puesto.",
+  "questions": [
+    {
+      "statement": "Según el Convenio 190 de la OIT, ¿cuál de las siguientes afirmaciones sobre la violencia y el acoso en el mundo del trabajo es correcta?",
+      "options": [
+        "Pueden configurarse con un solo hecho, si causa o puede causar daño físico, psicológico, sexual o económico.",
+        "Solo se configuran cuando la conducta se repite durante un periodo prolongado de tiempo.",
+        "Solo se configuran cuando existe intención demostrada de causar un daño a la víctima.",
+        "Solo comprenden las agresiones físicas que dejan lesiones visibles en la persona afectada."
+      ],
+      "correct_index": 0,
+      "justification": "El Convenio 190 reconoce que la violencia y el acoso pueden manifestarse una sola vez o de manera repetida y abarcan daños físicos, psicológicos, sexuales o económicos. No exige repetición, intención demostrada ni lesiones físicas.",
+      "topic": "Concepto de violencia y acoso",
+      "difficulty": "baja",
+      "legal_source": "Convenio 190 de la OIT"
+    },
+    {
+      "statement": "Un técnico difunde en el grupo de mensajería del turno una foto de una compañera tomada sin su consentimiento en el vestidor del campamento. ¿Cómo debe calificarse esta conducta?",
+      "options": [
+        "Como un asunto privado, porque ocurrió en un grupo de mensajería y no en el puesto de trabajo.",
+        "Como una falta leve, porque no hubo contacto físico ni agresión directa a la compañera.",
+        "Como un conflicto personal que deben resolver entre ellos sin intervención de la empresa.",
+        "Como violencia y acoso sexual en el mundo del trabajo, que la empresa debe atender."
+      ],
+      "correct_index": 3,
+      "justification": "El Convenio 190 incluye las comunicaciones de trabajo por medios digitales, los vestidores y el alojamiento del empleador dentro del mundo del trabajo. La difusión de imágenes íntimas sin consentimiento es una forma grave de violencia sexual.",
+      "topic": "Violencia digital y ámbito",
+      "difficulty": "media",
+      "legal_source": "Convenio 190 de la OIT"
+    },
+    {
+      "statement": "¿Qué caracteriza al acoso sexual en su modalidad de chantaje o «quid pro quo»?",
+      "options": [
+        "La existencia de chistes de contenido sexual que circulan en el taller sin dirigirse a nadie.",
+        "El condicionamiento de un beneficio laboral, o la amenaza de un perjuicio, a un favor sexual.",
+        "La exhibición de calendarios con desnudos en las áreas comunes de la planta industrial.",
+        "Los comentarios reiterados entre pares sobre la vida sentimental de una compañera."
+      ],
+      "correct_index": 1,
+      "justification": "El chantaje sexual supone que alguien con poder condiciona un beneficio (contrato, turno, ascenso) o evita un perjuicio a cambio de un favor sexual. Las demás opciones describen principalmente un ambiente hostil.",
+      "topic": "Acoso sexual",
+      "difficulty": "baja",
+      "legal_source": null
+    },
+    {
+      "statement": "¿Cuál de las siguientes situaciones es un ejemplo de discriminación indirecta?",
+      "options": [
+        "Publicar un aviso de empleo para técnico de instrumentación dirigido «solo a varones».",
+        "Despedir a una trabajadora inmediatamente después de que comunicó su embarazo.",
+        "Excluir del bono anual a quienes tuvieron ausencias, incluidas las licencias legales.",
+        "Negar un ascenso a un trabajador porque supera cierta edad que la jefatura prefiere."
+      ],
+      "correct_index": 2,
+      "justification": "Un criterio aparentemente neutral (cero ausencias) que incluye licencias legales afecta en mayor medida a quienes las usan, por ejemplo, por maternidad o paternidad, sin justificación real. Las otras opciones son discriminación directa.",
+      "topic": "Discriminación indirecta",
+      "difficulty": "media",
+      "legal_source": "Convenio 111 de la OIT"
+    },
+    {
+      "statement": "Según el Convenio 111 de la OIT, ¿cuándo una distinción en el acceso a un puesto NO se considera discriminación?",
+      "options": [
+        "Cuando la jefatura considera que un grupo de personas se adapta mejor al trabajo de campo.",
+        "Cuando se basa en las calificaciones exigidas para ese empleo, aplicadas objetivamente a todos.",
+        "Cuando la mayoría del equipo de trabajo prefiere compañeros de un determinado perfil.",
+        "Cuando la empresa siempre ha contratado a personas de un mismo sexo para ese cargo."
+      ],
+      "correct_index": 1,
+      "justification": "El Convenio 111 excluye de la noción de discriminación las distinciones basadas en las calificaciones exigidas para un empleo determinado. Las preferencias, la costumbre o los estereotipos no son justificación válida.",
+      "topic": "Requisitos inherentes",
+      "difficulty": "media",
+      "legal_source": "Convenio 111 de la OIT"
+    },
+    {
+      "statement": "Una trabajadora indígena, madre soltera, enfrenta barreras para acceder a capacitaciones que no viven ni las mujeres mestizas ni los hombres indígenas de la empresa. ¿Qué concepto describe mejor esta situación?",
+      "options": [
+        "Discriminación interseccional, por la combinación de varios factores que se refuerzan.",
+        "Discriminación por asociación, por su vínculo con otra persona de un grupo protegido.",
+        "Discriminación por error, por una característica que se le atribuye de forma equivocada.",
+        "Acoso laboral ascendente, porque proviene del equipo hacia una persona con autoridad."
+      ],
+      "correct_index": 0,
+      "justification": "La discriminación interseccional surge de la combinación de factores, en este caso sexo, etnia y responsabilidades de cuidado, que generan una desventaja específica.",
+      "topic": "Discriminación interseccional",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "¿Qué temas obligatorios establece el artículo 3 reformado del Acuerdo Ministerial MDT-2025-006 para la capacitación?",
+      "options": [
+        "Seguridad industrial, primeros auxilios, manejo de sustancias químicas peligrosas, prevención de incendios y respuesta ante emergencias.",
+        "Derecho tributario, contratación pública, cumplimiento normativo, protección de datos personales y prevención de lavado de activos.",
+        "Liderazgo, comunicación efectiva, trabajo en equipo, gestión de conflictos laborales y negociación colectiva con sindicatos.",
+        "Derechos y obligaciones laborales; igualdad de género; erradicación de la violencia y no discriminación; e igualdad de oportunidades, inclusión y conciliación."
+      ],
+      "correct_index": 3,
+      "justification": "El artículo 3 reformado establece los temas a) a d): derechos y obligaciones laborales de mujeres y hombres; igualdad de género; erradicación de la violencia y no discriminación laboral; e igualdad de oportunidades, inclusión y conciliación laboral y familiar.",
+      "topic": "Marco de la capacitación",
+      "difficulty": "baja",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "En el sector privado, ¿quiénes deben recibir la capacitación obligatoria según el Acuerdo Ministerial MDT-2025-006, reformado?",
+      "options": [
+        "Solo las jefaturas y el personal del área de Talento Humano de la empresa.",
+        "Solo las trabajadoras, por ser las principales destinatarias de las medidas de igualdad.",
+        "Todas las personas trabajadoras, los miembros del directorio y el representante legal.",
+        "Solo el personal con contrato indefinido que supere el periodo de prueba."
+      ],
+      "correct_index": 2,
+      "justification": "La norma establece como destinatarios en el sector privado a todos los trabajadores, a los miembros del directorio y al representante legal.",
+      "topic": "Destinatarios de la capacitación",
+      "difficulty": "baja",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "¿Cómo califica la normativa la falta de la capacitación obligatoria por parte del empleador?",
+      "options": [
+        "Como infracción grave; las sanciones específicas requieren validación jurídica.",
+        "Como simple observación administrativa sin consecuencias para el empleador.",
+        "Como infracción leve que se subsana con una carta de compromiso posterior.",
+        "Como falta que solo se sanciona si existe una denuncia de violencia en la empresa."
+      ],
+      "correct_index": 0,
+      "justification": "El Acuerdo Ministerial MDT-2025-006, reformado, califica la falta de capacitación como infracción grave. Los montos de sanción no se detallan en este curso porque están pendientes de validación jurídica.",
+      "topic": "Consecuencias del incumplimiento",
+      "difficulty": "baja",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "Un jefe de turno recibe el relato de una operadora que dice ser acosada por un compañero. ¿Cuál es la actuación correcta de la jefatura?",
+      "options": [
+        "Citar a ambas partes a una reunión para que lleguen a un acuerdo y eviten un proceso formal.",
+        "Escuchar sin juzgar, orientar sobre los canales, informar según el Protocolo y coordinar protección.",
+        "Interrogar a los testigos del turno para determinar por sí mismo si el relato es cierto.",
+        "Pedirle que lo piense bien antes de denunciar, porque podría afectar la carrera del compañero."
+      ],
+      "correct_index": 1,
+      "justification": "La jefatura debe escuchar, orientar, derivar por la vía formal y coordinar medidas de protección. No debe conciliar informalmente, investigar por su cuenta ni disuadir a la persona.",
+      "topic": "Responsabilidades de jefaturas",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "Durante la investigación de una denuncia de acoso, la gerencia traslada a la trabajadora denunciante a un turno nocturno en otra estación, sin su consentimiento, «para protegerla». ¿Cómo se califica esta medida?",
+      "options": [
+        "Como medida adecuada, porque separa a las partes y protege la continuidad operativa.",
+        "Como medida neutral, porque la investigación aún no ha concluido y no hay culpables.",
+        "Como posible represalia, porque coloca a la denunciante en una condición menos favorable.",
+        "Como sanción disciplinaria válida, porque la denuncia generó tensión en el equipo."
+      ],
+      "correct_index": 2,
+      "justification": "Las medidas de protección no deben perjudicar a quien denuncia. Trasladarla sin su acuerdo a una condición peor puede constituir represalia y desalienta futuras denuncias.",
+      "topic": "No represalias",
+      "difficulty": "alta",
+      "legal_source": "Convenio 190 de la OIT"
+    },
+    {
+      "statement": "¿Qué significa el principio de no revictimización en la gestión de una denuncia?",
+      "options": [
+        "Que la persona denunciante debe presentar pruebas documentales antes de ser escuchada.",
+        "Que la persona señalada no puede conocer los hechos de los que se le acusa.",
+        "Que el caso debe resolverse en una sola reunión, sin importar su complejidad.",
+        "Que se evita que la persona afectada repita su relato, sea confrontada o vea cuestionada su conducta."
+      ],
+      "correct_index": 3,
+      "justification": "La no revictimización evita daños adicionales por la forma de gestionar el caso: repeticiones innecesarias, careos con el agresor o juicios sobre la víctima. No elimina el debido proceso de la persona señalada.",
+      "topic": "Principios del proceso",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "Un ingeniero de una empresa contratista acosa reiteradamente a una supervisora de la operadora en el pozo. ¿Qué afirmación es correcta?",
+      "options": [
+        "La operadora no puede intervenir, porque el agresor no es su trabajador.",
+        "Solo la empresa contratista es competente para gestionar la situación.",
+        "La supervisora debe tolerarlo, porque el contrato con la contratista es estratégico.",
+        "La operadora debe actuar, porque la violencia de terceros está comprendida en el Convenio 190."
+      ],
+      "correct_index": 3,
+      "justification": "El Convenio 190 reconoce que la violencia puede involucrar a terceros, como contratistas o clientes. El empleador debe proteger a su personal y puede exigir a sus contratistas el cumplimiento de su política.",
+      "topic": "Violencia de terceros",
+      "difficulty": "alta",
+      "legal_source": "Convenio 190 de la OIT"
+    },
+    {
+      "statement": "Usted presencia en el comedor cómo un compañero hace comentarios sexuales a una pasante, que se ve incómoda. Según la estrategia de las cinco D, ¿cuál es un ejemplo de «distraer»?",
+      "options": [
+        "Interrumpir pidiéndole a la pasante que lo acompañe a revisar una tarea pendiente.",
+        "Grabar la escena y compartirla en el grupo del área para que todos lo sepan.",
+        "Esperar a que termine el turno y comentarlo con otros compañeros en el bus.",
+        "Reírse para quitarle tensión al momento y evitar que el compañero se moleste."
+      ],
+      "correct_index": 0,
+      "justification": "Distraer es interrumpir indirectamente la situación para cortar la dinámica. Difundir la grabación vulnera la voluntad y la intimidad de la persona; comentar en el bus viola la confidencialidad, y reírse refuerza la conducta.",
+      "topic": "Rol de testigos",
+      "difficulty": "baja",
+      "legal_source": null
+    },
+    {
+      "statement": "¿Cuál de las siguientes prácticas vulnera el deber de confidencialidad en un caso de acoso?",
+      "options": [
+        "Que el comité encargado guarde el expediente con acceso restringido a sus integrantes.",
+        "Que un testigo comente los detalles del caso en el grupo de mensajería del turno.",
+        "Que la persona afectada busque apoyo en el servicio médico o de bienestar de la empresa.",
+        "Que se informe a la persona señalada sobre los hechos para que presente su versión."
+      ],
+      "correct_index": 1,
+      "justification": "Difundir detalles en grupos de mensajería expone a la víctima y contamina la investigación. Las demás prácticas son compatibles con la confidencialidad y el debido proceso.",
+      "topic": "Confidencialidad",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "Una empresa entrega cascos, arneses y overoles en una sola talla «estándar». Varias técnicas indican que el arnés no ajusta. ¿Qué análisis es el más adecuado?",
+      "options": [
+        "No existe problema, porque todas las personas reciben exactamente el mismo equipo.",
+        "Es una decisión de compras ajena a los temas de igualdad y no discriminación.",
+        "La práctica puede ser discriminación indirecta y además un riesgo de seguridad que debe corregirse.",
+        "Las técnicas deben adaptar el equipo por su cuenta, ajustando las correas con cinta."
+      ],
+      "correct_index": 2,
+      "justification": "Una práctica aparentemente neutral que deja a un grupo sin protección efectiva produce un resultado desigual y genera riesgo. La igualdad material exige adaptar los equipos a la diversidad de la plantilla.",
+      "topic": "Discriminación indirecta en EPP",
+      "difficulty": "alta",
+      "legal_source": "Convenio 111 de la OIT"
+    },
+    {
+      "statement": "Respecto del Protocolo de prevención de discriminación, violencia y acoso laboral, ¿qué reconoce el Acuerdo Ministerial MDT-2025-006, reformado?",
+      "options": [
+        "Que el Protocolo reemplaza totalmente la capacitación anual obligatoria en todos los casos.",
+        "Que el Protocolo solo es exigible a empresas del sector público.",
+        "Que las horas de capacitación sobre el Protocolo pueden reconocerse si cubren los temas de los literales a) a d).",
+        "Que el Protocolo es opcional para empresas con menos personal femenino."
+      ],
+      "correct_index": 2,
+      "justification": "La reforma reconoce horas de otras capacitaciones obligatorias, como las del Plan de Igualdad o del Protocolo de prevención, siempre que cubran los temas de los literales a) a d).",
+      "topic": "Protocolo y capacitación",
+      "difficulty": "alta",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "¿Por qué el Convenio 190 incluye los trayectos entre el domicilio y el trabajo y el alojamiento proporcionado por el empleador?",
+      "options": [
+        "Porque en esos espacios también pueden producirse violencia y acoso vinculados al trabajo.",
+        "Porque el empleador es responsable de todo lo que ocurra en la vida privada de su personal.",
+        "Porque solo así se pueden calcular las horas extra del personal de campamento.",
+        "Porque los trayectos y alojamientos son los únicos espacios donde ocurre el acoso."
+      ],
+      "correct_index": 0,
+      "justification": "El Convenio adopta una noción amplia del mundo del trabajo: comprende situaciones que ocurren durante el trabajo, en relación con él o como resultado de él, incluidos trayectos y alojamiento del empleador.",
+      "topic": "Ámbito del mundo del trabajo",
+      "difficulty": "media",
+      "legal_source": "Convenio 190 de la OIT"
+    },
+    {
+      "statement": "Un supervisor de planta afirma: «Si nadie ha presentado una denuncia formal, no tengo por qué hacer nada sobre las bromas racistas que escucho en mi turno». ¿Qué respuesta es la correcta?",
+      "options": [
+        "Es correcto, porque la jefatura solo actúa cuando existe un expediente abierto.",
+        "Es correcto, siempre que las bromas no afecten la productividad del turno.",
+        "Es correcto, porque intervenir sin denuncia vulnera la presunción de inocencia.",
+        "Es incorrecto, porque la jefatura debe intervenir y derivar el caso aunque no exista denuncia."
+      ],
+      "correct_index": 3,
+      "justification": "La prevención exige que las jefaturas intervengan ante conductas inapropiadas que conocen, aunque no exista denuncia. Su silencio comunica que esas conductas están permitidas.",
+      "topic": "Deber de intervención",
+      "difficulty": "alta",
+      "legal_source": null
+    },
+    {
+      "statement": "¿Cuál es el paso más recomendable para una persona que acaba de sufrir un hecho de acoso y piensa denunciar más adelante?",
+      "options": [
+        "Borrar los mensajes recibidos para evitar que otras personas los vean.",
+        "Registrar fecha, lugar, hechos y testigos, y conservar sin alterar los mensajes y evidencias.",
+        "Esperar a reunir varios testigos antes de contarle a cualquier persona lo sucedido.",
+        "Publicar lo ocurrido en redes sociales para presionar a la empresa a actuar."
+      ],
+      "correct_index": 1,
+      "justification": "Registrar los hechos y conservar la evidencia ayuda a que la organización pueda actuar. No es necesario tener testigos para denunciar, y exponer el caso públicamente puede afectar a la propia persona y al proceso.",
+      "topic": "Cómo actuar",
+      "difficulty": "media",
+      "legal_source": null
+    }
+  ]
+}

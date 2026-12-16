@@ -1,0 +1,516 @@
+{
+  "code": "M2",
+  "position": 2,
+  "title": "Igualdad de género",
+  "topic_code": "b",
+  "description": "Este módulo desarrolla los conceptos que permiten analizar el trabajo con perspectiva de género: sexo, género, roles, estereotipos y sesgos inconscientes. Examina la segregación ocupacional en la industria y el sector petrolero, el uso de lenguaje e imágenes inclusivos y la diferencia entre igualdad formal e igualdad sustantiva, con herramientas para liderar y decidir con perspectiva de género.",
+  "objectives": [
+    "Al finalizar, la persona participante podrá diferenciar los conceptos de sexo, género, identidad de género, roles de género y estereotipos, aplicándolos a situaciones laborales.",
+    "Al finalizar, la persona participante podrá reconocer sesgos inconscientes frecuentes en la selección, asignación de tareas, evaluación, promoción y remuneración.",
+    "Al finalizar, la persona participante podrá analizar la segregación ocupacional horizontal y vertical en el sector industrial y petrolero a partir de datos desagregados por sexo.",
+    "Al finalizar, la persona participante podrá reformular comunicaciones e imágenes de la empresa con criterios de lenguaje inclusivo y claro.",
+    "Al finalizar, la persona participante podrá distinguir entre igualdad formal e igualdad sustantiva, y entre discriminación directa e indirecta.",
+    "Al finalizar, la persona participante podrá aplicar una guía de preguntas con perspectiva de género para evaluar decisiones de gestión."
+  ],
+  "minutes_plan": {
+    "lectura": 55,
+    "casos": 30,
+    "actividades": 15,
+    "evaluacion": 20
+  },
+  "instructional_rationale": "La distribución de los 120 minutos responde a la naturaleza conceptual y aplicada del módulo. Las cinco lecciones reúnen alrededor de 4.500 palabras; a 150-180 palabras por minuto, su lectura directa demanda entre 27 y 32 minutos, y se suma tiempo para analizar tablas comparativas, aplicar las herramientas propuestas (prueba de la inversión, lista de verificación del lenguaje, guía de cinco preguntas), revisar el glosario y ver el video de 5-7 minutos; por eso se asignan 55 minutos, 11 por lección. Los tres casos prácticos exigen leer el contexto, identificar sesgos o estereotipos en juego, elegir una opción y reflexionar sobre la retroalimentación: unos 10 minutos por caso, 30 en total. La actividad de reflexión, que pide examinar decisiones y comunicaciones del propio puesto, requiere 15 minutos. La evaluación de 20 preguntas de opción múltiple se estima en un minuto por pregunta, es decir, 20 minutos.",
+  "lessons": [
+    {
+      "title": "2.1 Sexo, género, roles y estereotipos: conceptos para el trabajo",
+      "estimated_minutes": 11,
+      "content_md": "## Por qué importan las palabras precisas\n\nMuchas discusiones sobre igualdad se estancan porque las personas usan las mismas palabras con significados distintos. Cuando un gerente dice \"aquí no hay problema de género, tratamos a todos igual\" y una trabajadora responde \"el problema es que el trabajo está pensado para hombres\", ambos pueden tener parte de razón, pero hablan de cosas diferentes. Esta lección le da un vocabulario común para analizar situaciones laborales con rigor.\n\n## Sexo y género: no son sinónimos\n\n- **Sexo** se refiere a las características biológicas (anatómicas, fisiológicas, cromosómicas) con las que se clasifica a las personas, habitualmente como mujeres u hombres.\n- **Género** se refiere al conjunto de ideas, expectativas, comportamientos y valores que una sociedad atribuye a las personas según su sexo. Es una construcción social y cultural: cambia entre épocas, lugares y grupos.\n\nUn ejemplo sencillo: que una mujer pueda gestar es una característica asociada al sexo. Que se espere que sea ella quien deje de trabajar para cuidar a los hijos es una expectativa de género. La primera es biológica; la segunda es social y, por tanto, puede transformarse.\n\nEn el trabajo, esta distinción es decisiva. La mayoría de las diferencias de trato entre mujeres y hombres en una empresa no se explican por el sexo, sino por expectativas de género: quién \"sirve\" para mandar, quién \"aguanta\" el campo, quién \"es más ordenada\" para la bodega.\n\n## Identidad de género y orientación sexual\n\nPara completar el vocabulario:\n\n- **Identidad de género** es la vivencia interna e individual del género tal como cada persona la siente, que puede corresponder o no con el sexo asignado al nacer.\n- **Orientación sexual** se refiere a la atracción afectiva y sexual hacia otras personas.\n\nLa Constitución de la República del Ecuador reconoce la igualdad y prohíbe la discriminación, entre otras razones, por sexo, identidad de género y orientación sexual. En la empresa, esto significa que ninguna de estas condiciones puede ser motivo de exclusión, burla o trato desfavorable.\n\n## Roles de género\n\nLos **roles de género** son las tareas y funciones que una sociedad asigna de forma diferenciada a mujeres y hombres. Tradicionalmente se han distinguido:\n\n| Tipo de rol | Descripción | Asignación tradicional |\n|---|---|---|\n| Productivo | Trabajo remunerado que genera bienes, servicios o ingresos | Asociado a los hombres |\n| Reproductivo o de cuidado | Cuidado de hijas, hijos, personas mayores o enfermas; tareas del hogar | Asociado a las mujeres |\n| Comunitario | Participación en organizaciones sociales, gremiales o barriales | Liderazgo asociado a hombres; apoyo asociado a mujeres |\n\nHoy la mayoría de las mujeres desempeña roles productivos, pero muchas siguen cargando con la mayor parte del trabajo de cuidado. Esto genera la llamada **doble jornada**: la jornada laboral más la jornada de cuidado no remunerada. Cuando una empresa organiza horarios, reuniones o rotaciones sin considerar esta realidad, puede estar afectando de manera desproporcionada a sus trabajadoras.\n\n## Estereotipos de género\n\nUn **estereotipo** es una idea simplificada y generalizada sobre cómo son o cómo deben comportarse las personas de un grupo. Los estereotipos de género atribuyen capacidades, intereses o actitudes a las personas solo por ser mujeres u hombres.\n\nAlgunos estereotipos frecuentes en el sector industrial y petrolero:\n\n- \"Las mujeres no tienen fuerza para el trabajo de planta.\"\n- \"Los hombres no saben organizar ni cuidar detalles.\"\n- \"Las mujeres son más emocionales; no sirven para supervisar cuadrillas.\"\n- \"Un hombre que pide permiso para cuidar a su hijo no está comprometido.\"\n- \"El campo es muy duro para una mujer.\"\n\nLos estereotipos tienen dos efectos dañinos. Primero, **limitan**: impiden que personas competentes accedan a puestos para los que están calificadas. Segundo, **presionan**: obligan a las personas a comportarse según lo que se espera de ellas, por ejemplo, un supervisor que no se atreve a pedir licencia de paternidad por temor a ser visto como \"débil\".\n\n## Del estereotipo a la discriminación\n\nEl recorrido suele ser el siguiente:\n\n1. **Estereotipo:** \"Las mujeres no aguantan el campo.\"\n2. **Prejuicio:** una valoración negativa basada en el estereotipo: \"Contratar mujeres para campo es un riesgo.\"\n3. **Discriminación:** una conducta concreta: no considerar a mujeres en la convocatoria para técnicos de campo.\n\nRomper la cadena en cualquiera de sus eslabones evita el daño. La forma más eficaz es basar las decisiones en **requisitos objetivos del puesto** y no en suposiciones sobre grupos.\n\n## Estereotipos que también afectan a los hombres\n\nLa perspectiva de género no se ocupa solo de las mujeres. Los mandatos de masculinidad tradicional —no mostrar vulnerabilidad, asumir riesgos innecesarios, priorizar siempre el trabajo sobre la familia— tienen consecuencias en la salud y la seguridad. En operaciones de alto riesgo, un trabajador que no reporta una lesión o que omite un procedimiento para \"demostrar que puede\" pone en peligro su vida y la de su equipo.\n\n## Una herramienta práctica: la prueba de la inversión\n\nAnte una decisión o un comentario, pregúntese: **¿diría o haría lo mismo si la persona fuera de otro sexo?** Si la respuesta es no, probablemente está operando un estereotipo. Por ejemplo: \"¿Le preguntaría a un candidato varón cómo organizará el cuidado de sus hijos si lo enviamos a campo?\" Si no se lo preguntaría, tampoco corresponde preguntárselo a una candidata.\n\n## Idea clave\n\nEl sexo es biológico; el género es social y puede cambiar. Los roles y estereotipos de género asignan tareas y capacidades según el sexo, limitan oportunidades y presionan a mujeres y hombres. Distinguir estos conceptos permite identificar cuándo una decisión laboral se basa en una suposición y no en un requisito real del puesto."
+    },
+    {
+      "title": "2.2 Sesgos inconscientes en las decisiones laborales",
+      "estimated_minutes": 11,
+      "content_md": "## Decidimos menos racionalmente de lo que creemos\n\nToda persona toma cientos de decisiones al día usando atajos mentales. Esos atajos son útiles para actuar rápido, pero también nos llevan a errores sistemáticos. Cuando esos errores se basan en asociaciones aprendidas sobre grupos de personas, hablamos de **sesgos inconscientes** o implícitos. Lo importante de esta lección es entender que tener sesgos no convierte a nadie en \"mala persona\": los aprendemos del entorno. Lo que sí es responsabilidad de cada quien es reconocerlos y reducir su impacto en decisiones que afectan a otras personas.\n\n## Qué es un sesgo inconsciente\n\nUn **sesgo inconsciente** es una preferencia o asociación automática, no deliberada, que influye en cómo percibimos y evaluamos a las personas. A diferencia del prejuicio consciente, quien tiene el sesgo normalmente no se da cuenta de que lo tiene y puede, incluso, defender sinceramente la igualdad.\n\n## Sesgos frecuentes en el entorno laboral\n\n| Sesgo | En qué consiste | Ejemplo en industria o petróleo |\n|---|---|---|\n| Afinidad | Preferir a quienes se parecen a nosotros | El superintendente recomienda para ascenso a quien comparte su trayectoria y aficiones. |\n| Confirmación | Buscar datos que confirmen lo que ya creemos | Se recuerdan los errores de la única ingeniera del turno y se olvidan los de sus colegas. |\n| Efecto halo | Generalizar una impresión positiva a todo el desempeño | Un técnico seguro al hablar es considerado buen líder sin evidencia de resultados. |\n| Atribución | Explicar los logros de unos por mérito y los de otros por suerte o ayuda | \"Él resolvió la falla por su experiencia; ella tuvo suerte con el manual.\" |\n| Doble estándar | Exigir más pruebas de competencia a un grupo | A una candidata se le piden más certificaciones que a un candidato para el mismo puesto. |\n| Penalización por maternidad | Asumir menor compromiso de las madres | No se propone a una jefa de bodega para un proyecto porque \"tiene hijos pequeños\". |\n\n## Dónde aparecen los sesgos\n\nLos sesgos se cuelan en todo el ciclo de vida laboral:\n\n- **Reclutamiento:** descripciones de puestos con lenguaje masculino, búsqueda de candidatos solo en redes cercanas, filtros por \"presencia\".\n- **Entrevistas:** preguntas distintas según el sexo, valoración del \"encaje cultural\" sin definirlo.\n- **Asignación de tareas:** a las mujeres se les encargan tareas de organización, actas o atención de visitas; a los hombres, tareas técnicas visibles.\n- **Evaluación del desempeño:** comentarios sobre la personalidad de las mujeres (\"es muy directa\", \"le falta carácter\") y sobre los resultados de los hombres.\n- **Promoción:** los ascensos se deciden en conversaciones informales donde algunas personas no están presentes.\n- **Remuneración:** negociaciones salariales individuales en las que se premia a quien negocia de forma más agresiva y se penaliza a las mujeres que lo hacen.\n\n## Estrategias para reducir el impacto de los sesgos\n\nNo basta con \"proponerse\" no tener sesgos. Las organizaciones que avanzan son las que **cambian los procesos** para que las decisiones dependan menos de impresiones. Algunas estrategias concretas:\n\n1. **Definir criterios antes de evaluar.** Establecer por escrito los requisitos y el peso de cada criterio antes de revisar hojas de vida o candidaturas.\n2. **Entrevistas estructuradas.** Hacer las mismas preguntas, en el mismo orden, a todas las personas candidatas, y calificar con una rúbrica.\n3. **Paneles diversos.** Incluir a personas de distinto sexo, área y trayectoria en los comités de selección y promoción.\n4. **Evidencia en las evaluaciones.** Exigir que cada calificación de desempeño se sustente en hechos y resultados medibles.\n5. **Revisión de patrones.** Analizar periódicamente quién recibe tareas visibles, capacitación, horas suplementarias y ascensos, desagregando por sexo.\n6. **Pausa deliberada.** Ante decisiones importantes, tomarse un momento para preguntarse: ¿qué evidencia tengo? ¿aplicaría el mismo criterio a otra persona?\n7. **Anonimizar cuando sea posible.** Por ejemplo, revisar pruebas técnicas sin conocer el nombre de quien las rindió.\n\n## Un ejemplo de proceso rediseñado\n\n*Petroandes Servicios S.A.* (empresa ficticia) notó que, durante varios años, ninguna mujer había sido promovida a supervisora de pozo, aunque varias cumplían el perfil técnico. Al revisar el proceso, descubrió que las promociones se decidían por recomendación directa del superintendente, sin convocatoria abierta. La empresa cambió el procedimiento: publicó la vacante internamente, definió una rúbrica con criterios técnicos y de liderazgo, conformó un panel de tres personas de distinto sexo y área, y exigió que cada calificación se justificara por escrito. En el siguiente proceso, el grupo de candidaturas fue más amplio y la decisión pudo sustentarse con evidencia. El cambio no consistió en \"elegir a una mujer\", sino en garantizar que todas las personas calificadas fueran consideradas con los mismos criterios.\n\n## Sesgos y seguridad\n\nEn operaciones de riesgo, los sesgos también afectan la seguridad. Si se asume que solo cierto perfil de persona \"sabe\" de un equipo, se pueden ignorar alertas legítimas de otras personas. Una cultura de seguridad sólida requiere escuchar a todas las personas con la misma atención, independientemente de su sexo, edad o cargo.\n\n## Idea clave\n\nLos sesgos inconscientes son atajos mentales que todas las personas tenemos y que influyen en la selección, la asignación de tareas, la evaluación, la promoción y la remuneración. Reducir su impacto exige criterios definidos de antemano, procesos estructurados, paneles diversos, decisiones basadas en evidencia y revisión periódica de patrones."
+    },
+    {
+      "title": "2.3 Segregación ocupacional en la industria y el sector petrolero",
+      "estimated_minutes": 11,
+      "content_md": "## Un mapa que dice mucho\n\nSi se dibuja el organigrama de muchas empresas industriales y petroleras marcando con un color a las mujeres y con otro a los hombres, suele aparecer un patrón: las mujeres se concentran en áreas administrativas, financieras, de talento humano o de laboratorio, y son pocas en operaciones, mantenimiento, perforación o en la alta dirección. Ese patrón tiene nombre: **segregación ocupacional**. Esta lección explica qué es, por qué ocurre y cómo puede abordarse desde la empresa.\n\nNota: los ejemplos numéricos de esta lección son **ficticios** y se usan solo para ilustrar conceptos. No representan estadísticas reales del sector.\n\n## Dos formas de segregación\n\n- **Segregación horizontal:** mujeres y hombres se concentran en distintos tipos de ocupaciones o áreas. Ejemplo: el área de mantenimiento mecánico casi solo tiene hombres y el área de facturación casi solo mujeres.\n- **Segregación vertical:** mujeres y hombres se distribuyen de manera desigual en los niveles jerárquicos. Ejemplo: hay muchas analistas, pocas jefas y casi ninguna gerente o miembro del directorio.\n\nAmbas formas suelen combinarse y tienen efectos salariales, porque las áreas y los niveles ocupados mayoritariamente por hombres tienden a tener más bonos, horas suplementarias, viáticos y oportunidades de ascenso.\n\n## Metáforas que ayudan a entender\n\n- **Techo de cristal:** barreras invisibles que impiden que mujeres calificadas lleguen a los cargos de mayor jerarquía. No hay una regla escrita que lo prohíba, pero en la práctica no llegan.\n- **Suelo pegajoso:** factores que mantienen a muchas mujeres en puestos de base, con poca movilidad, por ejemplo, la falta de formación técnica o la carga de cuidado.\n- **Paredes de cristal:** barreras que impiden moverse entre áreas, por ejemplo, de administración a operaciones, que suele ser la vía de ascenso en el sector.\n- **Tubería que gotea:** imagen de cómo, en cada etapa de la carrera, se pierde una proporción de mujeres, hasta que en los niveles altos quedan muy pocas.\n\n## Por qué ocurre en el sector\n\nLa segregación no es resultado de una sola causa. En la industria y el petróleo suelen combinarse:\n\n1. **Estereotipos sobre la fuerza física y el riesgo.** Aunque gran parte del trabajo actual es tecnificado, persiste la idea de que \"es trabajo de hombres\".\n2. **Infraestructura pensada para hombres.** Campamentos sin dormitorios ni baños adecuados, EPP en tallas únicas, uniformes que no se ajustan.\n3. **Organización del tiempo.** Rotaciones largas en locaciones remotas, difíciles de conciliar con el cuidado si no existe corresponsabilidad.\n4. **Redes informales.** Las oportunidades circulan en espacios donde las mujeres tienen menos presencia.\n5. **Requisitos de experiencia que se autoalimentan.** Para ascender se exige experiencia de campo, pero a las mujeres no se les ofrece esa experiencia.\n6. **Ausencia de referentes.** Cuando no hay mujeres en ciertos cargos, a otras les cuesta imaginarse allí y a quienes deciden les cuesta imaginarlas.\n\n## Un ejemplo ficticio para analizar\n\n*Metalmecánica del Pichincha Cía. Ltda.* revisa su distribución de personal (datos ficticios):\n\n| Área | Mujeres | Hombres | ¿Acceso a bono de turno? |\n|---|---|---|---|\n| Producción y soldadura | 3 | 57 | Sí |\n| Mantenimiento | 1 | 18 | Sí |\n| Control de calidad | 9 | 6 | No |\n| Administración y finanzas | 14 | 4 | No |\n| Jefaturas y gerencia | 2 | 11 | Variable |\n\n¿Qué revela la tabla? Primero, segregación horizontal: producción y mantenimiento son casi exclusivamente masculinos; administración, mayoritariamente femenina. Segundo, segregación vertical: pocas mujeres en jefaturas. Tercero, un posible efecto salarial: el bono de turno se concentra en áreas masculinizadas. La pregunta siguiente es si control de calidad, por ejemplo, tiene un valor equivalente a otros puestos técnicos que sí reciben bonos.\n\n## Qué puede hacer la empresa\n\nLa segregación no se corrige de un día para otro, pero sí se puede actuar de forma planificada:\n\n- **Diagnosticar:** desagregar por sexo la plantilla por área, nivel, salario, bonos, capacitación y ascensos.\n- **Revisar requisitos:** eliminar exigencias que no corresponden al puesto (por ejemplo, \"sexo masculino\" o requisitos físicos no justificados técnicamente).\n- **Abrir el reclutamiento:** difundir vacantes técnicas en espacios donde estén mujeres con formación técnica, y redactar anuncios inclusivos.\n- **Formar para la movilidad:** programas de formación técnica y de liderazgo abiertos, con atención especial a quienes han tenido menos acceso.\n- **Adecuar infraestructura:** dormitorios, baños, vestuarios y EPP para todas las personas.\n- **Crear rutas de carrera visibles:** que todo el personal conozca qué se necesita para ascender y cómo obtener la experiencia requerida.\n- **Promover referentes:** visibilizar a mujeres en cargos técnicos y a hombres en áreas tradicionalmente feminizadas.\n\n## Segregación y trabajo de igual valor\n\nLa segregación se conecta directamente con la igualdad salarial. Cuando una ocupación está feminizada, existe el riesgo de que se le asigne menor valor por inercia histórica, no por sus exigencias reales. Por eso, el principio de igual remuneración por trabajo de igual valor del Convenio 100 de la OIT invita a comparar puestos distintos con criterios objetivos.\n\n## Idea clave\n\nLa segregación ocupacional distribuye de forma desigual a mujeres y hombres entre áreas (horizontal) y niveles (vertical). En el sector industrial y petrolero se alimenta de estereotipos, infraestructura inadecuada, organización del tiempo y requisitos que se autoalimentan. Diagnosticar con datos, revisar requisitos, adecuar instalaciones y abrir rutas de carrera son pasos concretos para reducirla."
+    },
+    {
+      "title": "2.4 Lenguaje e imágenes inclusivos en la comunicación de la empresa",
+      "estimated_minutes": 11,
+      "content_md": "## La comunicación también organiza el trabajo\n\nLo que una empresa escribe y muestra transmite mensajes sobre quién pertenece a cada espacio. Un anuncio que pide \"operarios\", un manual ilustrado solo con hombres o una señal que dice \"Solo personal masculino\" en el ingreso a una bodega comunican, aunque no sea la intención, que ciertas personas no son bienvenidas. Esta lección ofrece criterios prácticos para que la comunicación interna y externa sea precisa, respetuosa e inclusiva, sin volverse forzada ni ilegible.\n\n## Por qué importa el lenguaje\n\nEl lenguaje influye en cómo nos imaginamos a las personas. Si todos los cargos técnicos se nombran en masculino, es más probable que quien lee imagine a un hombre en ese puesto. Esto tiene efectos concretos:\n\n- Las personas pueden no postular a vacantes que perciben como \"no para ellas\".\n- Quienes seleccionan pueden reforzar, sin advertirlo, la imagen de un candidato \"típico\".\n- Las trabajadoras que ocupan puestos técnicos pueden sentirse invisibles.\n\n## Principios para un lenguaje inclusivo y claro\n\nEl objetivo es nombrar a todas las personas sin sacrificar la claridad. Algunas pautas:\n\n1. **Use sustantivos colectivos o genéricos.** \"El personal\", \"el equipo de mantenimiento\", \"la jefatura\", \"la supervisión\", \"la gerencia\", \"las personas trabajadoras\".\n2. **Nombre los cargos en femenino cuando corresponda.** \"La ingeniera de perforación\", \"la supervisora de planta\", \"la jefa de bodega\", \"la operadora\".\n3. **Use desdoblamientos con moderación.** \"Trabajadoras y trabajadores\" es útil en mensajes clave, pero repetirlo en cada frase dificulta la lectura.\n4. **Reformule para evitar el masculino innecesario.** En lugar de \"los interesados deben enviar su hoja de vida\", escriba \"quienes tengan interés deben enviar su hoja de vida\".\n5. **Evite expresiones que refuerzan estereotipos.** \"Trabajo para hombres de verdad\", \"tareas de señoritas\", \"no seas niña\", \"pórtate como hombre\".\n6. **Evite tratamientos asimétricos.** No se refiera a los hombres por su cargo o apellido (\"el ingeniero Salazar\") y a las mujeres por su nombre o un diminutivo (\"Anita\").\n\n## Ejemplos de reformulación\n\n| En lugar de... | Prefiera... |\n|---|---|\n| Se buscan operarios con experiencia en soldadura | Se busca personal con experiencia en soldadura |\n| Los supervisores deben reportar los incidentes | Las supervisiones deben reportar los incidentes / Quien supervise debe reportar |\n| Reunión de jefes de área | Reunión de jefaturas de área |\n| El trabajador deberá usar su EPP | Toda persona que ingrese deberá usar su EPP |\n| Las chicas de contabilidad | El equipo de contabilidad |\n| Hombre al agua (en un procedimiento de emergencia) | Persona al agua |\n\n## Las imágenes también hablan\n\nFotografías, ilustraciones, íconos y videos transmiten mensajes con gran fuerza. Revise:\n\n- **Manuales y procedimientos:** ¿aparecen mujeres y hombres operando equipos, usando EPP y liderando?\n- **Señalética:** ¿los pictogramas de seguridad muestran solo figuras masculinas? Existen alternativas neutras.\n- **Material de reclutamiento:** ¿las fotos de las vacantes técnicas muestran solo hombres y las de oficina solo mujeres?\n- **Presentaciones al directorio o a clientes:** ¿quién aparece como experto o vocero?\n- **Uso del cuerpo:** evite imágenes que sexualicen o cosifiquen, como calendarios con mujeres en poses sugerentes en talleres o vestidores. Ese tipo de material no solo es inapropiado: puede contribuir a un ambiente hostil.\n\n## Comunicación interna cotidiana\n\nEl lenguaje inclusivo no se limita a documentos oficiales. Incluye:\n\n- **Los grupos de mensajería del área.** Los memes o \"chistes\" que ridiculizan a mujeres, a hombres que cuidan o a personas LGBTI deterioran el clima laboral y pueden constituir conductas de acoso.\n- **Las charlas de seguridad de cinco minutos.** La forma en que se explica un procedimiento puede incluir o excluir: \"Cuando ustedes, compañeras y compañeros, ingresen al área confinada...\".\n- **Las reuniones.** Observe quién habla, a quién se interrumpe y a quién se le atribuyen las ideas.\n- **El reconocimiento.** Cuando se felicita públicamente a un equipo, ¿se reconoce a todas las personas que contribuyeron?\n\n## Errores comunes al intentar ser inclusivos\n\n- **Exceso de desdoblamientos** que vuelven el texto ilegible.\n- **Usar símbolos no normativos** en documentos formales, que pueden dificultar la lectura y la accesibilidad para lectores de pantalla. Para comunicaciones oficiales, prefiera recursos como sustantivos colectivos y reformulaciones.\n- **Cambiar solo el lenguaje sin cambiar las prácticas.** Un anuncio inclusivo para un puesto con requisitos discriminatorios sigue siendo discriminatorio.\n\n## Una lista de verificación rápida\n\nAntes de publicar un comunicado, anuncio o procedimiento, pregúntese:\n\n1. ¿Nombra a todas las personas a quienes se dirige?\n2. ¿Usa cargos en femenino cuando se refiere a mujeres?\n3. ¿Evita expresiones o imágenes que refuercen estereotipos?\n4. ¿Las imágenes muestran diversidad en roles técnicos y de liderazgo?\n5. ¿El texto sigue siendo claro y fácil de leer?\n\n## Idea clave\n\nEl lenguaje y las imágenes influyen en quién se siente parte de cada espacio de trabajo. Use sustantivos colectivos, cargos en femenino cuando corresponda y desdoblamientos con moderación; revise fotos, señalética y material de reclutamiento; y recuerde que la comunicación inclusiva debe acompañarse de prácticas igualitarias."
+    },
+    {
+      "title": "2.5 Igualdad formal, igualdad sustantiva y liderazgo con perspectiva de género",
+      "estimated_minutes": 11,
+      "content_md": "## Tratar igual no siempre es lograr igualdad\n\nImagine que una empresa establece que \"cualquier persona puede postular a supervisora o supervisor de campo\". La regla es igual para todas las personas. Sin embargo, el campamento no tiene dormitorios para mujeres, el EPP solo viene en tallas grandes y el requisito de experiencia de campo nunca se ofreció a las trabajadoras. ¿Hay igualdad? En la letra, sí; en la realidad, no. Esta lección explica la diferencia entre **igualdad formal** e **igualdad sustantiva**, y cómo el liderazgo puede cerrar esa brecha.\n\n## Igualdad formal\n\nLa **igualdad formal** (o igualdad ante la ley) consiste en que las normas y reglas se apliquen por igual a todas las personas, sin distinciones. Es un punto de partida imprescindible: elimina reglas abiertamente discriminatorias, como \"solo hombres\" en un anuncio de empleo.\n\nSu límite es que no considera las diferencias de punto de partida ni los obstáculos que enfrentan ciertos grupos. Una regla neutral puede producir resultados desiguales.\n\n## Igualdad sustantiva\n\nLa **igualdad sustantiva** (o igualdad real) busca que mujeres y hombres tengan efectivamente las mismas oportunidades y puedan ejercer sus derechos en la práctica. Para lograrla, a veces es necesario:\n\n- **Remover obstáculos** que afectan a un grupo (por ejemplo, adecuar instalaciones o EPP).\n- **Considerar las responsabilidades de cuidado** en la organización del trabajo, para mujeres y hombres.\n- **Adoptar medidas temporales de acción afirmativa** para corregir desigualdades históricas, como programas de formación técnica dirigidos a grupos subrepresentados.\n\nLa Constitución de la República del Ecuador reconoce la igualdad formal, la igualdad material y la posibilidad de adoptar medidas de acción afirmativa en favor de quienes se encuentren en situación de desigualdad.\n\n## Discriminación directa e indirecta\n\nLa diferencia entre igualdad formal y sustantiva ayuda a entender dos tipos de discriminación:\n\n| Tipo | Qué es | Ejemplo |\n|---|---|---|\n| Directa | Trato menos favorable explícito por razón de sexo u otra condición | \"No contratamos mujeres para mantenimiento.\" |\n| Indirecta | Regla aparentemente neutral que perjudica de manera desproporcionada a un grupo sin justificación objetiva | Exigir disponibilidad para viajar sin previo aviso como requisito para cualquier ascenso administrativo, cuando el puesto no lo necesita. |\n\nLa discriminación indirecta es la más difícil de detectar porque nadie tuvo \"mala intención\". Por eso es importante revisar el **efecto** de las reglas, no solo su redacción.\n\n## Equidad: el camino hacia la igualdad\n\nSe suele usar la palabra **equidad** para referirse a las medidas que consideran las diferencias de situación para llegar a la igualdad. Ejemplo: ofrecer la misma capacitación técnica a todas las personas, pero en horarios compatibles con distintos turnos y responsabilidades, para que todas puedan asistir. La equidad es el medio; la igualdad de derechos y oportunidades es el fin.\n\n## Liderazgo con perspectiva de género\n\nLa **perspectiva de género** es una forma de analizar la realidad preguntándose cómo una situación, decisión o política afecta de manera distinta a mujeres y hombres. Aplicada al liderazgo, implica incorporar esa pregunta en las decisiones cotidianas.\n\nUn liderazgo con perspectiva de género:\n\n1. **Pregunta antes de asumir.** No decide por las personas qué pueden o quieren hacer.\n2. **Revisa datos desagregados.** Analiza por sexo quién recibe capacitación, bonos, horas suplementarias, ascensos y quién deja la empresa.\n3. **Distribuye oportunidades de forma transparente.** Usa criterios conocidos y rotación en las tareas visibles.\n4. **Cuida la palabra y el ejemplo.** No tolera bromas sexistas e interviene cuando ocurren.\n5. **Promueve la corresponsabilidad.** Facilita que los hombres usen licencias y medidas de conciliación, y no penaliza a quien cuida.\n6. **Escucha a todas las personas.** En reuniones y en temas de seguridad, valora los aportes sin importar quién los haga.\n\n## Decisiones con perspectiva de género: una guía de cinco preguntas\n\nAntes de aprobar una política, un horario, una estructura salarial o un proyecto, el directorio, la gerencia o una jefatura pueden aplicar estas preguntas:\n\n1. ¿A quiénes afecta esta decisión y cómo se distribuyen por sexo?\n2. ¿Podría tener un efecto distinto en mujeres y hombres, aunque sea neutral en su redacción?\n3. ¿Hay personas con responsabilidades de cuidado que quedarían en desventaja?\n4. ¿Qué datos tengo para sustentarla y cuáles me faltan?\n5. ¿Cómo voy a monitorear sus resultados?\n\nEjemplo ficticio: la gerencia de operaciones de *Petroandes Servicios S.A.* propone que las reuniones de planificación semanal se trasladen a las 18:30 para no interrumpir la jornada. Al aplicar las cinco preguntas, detecta que afectaría a quienes tienen responsabilidades de cuidado, mayoritariamente mujeres del área de planificación, y también a dos padres que retiran a sus hijos de la escuela. Decide mantener la reunión dentro de la jornada, con una duración más corta y una agenda enviada con anticipación.\n\n## El papel del directorio y del representante legal\n\nLas decisiones de mayor impacto sobre la igualdad se toman en la alta dirección: presupuestos, estructuras salariales, criterios de ascenso, metas e indicadores. Por eso es relevante que el Acuerdo MDT-2025-006 reformado incluya al directorio y al representante legal entre los destinatarios de la capacitación. Algunas acciones a su alcance:\n\n- Incluir indicadores de igualdad en los reportes periódicos de gestión.\n- Aprobar recursos para la valoración de puestos y la adecuación de instalaciones.\n- Garantizar la diversidad en comités de selección y en el propio directorio cuando sea posible.\n- Pedir explicaciones cuando los datos muestren brechas persistentes.\n\n## Idea clave\n\nLa igualdad formal aplica las mismas reglas a todas las personas; la igualdad sustantiva busca que esas reglas produzcan oportunidades reales. Para lograrla hay que detectar la discriminación indirecta, remover obstáculos y, cuando corresponda, adoptar medidas de acción afirmativa. El liderazgo con perspectiva de género convierte esa meta en decisiones concretas basadas en datos, transparencia y corresponsabilidad."
+    }
+  ],
+  "cases": [
+    {
+      "title": "Caso 1: La terna para la jefatura de mantenimiento",
+      "estimated_minutes": 10,
+      "context": "En Planta Norte, una planta ficticia de procesamiento de gas, se abrió la vacante de jefatura de mantenimiento eléctrico. El gerente de planta, Rodrigo Andrade, pidió al superintendente, Fausto Vinueza, que propusiera una terna. Fausto presentó a tres técnicos varones con quienes trabaja hace años: \"Son de confianza, saben cómo hacemos las cosas aquí\". La analista de talento humano, Lucía Jaramillo, revisó la base de datos y encontró que Gabriela Montenegro, ingeniera eléctrica con ocho años en la planta, cumple todos los requisitos técnicos del perfil, tiene la certificación en sistemas de alta tensión y obtuvo las mejores calificaciones de desempeño del área en los dos últimos años. Cuando Lucía preguntó por qué no fue considerada, Fausto respondió: \"Gabriela es muy buena técnica, pero la jefatura exige carácter para manejar a la cuadrilla, y los muchachos no le van a hacer caso\". La empresa no tiene un procedimiento escrito para ascensos; históricamente se deciden por recomendación del superintendente. Rodrigo debe definir cómo continuar el proceso.",
+      "decision_prompt": "¿Qué debería hacer Rodrigo, gerente de planta, para continuar el proceso de selección?",
+      "options": [
+        {
+          "text": "Aceptar la terna de Fausto, porque el superintendente conoce mejor que nadie a su equipo.",
+          "consequence": "Se designa a uno de los tres técnicos. Gabriela percibe que su desempeño no cuenta para ascender y empieza a buscar empleo fuera. El patrón de ascensos por afinidad se consolida.",
+          "feedback": "La terna refleja un sesgo de afinidad y un estereotipo sobre el liderazgo femenino (\"le falta carácter\"). Aceptarla sin criterios objetivos excluye a una candidata calificada y expone a la empresa a decisiones discriminatorias.",
+          "is_best": false
+        },
+        {
+          "text": "Incluir a Gabriela en la terna como cuarta candidata, sin cambiar la forma de decidir.",
+          "consequence": "Gabriela es entrevistada, pero la decisión vuelve a tomarla Fausto según su criterio personal. Se elige a uno de los técnicos sin que quede claro por qué.",
+          "feedback": "Incluirla es un avance, pero si la decisión sigue dependiendo de impresiones personales, el sesgo se mantiene. La igualdad requiere cambiar el proceso, no solo ampliar la lista.",
+          "is_best": false
+        },
+        {
+          "text": "Abrir una convocatoria interna con requisitos definidos, una rúbrica técnica y de liderazgo, y un panel diverso que justifique por escrito su decisión.",
+          "consequence": "Se postulan cinco personas, incluida Gabriela. El panel evalúa con la misma rúbrica y entrevistas estructuradas. La decisión se sustenta con evidencia y la planta adopta el procedimiento para futuros ascensos.",
+          "feedback": "Es la mejor respuesta. Reduce el impacto de los sesgos de afinidad y de los estereotipos sobre el liderazgo, garantiza que todas las personas calificadas sean consideradas y deja un procedimiento transparente que beneficia a toda la organización.",
+          "is_best": true
+        }
+      ]
+    },
+    {
+      "title": "Caso 2: El anuncio y el afiche de seguridad",
+      "estimated_minutes": 10,
+      "context": "Metalmecánica del Pichincha Cía. Ltda., empresa ficticia, necesita contratar seis técnicos de soldadura y montaje para un nuevo contrato con una operadora petrolera. El área de comunicación preparó un anuncio para redes sociales: \"Se buscan soldadores. Requisitos: hombre de 20 a 35 años, buena presencia, disponibilidad inmediata y espíritu guerrero para trabajos pesados\". La imagen muestra a un hombre musculoso con careta de soldar. Al mismo tiempo, el departamento de seguridad diseñó un afiche para el taller con el título \"Hombre precavido vale por dos\", ilustrado con figuras masculinas. La jefa de talento humano, Paola Guerrero, recibe ambos materiales para aprobación. Sabe que en la ciudad existe un instituto técnico con mujeres egresadas en soldadura y que dos soldadoras de la empresa han comentado que no se sienten representadas en los materiales internos. El gerente insiste en publicar ese mismo día porque el contrato inicia pronto y teme quedarse sin personal para la primera fase del montaje.",
+      "decision_prompt": "¿Qué debería hacer Paola con el anuncio y el afiche?",
+      "options": [
+        {
+          "text": "Aprobar ambos materiales tal como están porque el plazo es corto y el mensaje se entiende.",
+          "consequence": "El anuncio solo atrae postulantes hombres jóvenes, excluyendo a soldadoras calificadas y a técnicos con experiencia mayores de 35 años. El afiche refuerza la idea de que el taller es un espacio masculino.",
+          "feedback": "El anuncio contiene requisitos discriminatorios (sexo, edad, \"buena presencia\") que no se relacionan con las tareas, y el lenguaje y la imagen refuerzan estereotipos. La urgencia no justifica publicar una convocatoria excluyente.",
+          "is_best": false
+        },
+        {
+          "text": "Corregir el anuncio con requisitos basados en competencias y lenguaje inclusivo, difundirlo también en el instituto técnico, y ajustar el afiche a \"Persona precavida vale por dos\" con figuras diversas.",
+          "consequence": "El anuncio se publica pocas horas después. Se reciben postulaciones de soldadoras y soldadores de distintas edades con certificación. El afiche renovado es bien recibido en el taller.",
+          "feedback": "Es la mejor respuesta. Elimina requisitos sin relación con el puesto, amplía la base de candidaturas y usa lenguaje e imágenes que nombran a todas las personas, sin retrasar significativamente la contratación.",
+          "is_best": true
+        },
+        {
+          "text": "Cambiar solo la imagen del anuncio por una soldadora, mantener los requisitos y publicar el afiche sin cambios.",
+          "consequence": "El anuncio muestra a una mujer, pero sigue exigiendo ser hombre de 20 a 35 años. La contradicción genera críticas en redes sociales y el afiche continúa excluyendo.",
+          "feedback": "Cambiar la imagen sin cambiar los requisitos es un cambio superficial: la convocatoria sigue siendo discriminatoria. La comunicación inclusiva debe acompañarse de prácticas igualitarias.",
+          "is_best": false
+        }
+      ]
+    },
+    {
+      "title": "Caso 3: Una regla neutral para el ascenso",
+      "estimated_minutes": 10,
+      "context": "Petroandes Servicios S.A., empresa ficticia, aprobó una nueva política: para postular a cualquier cargo de coordinación, incluidos los administrativos de la oficina de Quito, se exige haber completado al menos dos rotaciones de 21 días en campo durante el último año. La gerencia explica que la regla es igual para todas las personas y busca que la coordinación \"conozca la operación\". Seis meses después, el área de talento humano revisa los datos: de las catorce personas que cumplieron el requisito, trece son hombres. Varias analistas de planificación y finanzas con alto desempeño no pudieron hacer las rotaciones porque nunca fueron programadas, porque el campamento no tenía espacios para mujeres o porque tienen responsabilidades de cuidado. También dos analistas varones que son padres solos quedaron fuera. Para los cargos de coordinación administrativa, el conocimiento de la operación podría adquirirse con visitas técnicas cortas y formación específica. El directorio pide a la gerencia general una recomendación.",
+      "decision_prompt": "¿Qué debería recomendar la gerencia general al directorio?",
+      "options": [
+        {
+          "text": "Mantener la política porque es igual para todas las personas y no menciona el sexo.",
+          "consequence": "La coordinación administrativa sigue integrada casi solo por hombres. Personal calificado con responsabilidades de cuidado abandona la empresa y la brecha se profundiza.",
+          "feedback": "La regla es formalmente neutral, pero produce un efecto desproporcionado sobre mujeres y personas cuidadoras sin una justificación objetiva para los cargos administrativos. Es un ejemplo típico de discriminación indirecta.",
+          "is_best": false
+        },
+        {
+          "text": "Eliminar todo requisito de conocimiento de campo para cualquier cargo de coordinación.",
+          "consequence": "Se pierde un requisito que sí es pertinente para las coordinaciones operativas, lo que genera riesgos en la gestión de pozos y malestar en el personal de campo.",
+          "feedback": "La respuesta corrige el efecto excluyente, pero desconoce que para ciertos cargos operativos la experiencia de campo sí es un requisito objetivo. La igualdad sustantiva exige ajustar las reglas a las necesidades reales de cada puesto.",
+          "is_best": false
+        },
+        {
+          "text": "Diferenciar los requisitos según el cargo: mantener la rotación para coordinaciones operativas, ofrecer visitas técnicas y formación para las administrativas, y adecuar el campamento y la programación para que todas las personas puedan rotar.",
+          "consequence": "Las coordinaciones administrativas se abren a personal calificado de ambos sexos. Las rotaciones operativas se programan de forma transparente y el campamento se adecúa. El directorio incorpora indicadores para monitorear el efecto.",
+          "feedback": "Es la mejor respuesta. Aplica la perspectiva de género: identifica el efecto desigual, conserva solo los requisitos justificados, remueve obstáculos y establece seguimiento con datos. Así se avanza de la igualdad formal a la sustantiva.",
+          "is_best": true
+        }
+      ]
+    }
+  ],
+  "reflection": {
+    "title": "Actividad de reflexión: mirar mi entorno con perspectiva de género",
+    "estimated_minutes": 15,
+    "prompt": "Elija una decisión, práctica o comunicación habitual de su área (por ejemplo, cómo se asignan las horas suplementarias o los viajes a campo, cómo se redactan los anuncios, quién habla en las reuniones o cómo se reparten las tareas visibles). 1) Descríbala brevemente. 2) Aplique la prueba de la inversión y la guía de cinco preguntas de la lección 2.5: ¿afecta de manera distinta a mujeres y hombres? ¿hay algún estereotipo o sesgo en juego? 3) Indique si se trata de un problema de igualdad formal o sustantiva. 4) Proponga un cambio concreto que usted podría impulsar desde su rol.",
+    "guidance": "Una buena respuesta describe una situación real sin identificar a personas, usa con precisión los conceptos del módulo (estereotipo, sesgo, segregación, discriminación indirecta, igualdad sustantiva), se apoya en hechos observables y no en opiniones generales, y propone un cambio específico y realista. No es necesario citar normas ni cifras. La actividad no se califica con nota; la plataforma registra su entrega."
+  },
+  "summary_md": "## Resumen del módulo\n\n**Sexo y género son conceptos distintos.** El sexo se refiere a características biológicas; el género, a las expectativas y comportamientos que la sociedad atribuye a las personas según su sexo. La identidad de género es la vivencia interna del género, y la orientación sexual se refiere a la atracción afectiva y sexual. La Constitución de la República del Ecuador prohíbe la discriminación por estas condiciones.\n\n**Roles y estereotipos limitan y presionan.** Los roles de género asignan tradicionalmente el trabajo productivo a los hombres y el de cuidado a las mujeres, lo que genera la doble jornada. Los estereotipos (\"el campo no es para mujeres\", \"un hombre que cuida no está comprometido\") pueden convertirse en prejuicios y luego en discriminación. La prueba de la inversión ayuda a detectarlos.\n\n**Los sesgos inconscientes influyen en todo el ciclo laboral.** Afinidad, confirmación, efecto halo, atribución, doble estándar y penalización por maternidad afectan la selección, las tareas, la evaluación, la promoción y la remuneración. Se reducen cambiando procesos: criterios previos, entrevistas estructuradas, paneles diversos, evidencia y revisión de patrones.\n\n**La segregación ocupacional es horizontal y vertical.** En la industria y el petróleo, las mujeres se concentran en áreas administrativas y en niveles bajos, mientras operaciones y alta dirección son mayoritariamente masculinas. Se alimenta de estereotipos, infraestructura inadecuada, organización del tiempo y requisitos que se autoalimentan. Se aborda con diagnóstico desagregado, revisión de requisitos, adecuación de instalaciones y rutas de carrera visibles.\n\n**El lenguaje y las imágenes comunican quién pertenece.** Sustantivos colectivos, cargos en femenino y desdoblamientos moderados hacen visible a todo el personal; las imágenes deben mostrar diversidad en roles técnicos y de liderazgo. La comunicación inclusiva debe acompañarse de prácticas igualitarias.\n\n**La igualdad formal no basta.** Aplicar las mismas reglas a todas las personas puede producir resultados desiguales (discriminación indirecta). La igualdad sustantiva exige remover obstáculos, considerar el cuidado y, cuando corresponda, adoptar acciones afirmativas. El liderazgo con perspectiva de género decide con datos, transparencia y corresponsabilidad.",
+  "glossary": [
+    {
+      "term": "Sexo",
+      "definition": "Conjunto de características biológicas con las que se clasifica a las personas, habitualmente como mujeres u hombres."
+    },
+    {
+      "term": "Género",
+      "definition": "Conjunto de ideas, expectativas, comportamientos y valores que una sociedad atribuye a las personas según su sexo; es una construcción social que puede cambiar."
+    },
+    {
+      "term": "Identidad de género",
+      "definition": "Vivencia interna e individual del género tal como cada persona la siente, que puede corresponder o no con el sexo asignado al nacer."
+    },
+    {
+      "term": "Roles de género",
+      "definition": "Tareas y funciones que una sociedad asigna de forma diferenciada a mujeres y hombres, como el trabajo productivo y el de cuidado."
+    },
+    {
+      "term": "Estereotipo de género",
+      "definition": "Idea simplificada y generalizada sobre cómo son o deben comportarse las personas por ser mujeres u hombres."
+    },
+    {
+      "term": "Sesgo inconsciente",
+      "definition": "Preferencia o asociación automática y no deliberada que influye en cómo percibimos y evaluamos a las personas."
+    },
+    {
+      "term": "Segregación ocupacional",
+      "definition": "Distribución desigual de mujeres y hombres entre ocupaciones o áreas (horizontal) y entre niveles jerárquicos (vertical)."
+    },
+    {
+      "term": "Techo de cristal",
+      "definition": "Barreras invisibles que impiden a mujeres calificadas acceder a los cargos de mayor jerarquía."
+    },
+    {
+      "term": "Igualdad formal",
+      "definition": "Aplicación de las mismas normas y reglas a todas las personas, sin distinciones explícitas."
+    },
+    {
+      "term": "Igualdad sustantiva",
+      "definition": "Igualdad real de oportunidades y de ejercicio de derechos, que exige remover obstáculos y considerar las diferentes situaciones de partida."
+    },
+    {
+      "term": "Discriminación indirecta",
+      "definition": "Efecto desproporcionadamente perjudicial para un grupo que produce una regla o práctica aparentemente neutral, sin justificación objetiva."
+    },
+    {
+      "term": "Perspectiva de género",
+      "definition": "Forma de análisis que examina cómo una situación, decisión o política afecta de manera distinta a mujeres y hombres."
+    }
+  ],
+  "references": [
+    {
+      "citation": "Constitución de la República del Ecuador.",
+      "status": "verificado",
+      "note": "Citada de forma general: igualdad formal y material, no discriminación por sexo, identidad de género y orientación sexual, y acciones afirmativas."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 100 sobre igualdad de remuneración.",
+      "status": "verificado",
+      "note": "Base para analizar el valor de ocupaciones feminizadas y masculinizadas."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 111 sobre la discriminación (empleo y ocupación).",
+      "status": "verificado",
+      "note": "Prohíbe distinciones, exclusiones o preferencias que alteren la igualdad de oportunidades y de trato."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 156 sobre los trabajadores con responsabilidades familiares.",
+      "status": "verificado",
+      "note": "Fundamento de la consideración de las responsabilidades de cuidado en la organización del trabajo."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 190 sobre la violencia y el acoso.",
+      "status": "verificado",
+      "note": "Relevante para comunicaciones, bromas e imágenes que generan ambientes hostiles."
+    },
+    {
+      "citation": "Acuerdo Ministerial MDT-2025-006. Reglamento para operativizar las obligaciones de la Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres.",
+      "status": "verificado",
+      "note": "El literal b) del artículo 3 reformado establece la igualdad de género como tema obligatorio de capacitación."
+    },
+    {
+      "citation": "Acuerdo Ministerial MTDH-2026-049, suscrito el 30 de noviembre de 2026, publicado en el Registro Oficial No. 429.",
+      "status": "verificado",
+      "note": "Reforma el Acuerdo MDT-2025-006."
+    },
+    {
+      "citation": "Código del Trabajo del Ecuador.",
+      "status": "verificado",
+      "note": "Citado de forma general en relación con la no discriminación en el empleo."
+    },
+    {
+      "citation": "Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres.",
+      "status": "pendiente_validacion",
+      "note": "Citada de forma general; verificar texto vigente."
+    }
+  ],
+  "video_script": "[Pantalla: logotipo de HIGIASA ACADEMY. Título: \"Módulo 2 — Igualdad de género\". Música suave.]\n\nNARRACIÓN: Bienvenida, bienvenido al Módulo 2. Hoy vamos a ponernos unos lentes nuevos: los de la perspectiva de género. No para ver cosas que no existen, sino para notar lo que a veces pasa desapercibido en nuestras decisiones diarias.\n\n[Pantalla: dos columnas animadas. A la izquierda \"Sexo: biológico\". A la derecha \"Género: social y cultural\".]\n\nNARRACIÓN: Empecemos por dos palabras que a menudo se confunden. El sexo se refiere a características biológicas. El género, a lo que la sociedad espera de nosotros por ser mujeres u hombres. Que una mujer pueda gestar es biológico. Que se espere que sea siempre ella quien deje el trabajo para cuidar es una expectativa de género. Y las expectativas se pueden cambiar.\n\n[Pantalla: frases en globos de diálogo que aparecen y se tachan: \"El campo no es para mujeres\", \"Los hombres no piden permiso para cuidar\".]\n\nNARRACIÓN: Los estereotipos son ideas simplificadas sobre cómo son o deben ser las personas. Limitan a quienes podrían ocupar un puesto y presionan a quienes sienten que deben comportarse de cierta manera. Una herramienta simple: la prueba de la inversión. ¿Diría o haría lo mismo si la persona fuera de otro sexo? Si la respuesta es no, hay un estereotipo en juego.\n\n[Pantalla: ícono de un cerebro con flechas que representan atajos. Lista breve: afinidad, confirmación, doble estándar.]\n\nNARRACIÓN: Además, todas las personas tenemos sesgos inconscientes: atajos mentales que nos hacen preferir a quien se parece a nosotros o exigir más pruebas a ciertos grupos. La solución no es sentirse culpable, sino cambiar los procesos: criterios definidos antes de evaluar, entrevistas estructuradas, paneles diversos y decisiones basadas en evidencia.\n\n[Pantalla: organigrama ficticio coloreado. Las áreas operativas en un color, las administrativas en otro. Leyenda: \"Datos ficticios\".]\n\nNARRACIÓN: Cuando miramos un organigrama con estos lentes, a veces aparece la segregación ocupacional: mujeres concentradas en áreas administrativas y pocas en operaciones o en la alta dirección. Esto se alimenta de estereotipos, de campamentos sin instalaciones adecuadas y de requisitos que nunca se ofrecieron a todas las personas.\n\n[Pantalla: un anuncio \"Se buscan soldadores, hombre\" se transforma en \"Se busca personal con experiencia en soldadura\".]\n\nNARRACIÓN: El lenguaje y las imágenes también cuentan. Nombrar a todas las personas, usar cargos en femenino cuando corresponde y mostrar diversidad en los roles técnicos ayuda a que todas y todos se sientan parte. Pero ojo: cambiar las palabras sin cambiar las prácticas no es suficiente.\n\n[Pantalla: dos escaleras. En una, todas las personas reciben la misma escalera aunque parten de alturas distintas. En la otra, se ajusta la base para que todas lleguen.]\n\nNARRACIÓN: Por último, la diferencia entre igualdad formal y sustantiva. La formal aplica las mismas reglas a todas las personas. La sustantiva se pregunta si esas reglas producen oportunidades reales. Una regla aparentemente neutral puede excluir a un grupo: eso es discriminación indirecta.\n\n[Pantalla: lista de cinco preguntas para decidir con perspectiva de género.]\n\nNARRACIÓN: Liderar con perspectiva de género es preguntarse, antes de decidir, a quién afecta una medida, si tiene efectos distintos en mujeres y hombres, si deja en desventaja a quienes cuidan, qué datos la sustentan y cómo se va a monitorear. Le invitamos a continuar con las lecciones y los casos. Nos vemos en el siguiente módulo.\n\n[Pantalla: cierre con logotipo de HIGIASA ACADEMY.]",
+  "questions": [
+    {
+      "statement": "¿Cuál de las siguientes afirmaciones describe correctamente la diferencia entre sexo y género?",
+      "options": [
+        "El sexo es social y el género es biológico.",
+        "Sexo y género son sinónimos en el ámbito laboral.",
+        "El sexo se refiere a características biológicas y el género a expectativas sociales atribuidas según el sexo.",
+        "El género se refiere únicamente a la orientación sexual."
+      ],
+      "correct_index": 2,
+      "justification": "El sexo alude a características biológicas; el género, a construcciones sociales y culturales. No son sinónimos y el género no equivale a la orientación sexual.",
+      "topic": "Sexo y género",
+      "difficulty": "baja",
+      "legal_source": null
+    },
+    {
+      "statement": "Que se espere que sea la trabajadora, y no su pareja, quien deje el empleo para cuidar a un hijo enfermo es un ejemplo de:",
+      "options": [
+        "Una expectativa o rol de género.",
+        "Una característica biológica del sexo.",
+        "Una obligación establecida en el contrato de trabajo.",
+        "Una medida de acción afirmativa."
+      ],
+      "correct_index": 0,
+      "justification": "Asignar el cuidado a la mujer es una expectativa social (rol de género), no una característica biológica ni una obligación contractual o una acción afirmativa.",
+      "topic": "Roles de género",
+      "difficulty": "baja",
+      "legal_source": null
+    },
+    {
+      "statement": "¿Qué es un estereotipo de género?",
+      "options": [
+        "Una norma legal que regula el trabajo de mujeres y hombres.",
+        "Un dato estadístico sobre la composición del personal.",
+        "Una decisión de la empresa basada en el desempeño.",
+        "Una idea simplificada y generalizada sobre cómo son o deben comportarse las personas por su sexo."
+      ],
+      "correct_index": 3,
+      "justification": "Un estereotipo es una creencia simplificada y generalizada atribuida a un grupo. No es una norma, un dato ni una decisión basada en desempeño.",
+      "topic": "Estereotipos",
+      "difficulty": "baja",
+      "legal_source": null
+    },
+    {
+      "statement": "Un superintendente cree que \"las mujeres no aguantan el campo\" y, por eso, no incluye a ninguna en la convocatoria para técnicos de campo. ¿En qué eslabón de la cadena se encuentra la exclusión de la convocatoria?",
+      "options": [
+        "Estereotipo.",
+        "Discriminación.",
+        "Prejuicio.",
+        "Rol productivo."
+      ],
+      "correct_index": 1,
+      "justification": "La creencia es el estereotipo, la valoración negativa es el prejuicio y la conducta concreta de excluir a las mujeres de la convocatoria es la discriminación.",
+      "topic": "Estereotipo, prejuicio y discriminación",
+      "difficulty": "media",
+      "legal_source": "Convenio 111 de la OIT"
+    },
+    {
+      "statement": "¿Qué plantea la \"prueba de la inversión\" para detectar estereotipos?",
+      "options": [
+        "Invertir el orden de las preguntas en una entrevista.",
+        "Preguntarse si diría o haría lo mismo si la persona fuera de otro sexo.",
+        "Revisar si la persona invirtió en su formación profesional.",
+        "Comparar el salario actual con el de hace cinco años."
+      ],
+      "correct_index": 1,
+      "justification": "La prueba consiste en cambiar mentalmente el sexo de la persona y verificar si la decisión o el comentario se mantendría; si no, probablemente interviene un estereotipo.",
+      "topic": "Herramientas",
+      "difficulty": "baja",
+      "legal_source": null
+    },
+    {
+      "statement": "Un jefe recomienda para ascenso a un técnico que estudió en su misma universidad y comparte sus aficiones, sin revisar a otras personas calificadas. ¿Qué sesgo se evidencia principalmente?",
+      "options": [
+        "Sesgo de confirmación.",
+        "Efecto halo.",
+        "Sesgo de atribución.",
+        "Sesgo de afinidad."
+      ],
+      "correct_index": 3,
+      "justification": "El sesgo de afinidad lleva a preferir a quienes se parecen a nosotros. La confirmación busca datos que validen creencias previas; el halo generaliza una impresión positiva; la atribución explica logros de forma distinta según el grupo.",
+      "topic": "Sesgos inconscientes",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "En una evaluación se lee: \"Él resolvió la falla gracias a su experiencia; ella tuvo suerte de encontrar la solución en el manual\". ¿Qué sesgo refleja?",
+      "options": [
+        "Sesgo de atribución.",
+        "Sesgo de afinidad.",
+        "Penalización por maternidad.",
+        "Efecto halo."
+      ],
+      "correct_index": 0,
+      "justification": "El sesgo de atribución explica los logros de unas personas por mérito y los de otras por suerte o ayuda externa, lo que ocurre en el ejemplo.",
+      "topic": "Sesgos inconscientes",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "¿Cuál de estas medidas reduce de forma más eficaz el impacto de los sesgos inconscientes en la selección?",
+      "options": [
+        "Confiar en la intuición de la persona con más experiencia.",
+        "Pedir a los evaluadores que intenten no tener sesgos.",
+        "Definir criterios por escrito antes de evaluar y usar entrevistas estructuradas con rúbrica.",
+        "Entrevistar solo a personas recomendadas por el equipo."
+      ],
+      "correct_index": 2,
+      "justification": "Los sesgos se reducen cambiando los procesos: criterios previos, mismas preguntas y rúbricas. La intuición, la buena voluntad o las recomendaciones informales no corrigen los sesgos y pueden reforzarlos.",
+      "topic": "Reducción de sesgos",
+      "difficulty": "baja",
+      "legal_source": null
+    },
+    {
+      "statement": "En una empresa petrolera, las mujeres se concentran en finanzas y talento humano, mientras que perforación y mantenimiento son casi exclusivamente masculinos. Esto es un ejemplo de:",
+      "options": [
+        "Segregación vertical.",
+        "Techo de cristal.",
+        "Igualdad sustantiva.",
+        "Segregación horizontal."
+      ],
+      "correct_index": 3,
+      "justification": "La segregación horizontal es la concentración de mujeres y hombres en distintas áreas u ocupaciones. La vertical se refiere a niveles jerárquicos y el techo de cristal a barreras para llegar a los cargos altos.",
+      "topic": "Segregación ocupacional",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "¿Qué describe la metáfora del \"techo de cristal\"?",
+      "options": [
+        "La falta de ventanas en las oficinas administrativas.",
+        "La concentración de mujeres en puestos de base sin movilidad.",
+        "Las barreras invisibles que impiden a mujeres calificadas llegar a los cargos de mayor jerarquía.",
+        "La transparencia en la publicación de salarios."
+      ],
+      "correct_index": 2,
+      "justification": "El techo de cristal alude a barreras no escritas que frenan el acceso a la alta dirección. La concentración en puestos de base se describe como suelo pegajoso.",
+      "topic": "Segregación ocupacional",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "¿Cuál de las siguientes expresiones es una alternativa inclusiva y clara para \"Se buscan operarios con experiencia en soldadura\"?",
+      "options": [
+        "Se busca personal con experiencia en soldadura.",
+        "Se buscan operarios(as)(es) con experiencia en soldadura.",
+        "Se buscan hombres y mujeres operarios, operarias, con experiencia en soldadura, soldadores y soldadoras.",
+        "Se buscan operarios, también se aceptan señoritas."
+      ],
+      "correct_index": 0,
+      "justification": "El sustantivo colectivo \"personal\" incluye a todas las personas sin afectar la claridad. Las otras opciones recargan el texto, usan símbolos poco legibles o expresan una inclusión condescendiente.",
+      "topic": "Lenguaje inclusivo",
+      "difficulty": "baja",
+      "legal_source": null
+    },
+    {
+      "statement": "En las comunicaciones internas se nombra a los hombres por su cargo (\"el ingeniero Salazar\") y a las mujeres por su nombre de pila o un diminutivo (\"Anita\"). ¿Cuál es el problema?",
+      "options": [
+        "Ninguno, es una costumbre de cortesía.",
+        "Es un tratamiento asimétrico que resta autoridad profesional a las mujeres.",
+        "Solo es problema si la persona reclama formalmente.",
+        "Afecta únicamente a documentos dirigidos a clientes."
+      ],
+      "correct_index": 1,
+      "justification": "El tratamiento asimétrico transmite menor reconocimiento profesional a las mujeres y refuerza jerarquías de género, con independencia de que exista un reclamo o del destinatario del documento.",
+      "topic": "Lenguaje inclusivo",
+      "difficulty": "media",
+      "legal_source": null
+    },
+    {
+      "statement": "Una empresa publica un anuncio con lenguaje inclusivo e imagen de una soldadora, pero mantiene el requisito \"sexo masculino\". ¿Qué conclusión es correcta?",
+      "options": [
+        "La convocatoria sigue siendo discriminatoria, porque el requisito excluye a las mujeres sin justificación.",
+        "La convocatoria es inclusiva gracias al lenguaje y la imagen.",
+        "El requisito es válido si el anuncio es atractivo.",
+        "La imagen anula el efecto del requisito."
+      ],
+      "correct_index": 0,
+      "justification": "La comunicación inclusiva no sustituye prácticas igualitarias. Un requisito de sexo sin justificación objetiva es discriminatorio aunque el anuncio use lenguaje e imágenes inclusivas.",
+      "topic": "Lenguaje y prácticas",
+      "difficulty": "media",
+      "legal_source": "Convenio 111 de la OIT"
+    },
+    {
+      "statement": "¿Qué distingue a la igualdad sustantiva de la igualdad formal?",
+      "options": [
+        "La sustantiva elimina las normas escritas.",
+        "La formal se aplica solo al sector público.",
+        "La sustantiva busca que las personas tengan oportunidades reales, considerando obstáculos y puntos de partida distintos.",
+        "La formal permite reglas distintas para cada sexo."
+      ],
+      "correct_index": 2,
+      "justification": "La igualdad formal aplica las mismas reglas a todas las personas; la sustantiva busca resultados de igualdad real removiendo obstáculos. No elimina normas ni se limita a un sector.",
+      "topic": "Igualdad formal y sustantiva",
+      "difficulty": "media",
+      "legal_source": "Constitución de la República del Ecuador"
+    },
+    {
+      "statement": "Una política exige a todo aspirante a coordinación administrativa haber hecho rotaciones largas en campo, aunque el cargo no lo requiere, y casi solo hombres logran cumplirlo. ¿Cómo se califica?",
+      "options": [
+        "Discriminación directa, porque menciona expresamente el sexo.",
+        "Posible discriminación indirecta, porque una regla aparentemente neutral produce un efecto desproporcionado sin justificación objetiva.",
+        "Igualdad sustantiva, porque la regla es la misma para todos.",
+        "Acción afirmativa en favor del personal de campo."
+      ],
+      "correct_index": 1,
+      "justification": "La regla no menciona el sexo (no es directa), pero perjudica de forma desproporcionada a mujeres y personas cuidadoras sin justificación para el cargo: rasgos típicos de la discriminación indirecta.",
+      "topic": "Discriminación indirecta",
+      "difficulty": "alta",
+      "legal_source": "Convenio 111 de la OIT"
+    },
+    {
+      "statement": "¿Cuál de estas medidas puede considerarse una acción afirmativa legítima orientada a la igualdad sustantiva?",
+      "options": [
+        "Reservar los ascensos exclusivamente a hombres para equilibrar la plantilla.",
+        "Pagar menos a las mujeres en formación técnica.",
+        "Eliminar los requisitos técnicos de todos los puestos.",
+        "Un programa temporal de formación técnica dirigido a grupos subrepresentados en las áreas operativas."
+      ],
+      "correct_index": 3,
+      "justification": "La acción afirmativa es una medida temporal para corregir desigualdades de un grupo en situación de desventaja, sin eliminar requisitos objetivos. Las demás opciones discriminan o desconocen exigencias reales del puesto.",
+      "topic": "Acción afirmativa",
+      "difficulty": "alta",
+      "legal_source": "Constitución de la República del Ecuador"
+    },
+    {
+      "statement": "Según el Acuerdo MDT-2025-006 reformado, ¿en qué literal del artículo 3 se ubica el tema \"Igualdad de género\"?",
+      "options": [
+        "Literal a).",
+        "Literal d).",
+        "Literal b).",
+        "Literal c)."
+      ],
+      "correct_index": 2,
+      "justification": "El artículo 3 reformado establece: a) derechos y obligaciones laborales; b) igualdad de género; c) erradicación de la violencia y no discriminación; d) igualdad de oportunidades, inclusión y conciliación.",
+      "topic": "Temas obligatorios",
+      "difficulty": "media",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "La gerencia propone trasladar las reuniones de planificación a las 18:30. Aplicando la guía de cinco preguntas con perspectiva de género, ¿cuál es el análisis más adecuado?",
+      "options": [
+        "La medida es neutral porque aplica a todo el equipo por igual.",
+        "Solo debe consultarse a las mujeres del equipo.",
+        "La decisión corresponde a la gerencia y no requiere análisis.",
+        "Debe evaluarse si afecta de forma distinta a quienes tienen responsabilidades de cuidado, revisar datos y buscar alternativas dentro de la jornada."
+      ],
+      "correct_index": 3,
+      "justification": "La perspectiva de género examina efectos diferenciados aun en medidas neutrales, considera a mujeres y hombres con responsabilidades de cuidado y exige datos y seguimiento. Consultar solo a mujeres o no analizar ignora ese enfoque.",
+      "topic": "Decisiones con perspectiva de género",
+      "difficulty": "alta",
+      "legal_source": "Convenio 156 de la OIT"
+    },
+    {
+      "statement": "Un gerente argumenta: \"En mi área no hay problema de género; aplicamos las mismas reglas a todos\". Los datos muestran que las tareas visibles y las horas suplementarias se asignan casi siempre a hombres. ¿Qué respuesta refleja mejor un liderazgo con perspectiva de género?",
+      "options": [
+        "Aceptar el argumento, porque las reglas son iguales.",
+        "Revisar con datos desagregados cómo se asignan esas oportunidades y establecer criterios transparentes y rotativos.",
+        "Asignar en adelante todas las tareas visibles solo a mujeres.",
+        "Esperar a que alguna trabajadora presente un reclamo formal."
+      ],
+      "correct_index": 1,
+      "justification": "Aplicar las mismas reglas no garantiza igualdad de resultados. El liderazgo con perspectiva de género analiza datos y corrige procesos con criterios transparentes, sin reproducir la exclusión a la inversa ni esperar reclamos.",
+      "topic": "Liderazgo",
+      "difficulty": "alta",
+      "legal_source": null
+    },
+    {
+      "statement": "Un trabajador de mantenimiento no reporta una lesión leve para \"no parecer débil\" ante su cuadrilla. Desde la perspectiva de género, ¿cómo se interpreta esta situación?",
+      "options": [
+        "Como el efecto de un mandato de masculinidad tradicional que puede afectar la salud y la seguridad.",
+        "Como una decisión personal sin relación con el género.",
+        "Como una muestra de compromiso que la empresa debe premiar.",
+        "Como un problema que solo concierne al área médica."
+      ],
+      "correct_index": 0,
+      "justification": "Los mandatos de masculinidad tradicional (no mostrar vulnerabilidad, asumir riesgos) también son estereotipos de género y, en operaciones de riesgo, comprometen la seguridad. La perspectiva de género también se ocupa de los hombres.",
+      "topic": "Estereotipos y seguridad",
+      "difficulty": "alta",
+      "legal_source": null
+    }
+  ]
+}

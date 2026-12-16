@@ -1,0 +1,521 @@
+{
+  "code": "M1",
+  "position": 1,
+  "title": "Derechos y obligaciones laborales de mujeres y hombres",
+  "topic_code": "a",
+  "description": "Este módulo presenta el marco normativo que sustenta la igualdad laboral en Ecuador, incluido el Acuerdo Ministerial MDT-2025-006 reformado y su capacitación obligatoria. Revisa los derechos comunes y específicos de mujeres y hombres, y las obligaciones del empleador, del directorio, del representante legal y de las personas trabajadoras, con ejemplos del sector industrial y petrolero.",
+  "objectives": [
+    "Al finalizar, la persona participante podrá describir la jerarquía del marco normativo de la igualdad laboral en Ecuador y el papel de los Convenios 100, 111, 156 y 190 de la OIT.",
+    "Al finalizar, la persona participante podrá explicar las características, destinatarios, modalidades y temas obligatorios de la capacitación establecida en el Acuerdo MDT-2025-006 reformado.",
+    "Al finalizar, la persona participante podrá distinguir los derechos laborales comunes de los derechos específicos vinculados con la maternidad, la paternidad, la lactancia y el cuidado.",
+    "Al finalizar, la persona participante podrá identificar las obligaciones del empleador, del directorio, del representante legal y de las personas trabajadoras en materia de igualdad.",
+    "Al finalizar, la persona participante podrá analizar situaciones laborales del sector industrial y petrolero para detectar prácticas que vulneran derechos y proponer alternativas conformes con la normativa.",
+    "Al finalizar, la persona participante podrá aplicar el principio de corresponsabilidad en decisiones cotidianas de organización del trabajo."
+  ],
+  "minutes_plan": {
+    "lectura": 55,
+    "casos": 30,
+    "actividades": 15,
+    "evaluacion": 20
+  },
+  "instructional_rationale": "Los 120 minutos se distribuyen según el esfuerzo cognitivo de cada actividad. Las cinco lecciones suman alrededor de 4.500 palabras de texto técnico-jurídico; a una velocidad de 150-180 palabras por minuto, su lectura directa toma entre 25 y 30 minutos, a los que se agrega el tiempo para revisar tablas, releer conceptos normativos, consultar el glosario y ver el video de 5-7 minutos; por ello se asignan 55 minutos (11 por lección). Los tres casos prácticos requieren leer un contexto de 150-250 palabras, analizar opciones, decidir y procesar la retroalimentación, lo que justifica unos 10 minutos por caso (30 en total). La actividad de reflexión, aplicada al propio puesto, demanda 15 minutos para pensar y redactar una respuesta con sentido. La evaluación final de 20 preguntas de opción múltiple se calcula en aproximadamente un minuto por pregunta (20 minutos), incluido el tiempo de lectura de enunciados y revisión de respuestas.",
+  "lessons": [
+    {
+      "title": "1.1 El marco normativo de la igualdad laboral en Ecuador",
+      "estimated_minutes": 11,
+      "content_md": "## Por qué empezar por las normas\n\nEn una planta industrial o en un campo petrolero, casi todas las decisiones sobre personas se toman bajo presión: hay que cubrir un turno, definir quién sube a supervisión, fijar el salario de un nuevo técnico o decidir quién viaja a una locación remota. Si quien decide no conoce el marco jurídico, es fácil que una práctica \"de toda la vida\" termine vulnerando derechos. Esta lección le ofrece un mapa para ubicar de dónde nacen los derechos y obligaciones laborales de mujeres y hombres, y cómo se relacionan entre sí.\n\n## Las capas del sistema normativo\n\nLas normas laborales no funcionan como piezas sueltas, sino como capas. Cada capa debe respetar a la que está por encima.\n\n| Nivel | Instrumento | Qué aporta en la práctica |\n|---|---|---|\n| 1 | Constitución de la República del Ecuador | Reconoce la igualdad y la no discriminación, el derecho al trabajo en condiciones dignas y los principios que protegen a las personas trabajadoras. |\n| 2 | Convenios internacionales del trabajo (OIT) | Fijan estándares mínimos sobre igualdad de remuneración, no discriminación, responsabilidades familiares y violencia y acoso. |\n| 3 | Leyes: Código del Trabajo y Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres | Desarrollan derechos y obligaciones concretas de empleadores y trabajadores. |\n| 4 | Reglamentos y acuerdos ministeriales, como el Acuerdo Ministerial MDT-2025-006 | Indican cómo se cumplen en la práctica las obligaciones de la ley. |\n| 5 | Reglamento interno, políticas, contratos individuales y colectivos | Aterrizan las reglas en cada empresa; nunca pueden reducir derechos reconocidos en los niveles superiores. |\n\nLa regla de oro es sencilla: **un contrato, una política interna o una costumbre de la empresa no pueden quitar lo que la ley o la Constitución reconocen**. Si un reglamento interno contradice un derecho legal, prevalece el derecho legal.\n\n## Principios que conviene recordar\n\nAdemás de las reglas específicas, el derecho laboral ecuatoriano se apoya en principios generales que orientan su interpretación:\n\n- **Igualdad y no discriminación.** Nadie puede recibir un trato menos favorable por su sexo, identidad de género, estado civil, embarazo, responsabilidades familiares u otras condiciones personales que no tienen relación con la capacidad para el trabajo.\n- **Irrenunciabilidad de los derechos.** La persona trabajadora no puede renunciar válidamente a sus derechos laborales, aunque firme un documento que diga lo contrario.\n- **Interpretación favorable.** Cuando existe duda razonable sobre el alcance de una norma laboral, se aplica en el sentido más favorable a la persona trabajadora.\n- **Trabajo digno.** El trabajo debe realizarse en condiciones que respeten la salud, la seguridad y la dignidad de las personas.\n\nEstos principios no son declaraciones abstractas: sirven para resolver casos reales. Por ejemplo, si una supervisora pide a un operador que \"firme que renuncia a sus vacaciones para no perder el bono\", ese documento no elimina el derecho a las vacaciones.\n\n## Los convenios de la OIT que orientan este curso\n\nCuatro convenios de la Organización Internacional del Trabajo atraviesan todo el programa:\n\n1. **Convenio 100, sobre igualdad de remuneración.** Establece el principio de igual remuneración entre mujeres y hombres por un trabajo de igual valor. La clave está en la palabra *valor*: no se exige que los puestos sean idénticos, sino que se comparen por sus exigencias (conocimientos, esfuerzo, responsabilidad y condiciones de trabajo).\n2. **Convenio 111, sobre la discriminación en el empleo y la ocupación.** Prohíbe distinciones, exclusiones o preferencias que anulen o alteren la igualdad de oportunidades o de trato en el acceso al empleo, la formación, la promoción y las condiciones de trabajo.\n3. **Convenio 156, sobre trabajadores con responsabilidades familiares.** Busca que mujeres y hombres con personas a su cargo puedan trabajar sin ser discriminados y conciliando sus obligaciones laborales y familiares.\n4. **Convenio 190, sobre la violencia y el acoso en el mundo del trabajo.** Reconoce el derecho de toda persona a un mundo del trabajo libre de violencia y acoso, incluida la violencia y el acoso por razón de género.\n\n## La Ley Orgánica para la Igualdad Salarial y su reglamento\n\nLa **Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres** busca garantizar que mujeres y hombres reciban igual remuneración por trabajo de igual valor y que las empresas adopten medidas para prevenir la discriminación. Para operativizar sus obligaciones, la autoridad laboral expidió el **Acuerdo Ministerial MDT-2025-006**, *Reglamento para operativizar las obligaciones de la Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres*. Ese reglamento fue reformado por el **Acuerdo Ministerial MTDH-2026-049**, suscrito el 30 de noviembre de 2026, vigente desde su suscripción y publicado en el Registro Oficial No. 429. La reforma, además, derogó el Acuerdo MDT-2025-185.\n\nEn la lección siguiente revisaremos con detalle lo que este reglamento reformado dispone sobre la capacitación obligatoria, que es precisamente la razón de ser de este curso.\n\n## Cómo leer una obligación sin perderse\n\nCuando lea una norma laboral, hágase tres preguntas:\n\n- **¿Quién está obligado?** El empleador, la persona trabajadora, el directorio, el representante legal o todos.\n- **¿Qué conducta se exige o se prohíbe?** Pagar, capacitar, no discriminar, informar, prevenir, abstenerse.\n- **¿Cómo se demuestra el cumplimiento?** Registros, actas, certificados, políticas aprobadas, nóminas, evaluaciones de puestos.\n\nEjemplo práctico: en *Metalmecánica del Pichincha Cía. Ltda.* (empresa ficticia), la jefatura de talento humano quiere demostrar que cumple con la igualdad salarial. Aplicando las tres preguntas, identifica que el obligado es el empleador, que la conducta es pagar igual por trabajo de igual valor y que la evidencia es una valoración de puestos documentada junto con la nómina. Sin la valoración, la empresa no tiene cómo justificar diferencias salariales entre un soldador y una soldadora con el mismo cargo.\n\n## Una advertencia honesta\n\nEste curso cita normas de forma general cuando no es indispensable señalar un artículo. Cuando se menciona un artículo concreto distinto del artículo 3 reformado del Acuerdo MDT-2025-006, se indica que la referencia está pendiente de validación jurídica. Del mismo modo, cuando hablemos de sanciones, le diremos lo que sí está establecido —por ejemplo, que la falta de capacitación es una infracción grave— y que los montos específicos están pendientes de validación jurídica. Así evitamos repetir cifras que circulan sin fuente y que pueden inducir a error.\n\n## Idea clave\n\nEl marco normativo funciona como una pirámide: la Constitución y los convenios internacionales fijan los principios; las leyes y reglamentos los concretan; y la empresa los aplica en sus políticas y contratos sin poder reducirlos. Conocer esa estructura le permite identificar cuándo una práctica cotidiana necesita revisarse."
+    },
+    {
+      "title": "1.2 El Acuerdo MDT-2025-006 reformado y la capacitación obligatoria",
+      "estimated_minutes": 11,
+      "content_md": "## Qué regula este acuerdo\n\nEl **Acuerdo Ministerial MDT-2025-006** contiene el Reglamento para operativizar las obligaciones de la Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres. En términos sencillos, traduce los mandatos de la ley en acciones que el empleador debe ejecutar. Una de esas acciones, reforzada por el **Acuerdo Ministerial MTDH-2026-049**, es la capacitación en igualdad, equidad y no discriminación.\n\nEsta lección se limita a lo que el reglamento reformado establece de manera expresa. Le recomendamos usarla como guía de verificación interna.\n\n## Características de la capacitación\n\nLa capacitación tiene cuatro rasgos que conviene memorizar:\n\n- **Anual:** se planifica y se ejecuta cada año.\n- **Continua:** no es un evento aislado; forma parte de un proceso de formación sostenido.\n- **Obligatoria:** no depende de la voluntad del empleador ni de la persona trabajadora.\n- **Con carga horaria definida:** entre **10 y 40 horas anuales**, según la planificación del empleador.\n\nEl rango de 10 a 40 horas da flexibilidad. Una empresa pequeña de servicios puede planificar el mínimo, mientras que una operadora con alta rotación, turnos rotativos y personal en locaciones remotas puede necesitar más horas para llegar a todos los grupos. Lo importante es que la decisión esté planificada y documentada.\n\n## ¿Quiénes deben capacitarse?\n\nEn el sector privado, los destinatarios son:\n\n1. **Todas las personas trabajadoras**, sin distinción de cargo, área, tipo de contrato o lugar de trabajo.\n2. **Los miembros del directorio.**\n3. **El representante legal.**\n\nEste punto suele sorprender. Muchas empresas asumen que la formación en igualdad es \"para el personal operativo\". El reglamento reformado deja claro que quienes toman las decisiones de mayor impacto —aprobar presupuestos, políticas salariales, ascensos y estructuras— también deben formarse. Tiene sentido: un sesgo en la cúpula se multiplica en toda la organización.\n\n## Modalidades permitidas\n\nLa capacitación puede ser **presencial, virtual o híbrida**, y **sincrónica o asincrónica**. Esta flexibilidad es útil en sectores como el petrolero, donde parte del personal trabaja por jornadas especiales en campo y otra parte en oficinas urbanas.\n\n| Situación | Modalidad sugerida |\n|---|---|\n| Personal de campo con conectividad limitada | Presencial en campamento o asincrónica descargable |\n| Personal administrativo en Quito o Guayaquil | Virtual asincrónica, complementada con talleres |\n| Directorio y representante legal | Sesiones sincrónicas breves más módulos asincrónicos |\n| Contratistas permanentes en planta | Híbrida, coordinada con seguridad industrial |\n\nEste curso, por ejemplo, es virtual y asincrónico: usted avanza a su ritmo y la plataforma registra su progreso.\n\n## Los temas obligatorios\n\nEl **artículo 3 reformado** del Acuerdo MDT-2025-006 establece, en sus literales a) a d), los temas que la capacitación debe cubrir:\n\n- **a)** Derechos y obligaciones laborales de mujeres y hombres.\n- **b)** Igualdad de género.\n- **c)** Erradicación de la violencia y no discriminación laboral.\n- **d)** Igualdad de oportunidades, inclusión y conciliación laboral y familiar.\n\nAdemás, el empleador puede incluir **otros temas relacionados con el trabajo de igual valor**, según sus necesidades. Este módulo corresponde al literal a); el siguiente, al literal b).\n\n## Reconocimiento de otras capacitaciones\n\nEl reglamento reformado permite reconocer las horas de otras capacitaciones obligatorias —por ejemplo, las relacionadas con el **Plan de Igualdad** o con el **Protocolo de prevención de discriminación, violencia y acoso laboral**— siempre que cubran los contenidos de los literales a) a d). La condición es de fondo: no basta con que la capacitación tenga un nombre parecido; debe abordar efectivamente esos temas.\n\nEjemplo ficticio: *Petroandes Servicios S.A.* dictó un taller de cuatro horas sobre su protocolo de prevención del acoso. Si ese taller desarrolló el literal c), sus horas pueden computarse para ese tema. Pero si solo explicó el procedimiento de denuncia sin tratar derechos laborales ni igualdad de género, no cubre los literales a) y b), y la empresa deberá completarlos.\n\n## Consecuencias del incumplimiento\n\nLa falta de capacitación se califica como **infracción grave**. Los montos de las sanciones aplicables están pendientes de validación jurídica en este curso, por lo que no se indican cifras. Lo que sí debe quedar claro es que el incumplimiento no es una falta menor ni un asunto opcional.\n\n## Cómo preparar la evidencia\n\nAunque el reglamento no detalla en este curso un formato específico de registro, cualquier empleador prudente conserva evidencia razonable de lo ejecutado. Como buena práctica de gestión, considere:\n\n- La planificación anual con la carga horaria definida y su justificación.\n- La lista de destinatarios, incluidos directorio y representante legal.\n- Los contenidos desarrollados, relacionados con cada literal del artículo 3 reformado.\n- Los registros de participación y finalización de cada persona.\n- Las capacitaciones reconocidas de otros programas, con la explicación de qué literal cubren.\n\nEstas medidas son recomendaciones de buena gestión, no requisitos formales adicionales.\n\n## Errores frecuentes\n\n- **Capacitar solo a mandos medios.** Deja fuera al personal operativo, al directorio o al representante legal.\n- **Hacer una charla única de una hora.** No alcanza el mínimo anual de 10 horas.\n- **Cubrir solo acoso laboral.** Omite derechos laborales, igualdad de género o conciliación.\n- **Olvidar al personal de campo o en turnos rotativos.** La obligación alcanza a todas las personas trabajadoras.\n\n## Idea clave\n\nLa capacitación del Acuerdo MDT-2025-006 reformado es anual, continua y obligatoria; dura entre 10 y 40 horas; alcanza a todo el personal, al directorio y al representante legal; y debe cubrir los cuatro temas del artículo 3 reformado. Su omisión es una infracción grave."
+    },
+    {
+      "title": "1.3 Derechos laborales comunes a mujeres y hombres",
+      "estimated_minutes": 11,
+      "content_md": "## Un punto de partida: los mismos derechos\n\nLa mayoría de los derechos laborales son **comunes**: corresponden por igual a mujeres y hombres, sin importar el cargo o el sector. El problema rara vez está en la letra de la norma; suele estar en cómo se aplican esos derechos en la práctica diaria. Esta lección repasa los derechos comunes con ejemplos del sector industrial y petrolero, y muestra dónde suelen aparecer las desigualdades.\n\n## Derecho a la igualdad de acceso al empleo\n\nToda persona tiene derecho a participar en un proceso de selección en igualdad de condiciones. Esto implica que:\n\n- Los requisitos del puesto deben estar relacionados con las tareas reales.\n- No se pueden pedir pruebas de embarazo ni preguntar por planes de tener hijos.\n- No se debe preguntar por el estado civil o las responsabilidades familiares como criterio de selección.\n- Los anuncios no deben dirigirse a un solo sexo, salvo que exista una razón objetiva y legítima.\n\nEjemplo ficticio: un anuncio que dice \"se busca operador de montacargas, varón, menor de 30 años\" restringe sin justificación. La versión correcta describe las competencias: licencia correspondiente, experiencia en bodega y conocimiento de normas de seguridad.\n\n## Derecho a igual remuneración por trabajo de igual valor\n\nEste derecho es el núcleo de la Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres y del Convenio 100 de la OIT. Implica que, si dos puestos tienen igual valor, deben recibir igual remuneración, aunque tengan nombres distintos o los ocupen personas de distinto sexo.\n\n¿Cómo se determina el valor? Se analizan criterios objetivos, por ejemplo:\n\n| Criterio | Pregunta orientadora |\n|---|---|\n| Competencias | ¿Qué conocimientos, formación y experiencia requiere el puesto? |\n| Esfuerzo | ¿Qué exigencias físicas, mentales o emocionales implica? |\n| Responsabilidad | ¿Qué recursos, personas, equipos o resultados dependen del puesto? |\n| Condiciones | ¿En qué entorno se trabaja: ruido, altura, turnos, aislamiento? |\n\nLa remuneración comprende no solo el sueldo base, sino también bonos, comisiones, horas suplementarias y extraordinarias, viáticos y otros beneficios. Una brecha frecuente aparece en los componentes variables: si los bonos de campo se asignan siempre a hombres porque \"las mujeres no van a campo\", se genera una diferencia que hay que revisar.\n\n## Derecho a condiciones de trabajo seguras y dignas\n\nToda persona trabajadora tiene derecho a desempeñarse en un ambiente que proteja su salud y su integridad. En la industria y en el sector petrolero esto incluye:\n\n- **Equipos de protección personal adecuados a cada cuerpo.** Un overol, unos guantes o un arnés diseñados solo para tallas masculinas no protegen bien a una trabajadora; un EPP mal ajustado también es un riesgo.\n- **Instalaciones sanitarias y de descanso suficientes** para mujeres y hombres en campamentos, plantas y talleres.\n- **Evaluación de riesgos con perspectiva de género**, que considere, por ejemplo, la exposición a agentes químicos durante el embarazo o la ergonomía para distintas contexturas.\n\n## Derecho a la formación y a la promoción\n\nEl acceso a cursos, certificaciones y ascensos debe basarse en el mérito y en criterios conocidos por todo el personal. Una práctica que reproduce desigualdades es ofrecer las certificaciones técnicas solo a quienes \"ya están en campo\", cuando las mujeres no fueron consideradas para esos puestos desde el inicio. Así se forma un círculo: sin certificación no hay ascenso, y sin ascenso no hay certificación.\n\n## Derecho a la jornada, el descanso y las vacaciones\n\nLa jornada, los descansos y las vacaciones están regulados en el Código del Trabajo y corresponden a todas las personas trabajadoras. En jornadas especiales o rotativas, frecuentes en el sector petrolero, la organización del tiempo debe respetar los límites legales y los descansos compensatorios. Ninguna persona debe ser presionada para renunciar a su descanso, y la disponibilidad permanente no puede convertirse en criterio implícito de evaluación.\n\n## Derecho a la seguridad social\n\nMujeres y hombres tienen derecho a ser afiliados a la seguridad social desde el inicio de la relación laboral. La afiliación protege frente a enfermedad, maternidad, riesgos del trabajo, invalidez, vejez y muerte, en los términos de la normativa de seguridad social.\n\n## Derecho a la libertad de asociación\n\nToda persona trabajadora puede organizarse, afiliarse a una organización de trabajadores y participar en la negociación colectiva sin represalias. La participación de mujeres en comités de empresa, comités de seguridad y salud y directivas sindicales enriquece la toma de decisiones y ayuda a que las necesidades de todo el personal se representen.\n\n## Derecho a un trato digno y libre de violencia\n\nEste derecho se vincula con el Convenio 190 de la OIT. Toda persona tiene derecho a trabajar sin ser objeto de insultos, humillaciones, acoso sexual o laboral. Será desarrollado en profundidad en el Módulo 3, pero conviene recordar desde ahora que es un derecho común, no un beneficio para un grupo específico.\n\n## Dónde se esconden las desigualdades\n\nLos derechos comunes pueden aplicarse de forma desigual sin que nadie lo note. Revise estas señales de alerta:\n\n- Diferencias salariales entre personas con el mismo cargo que nadie puede explicar con criterios objetivos.\n- Puestos operativos ocupados solo por hombres y puestos administrativos ocupados solo por mujeres.\n- Mujeres que no reciben bonos de campo, horas suplementarias o viáticos por decisiones de asignación.\n- Comités internos sin presencia femenina.\n- EPP disponible en una sola gama de tallas.\n\n## Idea clave\n\nLos derechos laborales comunes son iguales para mujeres y hombres. La igualdad real depende de cómo se aplican: en la selección, en la remuneración total, en el equipo de protección, en la formación, en los ascensos y en la organización de la jornada."
+    },
+    {
+      "title": "1.4 Derechos específicos, protección de la maternidad y corresponsabilidad",
+      "estimated_minutes": 11,
+      "content_md": "## Por qué existen derechos específicos\n\nAdemás de los derechos comunes, el ordenamiento laboral reconoce **derechos específicos** vinculados con el embarazo, el parto, la lactancia y el cuidado de hijas e hijos. No son privilegios: responden a necesidades biológicas o de cuidado que, si no se protegen, terminan convirtiéndose en causas de exclusión del empleo. Su finalidad es que la maternidad y la paternidad no sean un obstáculo para trabajar.\n\nEsta lección presenta esos derechos de forma general, tal como están reconocidos en el Código del Trabajo y en la normativa de seguridad social. No se indican aquí duraciones, porcentajes ni números de artículo: cuando necesite aplicar un caso concreto, consulte con el área legal o de talento humano de su empresa la norma vigente.\n\n## Protección del embarazo\n\nLa mujer embarazada goza de una protección reforzada frente al despido y frente a cualquier trato desfavorable por su estado. En la práctica, esto significa que:\n\n- El embarazo no puede ser motivo para terminar la relación laboral, negar una renovación, reducir funciones o excluir de ascensos.\n- No se puede exigir prueba de embarazo para contratar ni para mantener el empleo.\n- La empresa debe evaluar los riesgos del puesto para la trabajadora embarazada y adoptar medidas de adecuación cuando sea necesario, por ejemplo, reubicarla temporalmente fuera de exposiciones a sustancias peligrosas, vibraciones o cargas físicas intensas, sin disminuir su remuneración.\n\nEjemplo ficticio: en *Planta Norte*, una técnica de laboratorio que manipula solventes informa que está embarazada. La respuesta adecuada no es \"mandarla a casa\" ni cambiarla a un puesto de menor categoría, sino revisar con seguridad y salud ocupacional qué tareas implican riesgo y asignarle temporalmente funciones compatibles de su mismo nivel.\n\n## Licencia de maternidad\n\nLa trabajadora tiene derecho a una **licencia de maternidad remunerada** por el nacimiento de su hija o hijo, en los términos establecidos en el Código del Trabajo y en la normativa de seguridad social. Durante ese período mantiene su relación laboral y, al regresar, tiene derecho a reincorporarse a su puesto.\n\n## Licencia de paternidad\n\nEl padre trabajador tiene derecho a una **licencia de paternidad remunerada** por el nacimiento de su hija o hijo, también en los términos de la ley. Esta licencia no es un \"favor\" que se concede si la operación lo permite: es un derecho. Negarla o desalentarla (\"aquí los hombres no se toman eso\") reproduce la idea de que el cuidado es solo responsabilidad de las mujeres.\n\n## Lactancia\n\nLa madre trabajadora tiene derecho a un **permiso de lactancia** que le permite reducir su jornada durante el período previsto por la ley, sin pérdida de remuneración. Complementariamente, es una buena práctica —y en algunos casos una exigencia normativa que debe verificarse— contar con un **espacio adecuado para la extracción y conservación de leche materna**: un lugar privado, higiénico, con refrigeración, que no sea un baño.\n\nEn operaciones remotas, la lactancia requiere planificación: coordinar la jornada, el transporte y la posibilidad de un rol de turnos compatible. El objetivo no es excluir a la trabajadora de campo, sino encontrar alternativas que respeten su derecho y su carrera.\n\n## Otros derechos vinculados al cuidado\n\nLa normativa laboral reconoce también otros permisos relacionados con el cuidado de familiares, por ejemplo, en situaciones de enfermedad grave o discapacidad de hijas o hijos, así como licencias en casos de adopción. Las condiciones concretas deben verificarse en la norma vigente. Lo importante para este módulo es comprender su lógica: proteger a quienes cuidan para que no pierdan su empleo por hacerlo.\n\n## Corresponsabilidad: del \"ayudar\" al \"compartir\"\n\nEl **Convenio 156 de la OIT** parte de una idea clave: las responsabilidades familiares corresponden tanto a mujeres como a hombres. Cuando las empresas diseñan sus políticas pensando que solo las mujeres cuidan, ocurren dos efectos negativos:\n\n1. Las mujeres cargan con la mayor parte del trabajo de cuidado y ven limitada su carrera.\n2. Los hombres encuentran barreras culturales para ejercer su paternidad y su rol de cuidado.\n\nLa **corresponsabilidad** significa que el cuidado se comparte entre mujeres y hombres, y también entre familias, empresas y Estado. Para una empresa del sector industrial o petrolero, promoverla puede incluir:\n\n- Comunicar activamente que la licencia de paternidad es un derecho y facilitar su uso.\n- Aplicar las medidas de flexibilidad a mujeres y hombres por igual.\n- Evitar programar reuniones clave en horarios incompatibles con responsabilidades de cuidado cuando existen alternativas.\n- Considerar las responsabilidades familiares al planificar rotaciones, sin que eso se traduzca en excluir a nadie de oportunidades.\n\n## Lo que la empresa no debe hacer\n\n| Práctica | Por qué es problemática |\n|---|---|\n| Preguntar en la entrevista si la candidata planea tener hijos | Es discriminatoria y no guarda relación con la capacidad para el puesto. |\n| Retirar a una trabajadora de un proyecto al regresar de su licencia | Puede constituir represalia y afectar su carrera. |\n| Negar o desalentar la licencia de paternidad | Vulnera un derecho y refuerza estereotipos. |\n| Asumir que una madre no querrá viajar a campo | Sustituye la decisión de la trabajadora por un prejuicio. |\n| Ofrecer el permiso de lactancia \"a cambio\" de reducir el sueldo | Contradice el carácter remunerado del permiso. |\n\n## Idea clave\n\nLos derechos específicos protegen el embarazo, el parto, la lactancia y el cuidado. La corresponsabilidad exige que mujeres y hombres compartan el cuidado y que la empresa facilite ese reparto. Ante un caso concreto, verifique siempre la norma vigente y no aplique cifras que no estén respaldadas."
+    },
+    {
+      "title": "1.5 Obligaciones del empleador y de las personas trabajadoras",
+      "estimated_minutes": 11,
+      "content_md": "## La igualdad como responsabilidad compartida\n\nHablar de derechos sin hablar de obligaciones deja la mitad del cuadro sin pintar. En materia de igualdad, el empleador tiene la mayor responsabilidad porque organiza el trabajo, fija salarios y toma decisiones sobre las personas. Pero las personas trabajadoras —incluidas jefaturas, supervisores y miembros del directorio— también tienen deberes concretos. Esta lección los organiza para que pueda reconocerlos en su propio puesto.\n\n## Obligaciones del empleador\n\n### 1. Garantizar igual remuneración por trabajo de igual valor\n\nEl empleador debe asegurar que su política salarial no genere diferencias injustificadas entre mujeres y hombres. Para ello, conviene contar con una **valoración objetiva de puestos**, criterios claros para fijar salarios y bonos, y una revisión periódica de la nómina por sexo. Si existe una diferencia, debe poder explicarse con criterios objetivos como la antigüedad, el desempeño medido de forma transparente o las condiciones del puesto.\n\n### 2. No discriminar en ninguna etapa de la relación laboral\n\nLa prohibición de discriminar abarca la selección, la contratación, la asignación de tareas, la formación, la evaluación, la promoción, la remuneración y la terminación. Una decisión que parece neutral —por ejemplo, exigir disponibilidad total para ascender— puede tener un efecto desproporcionado sobre quienes cuidan, y debe revisarse.\n\n### 3. Capacitar conforme al Acuerdo MDT-2025-006 reformado\n\nComo vimos en la lección 1.2, el empleador debe planificar y ejecutar una capacitación anual, continua y obligatoria de entre 10 y 40 horas, para todo el personal, el directorio y el representante legal, cubriendo los cuatro temas del artículo 3 reformado. Su omisión es una infracción grave.\n\n### 4. Prevenir la violencia y el acoso\n\nEn línea con el Convenio 190 de la OIT, el empleador debe adoptar medidas para prevenir, atender y sancionar la violencia y el acoso, incluidos los basados en el género. El tema se profundiza en el Módulo 3.\n\n### 5. Proteger la maternidad, la paternidad y la lactancia\n\nRespetar las licencias, el permiso de lactancia y la protección del embarazo; adecuar el puesto cuando existan riesgos; y facilitar el regreso al trabajo sin represalias.\n\n### 6. Brindar condiciones seguras para todas las personas\n\nProveer EPP adecuado a distintas tallas y contexturas, instalaciones sanitarias y de descanso suficientes, y una evaluación de riesgos que considere las diferencias entre mujeres y hombres.\n\n### 7. Cumplir con la seguridad social y las obligaciones laborales generales\n\nAfiliar a las personas trabajadoras, pagar oportunamente la remuneración y los beneficios de ley, y respetar la jornada, los descansos y las vacaciones.\n\n## El papel del directorio y del representante legal\n\nEl directorio aprueba estrategias, presupuestos y políticas; el representante legal responde por la empresa frente a las autoridades. Por eso el reglamento reformado los incluye entre los destinatarios de la capacitación. Algunas decisiones que están en sus manos:\n\n- Aprobar recursos para la valoración de puestos y la revisión salarial.\n- Incorporar indicadores de igualdad en los informes de gestión.\n- Exigir que las políticas de selección y ascenso sean transparentes.\n- Dar ejemplo: si la alta dirección minimiza la igualdad, el resto de la organización también lo hará.\n\n## Obligaciones de las personas trabajadoras\n\n### 1. Respetar a sus compañeras y compañeros\n\nToda persona trabajadora debe tratar a los demás con respeto, sin comentarios, bromas ni conductas discriminatorias o violentas. Esto incluye los grupos de mensajería de la empresa, el campamento y el transporte de personal.\n\n### 2. Participar en la capacitación\n\nLa capacitación es obligatoria también desde el punto de vista de la persona trabajadora. Completarla de forma activa, y no solo \"hacer clic\", es parte de su responsabilidad.\n\n### 3. Cumplir las políticas internas\n\nLas políticas de igualdad, el protocolo de prevención de la violencia y el acoso y el reglamento interno forman parte de las reglas de trabajo.\n\n### 4. No tolerar ni encubrir\n\nQuien presencia una situación de discriminación o acoso no debería mirar hacia otro lado. Cuando corresponda, debe usar los canales internos que la empresa haya establecido.\n\n## Obligaciones reforzadas de quienes supervisan\n\nLas jefaturas y supervisiones tienen un papel decisivo porque traducen las políticas en decisiones diarias: quién trabaja horas suplementarias, quién viaja, quién recibe una tarea visible o quién es recomendado para un ascenso.\n\n| Decisión cotidiana | Pregunta de control |\n|---|---|\n| Asignar horas suplementarias | ¿Se ofrecen con un criterio rotativo y conocido por todo el equipo? |\n| Proponer candidaturas para ascenso | ¿Consideré a todas las personas que cumplen el perfil? |\n| Evaluar el desempeño | ¿Uso indicadores medibles o impresiones personales? |\n| Asignar trabajo de campo | ¿Pregunté a la persona o asumí su respuesta? |\n| Responder a un comentario sexista | ¿Intervine o lo dejé pasar? |\n\n## Un ejemplo integrador\n\nEn *Petroandes Servicios S.A.* (ficticia), una supervisora de mantenimiento nota que los bonos por disponibilidad se han asignado durante un año solo a técnicos varones. Revisa los registros y descubre que nadie ofreció la disponibilidad a las dos técnicas del área porque \"seguro no podían\". La supervisora establece un rol rotativo abierto a todo el personal calificado, informa a talento humano para revisar si corresponde corregir diferencias pasadas y comunica el criterio por escrito. Cumple así su obligación de no discriminar y ayuda al empleador a cumplir la suya.\n\n## Idea clave\n\nEl empleador tiene la responsabilidad principal: pagar igual por trabajo de igual valor, no discriminar, capacitar, prevenir la violencia, proteger la maternidad y la paternidad, y garantizar condiciones seguras. El directorio y el representante legal orientan esas decisiones. Las personas trabajadoras, y especialmente quienes supervisan, deben respetar, participar, cumplir las políticas y no encubrir la discriminación."
+    }
+  ],
+  "cases": [
+    {
+      "title": "Caso 1: El bono de campo que nunca llegó",
+      "estimated_minutes": 10,
+      "context": "Andrea Cevallos es ingeniera de producción en Petroandes Servicios S.A., una empresa ficticia que presta servicios de mantenimiento a pozos en la Amazonía. Trabaja en la oficina de operaciones de Quito con el mismo cargo y nivel que sus colegas Diego y Ramiro. Al revisar un reporte de nómina, Andrea nota que ellos reciben un bono por rotación en campo que ella nunca ha recibido. Pregunta a su jefe, el ingeniero Patricio Mena, y él responde con naturalidad: \"No te mandamos a campo porque el campamento no tiene habitaciones para mujeres y, además, pensamos que con tu hija pequeña no te convenía\". Andrea nunca fue consultada. Tiene la certificación técnica requerida y ha manifestado en dos evaluaciones su interés en ganar experiencia de campo, porque es un requisito para postular a superintendente. El campamento efectivamente tiene un solo módulo de dormitorios y un baño compartido. Patricio debe responder a la solicitud formal de Andrea, que pide ser incluida en la rotación.",
+      "decision_prompt": "¿Qué debería hacer Patricio, como jefe inmediato, frente a la solicitud de Andrea?",
+      "options": [
+        {
+          "text": "Incluir a Andrea en la rotación, coordinar con la gerencia y seguridad la adecuación de dormitorios y baños, y pedir a talento humano revisar la diferencia de bonos.",
+          "consequence": "Andrea se incorpora a la rotación tras una adecuación básica del campamento. Talento humano revisa la asignación del bono y establece un criterio rotativo y abierto. Andrea cumple el requisito para postular a superintendente.",
+          "feedback": "Es la mejor respuesta. Corrige la exclusión, que se basaba en un supuesto sobre sus responsabilidades familiares y en una carencia de infraestructura que es responsabilidad del empleador. Además, atiende el efecto salarial: el bono es parte de la remuneración y su asignación desigual afecta el principio de igual remuneración por trabajo de igual valor.",
+          "is_best": true
+        },
+        {
+          "text": "Explicar a Andrea que, mientras no haya infraestructura, no puede ir a campo, y ofrecerle a cambio un curso de liderazgo.",
+          "consequence": "Andrea sigue sin experiencia de campo ni bono. La diferencia salarial se mantiene y su carrera queda estancada. El problema de infraestructura no se resuelve y afecta a futuras contrataciones.",
+          "feedback": "La falta de instalaciones adecuadas no justifica excluir a una trabajadora: proveerlas es obligación del empleador. Un curso no compensa la pérdida del bono ni el requisito de ascenso. La medida mantiene una situación discriminatoria.",
+          "is_best": false
+        },
+        {
+          "text": "Preguntarle a Andrea si está segura de dejar a su hija y, si insiste, enviarla a campo sin cambiar nada en el campamento.",
+          "consequence": "Andrea se siente cuestionada por su maternidad. Va a campo en condiciones inadecuadas de privacidad y seguridad, lo que genera incomodidad y riesgos. La diferencia de bonos pasados no se revisa.",
+          "feedback": "Cuestionar a una trabajadora por su maternidad refuerza estereotipos y no corresponde a la jefatura: la decisión sobre su vida familiar es de ella. Enviarla sin adecuar las instalaciones traslada a la trabajadora un problema que el empleador debe resolver.",
+          "is_best": false
+        }
+      ]
+    },
+    {
+      "title": "Caso 2: Capacitación solo para el personal operativo",
+      "estimated_minutes": 10,
+      "context": "Metalmecánica del Pichincha Cía. Ltda., una empresa ficticia con 180 trabajadores en el sur de Quito, prepara su planificación anual de formación. La jefa de talento humano, Verónica Paredes, propone un programa de 12 horas sobre los cuatro temas del artículo 3 reformado del Acuerdo MDT-2025-006. El gerente general, que es también representante legal, revisa la propuesta y pide dos cambios: primero, que la capacitación se dicte solo al personal de planta y bodega, \"que es donde están los problemas\"; segundo, que el directorio y la gerencia queden exentos porque \"no tienen tiempo y ya conocen el tema\". Además, sugiere computar como parte de las horas un taller de cuatro horas sobre seguridad industrial dictado el año anterior, que trató uso de EPP y manejo de químicos, pero no abordó igualdad ni no discriminación. Verónica sabe que la planta trabaja en tres turnos y que parte del personal de bodega tiene conectividad limitada. Debe presentar la versión final de la planificación en la próxima reunión de gerencia.",
+      "decision_prompt": "¿Cómo debería Verónica ajustar la planificación?",
+      "options": [
+        {
+          "text": "Aceptar los cambios para no confrontar a la gerencia y registrar las 12 horas más las 4 horas del taller de seguridad.",
+          "consequence": "La empresa capacita solo a una parte del personal y computa horas que no cubren los temas exigidos. Ante una verificación, la planificación evidencia incumplimientos de destinatarios y contenidos.",
+          "feedback": "El reglamento reformado incluye a todas las personas trabajadoras, a los miembros del directorio y al representante legal. Solo se reconocen horas de otras capacitaciones obligatorias si cubren los literales a) a d); un taller de seguridad industrial sin esos contenidos no califica.",
+          "is_best": false
+        },
+        {
+          "text": "Mantener el programa de 12 horas para todo el personal, incluir al directorio y al representante legal con una modalidad flexible, y no computar el taller de seguridad.",
+          "consequence": "La planificación cumple con destinatarios, carga horaria y temas. El directorio y el gerente completan los módulos en modalidad virtual asincrónica y sesiones breves sincrónicas, compatibles con sus agendas.",
+          "feedback": "Es la mejor respuesta. Respeta la carga horaria anual de 10 a 40 horas, alcanza a todos los destinatarios del sector privado y usa la flexibilidad de modalidades que permite el reglamento. Evita computar horas que no cubren los temas obligatorios.",
+          "is_best": true
+        },
+        {
+          "text": "Incluir a todo el personal, pero reducir el programa a 6 horas y completar las restantes con el taller de seguridad.",
+          "consequence": "Todos participan, pero el programa no alcanza el mínimo anual de 10 horas en los temas exigidos, porque el taller de seguridad no trata igualdad ni no discriminación.",
+          "feedback": "Ampliar los destinatarios es correcto, pero la carga horaria debe estar entre 10 y 40 horas y las horas reconocidas de otros programas deben cubrir efectivamente los literales a) a d). La opción mantiene un incumplimiento.",
+          "is_best": false
+        }
+      ]
+    },
+    {
+      "title": "Caso 3: La licencia de paternidad del soldador",
+      "estimated_minutes": 10,
+      "context": "Javier Toapanta es soldador calificado en Planta Norte, una planta ficticia de fabricación de tanques de almacenamiento para la industria petrolera. Su pareja dará a luz en tres semanas y Javier informa a su supervisor, Hernán Lasso, que tomará la licencia de paternidad. Hernán está preocupado: la planta tiene un pedido urgente y Javier es uno de los dos soldadores certificados para una técnica especial. En una conversación informal, Hernán le dice: \"Mira, la licencia está bien para los de oficina; aquí los hombres de verdad no dejan botado el trabajo. Si te la tomas, olvídate del ascenso a jefe de cuadrilla\". Javier se siente presionado y comenta la situación con una compañera del comité de empresa. En el equipo hay además una soldadora, Mayra Chicaiza, que está a pocas semanas de completar la certificación en esa técnica, pero su examen fue postergado dos veces por falta de cupo. El jefe de producción, enterado del problema, pide a Hernán una propuesta para cubrir el pedido.",
+      "decision_prompt": "¿Qué debería proponer Hernán al jefe de producción?",
+      "options": [
+        {
+          "text": "Pedir a Javier que postergue la licencia hasta terminar el pedido, a cambio de un día libre adicional.",
+          "consequence": "Javier acepta por temor a perder el ascenso. Su familia pierde el apoyo en los primeros días tras el nacimiento y el equipo aprende que ejercer ese derecho tiene costo.",
+          "feedback": "La licencia de paternidad es un derecho y no se negocia a cambio de compensaciones informales. Presionar para postergarla vulnera el derecho y contradice la corresponsabilidad promovida por el Convenio 156 de la OIT.",
+          "is_best": false
+        },
+        {
+          "text": "Respetar la licencia, retractarse del comentario sobre el ascenso, y planificar con producción la cobertura: reprogramar entregas parciales, reasignar al otro soldador certificado y acelerar la certificación de Mayra.",
+          "consequence": "Javier toma su licencia sin represalias. El pedido se entrega con un ajuste acordado con el cliente y la planta reduce su dependencia de dos personas al certificar a Mayra.",
+          "feedback": "Es la mejor respuesta. Garantiza el derecho, elimina la amenaza de represalia y trata la cobertura como un problema de planificación del empleador. Además, fortalece la organización al ampliar las competencias del equipo con criterio de igualdad.",
+          "is_best": true
+        },
+        {
+          "text": "Respetar la licencia, pero registrar en la evaluación de desempeño de Javier que \"priorizó asuntos personales sobre la producción\".",
+          "consequence": "Javier toma la licencia, pero su evaluación afecta su candidatura al ascenso. El comité de empresa observa la anotación como represalia y el clima laboral se deteriora.",
+          "feedback": "Permitir la licencia y luego penalizarla en la evaluación es una forma de represalia. El ejercicio de un derecho no puede afectar negativamente la evaluación ni las oportunidades de promoción.",
+          "is_best": false
+        }
+      ]
+    }
+  ],
+  "reflection": {
+    "title": "Actividad de reflexión: derechos y obligaciones en mi puesto",
+    "estimated_minutes": 15,
+    "prompt": "Piense en su puesto y en su área de trabajo (planta, campo, taller, bodega u oficina). 1) Identifique un derecho laboral común y un derecho específico (maternidad, paternidad, lactancia o cuidado) que se apliquen en su entorno y describa si se ejercen con normalidad o si existen barreras. 2) Señale una obligación que usted tiene en materia de igualdad según su rol (persona trabajadora, supervisión, directorio o representación legal). 3) Proponga una acción concreta y realizable en los próximos tres meses para mejorar el cumplimiento de esa obligación.",
+    "guidance": "Una buena respuesta describe situaciones reales sin identificar a personas, distingue con claridad entre derecho común y derecho específico, relaciona la obligación con su rol concreto y plantea una acción específica (qué, quién, cuándo) en lugar de intenciones generales. Evite citar cifras o plazos legales que no haya verificado. La actividad no se califica con nota; la plataforma registra su entrega."
+  },
+  "summary_md": "## Resumen del módulo\n\n**El marco normativo funciona por capas.** La Constitución de la República del Ecuador reconoce la igualdad y la no discriminación; los Convenios 100, 111, 156 y 190 de la OIT fijan estándares sobre igual remuneración por trabajo de igual valor, no discriminación, responsabilidades familiares y violencia y acoso; el Código del Trabajo y la Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres desarrollan derechos y obligaciones; y los reglamentos, como el Acuerdo Ministerial MDT-2025-006, indican cómo cumplirlos. Ninguna política interna ni contrato puede reducir esos derechos.\n\n**La capacitación es obligatoria.** El Acuerdo MDT-2025-006, reformado por el Acuerdo MTDH-2026-049 (suscrito el 30 de noviembre de 2026 y publicado en el Registro Oficial No. 429), establece una capacitación anual, continua y obligatoria de 10 a 40 horas para todas las personas trabajadoras, los miembros del directorio y el representante legal. Puede ser presencial, virtual o híbrida, sincrónica o asincrónica, y debe cubrir: a) derechos y obligaciones laborales; b) igualdad de género; c) erradicación de la violencia y no discriminación; y d) igualdad de oportunidades, inclusión y conciliación. Se reconocen horas de otras capacitaciones obligatorias solo si cubren esos temas. No capacitar es infracción grave.\n\n**Los derechos comunes son iguales para todas las personas:** acceso al empleo sin discriminación, igual remuneración por trabajo de igual valor (incluidos bonos y beneficios), condiciones seguras con EPP adecuado, formación y promoción por mérito, jornada y descanso, seguridad social, libertad de asociación y trato digno.\n\n**Los derechos específicos protegen el embarazo, la maternidad, la paternidad, la lactancia y el cuidado.** Su finalidad es que tener o cuidar hijas e hijos no excluya del empleo. La corresponsabilidad exige que mujeres y hombres compartan el cuidado y que la empresa lo facilite.\n\n**Las obligaciones son compartidas, pero no iguales.** El empleador debe pagar igual por trabajo de igual valor, no discriminar, capacitar, prevenir la violencia, proteger la maternidad y la paternidad y garantizar condiciones seguras. El directorio y el representante legal orientan esas decisiones. Las personas trabajadoras deben respetar, participar en la capacitación, cumplir las políticas y no encubrir la discriminación; quienes supervisan tienen una responsabilidad reforzada.",
+  "glossary": [
+    {
+      "term": "Trabajo de igual valor",
+      "definition": "Trabajo que, aunque tenga distinto nombre o contenido, exige un nivel equivalente de competencias, esfuerzo, responsabilidad y condiciones de trabajo, por lo que debe recibir igual remuneración."
+    },
+    {
+      "term": "Remuneración",
+      "definition": "Conjunto de pagos que recibe la persona trabajadora por su trabajo: sueldo, bonos, comisiones, horas suplementarias y extraordinarias, viáticos y otros beneficios."
+    },
+    {
+      "term": "Discriminación laboral",
+      "definition": "Distinción, exclusión o preferencia basada en condiciones personales, como el sexo o las responsabilidades familiares, que anula o altera la igualdad de oportunidades o de trato en el empleo."
+    },
+    {
+      "term": "Derechos comunes",
+      "definition": "Derechos laborales que corresponden por igual a mujeres y hombres, como el acceso al empleo sin discriminación, la seguridad social o el descanso."
+    },
+    {
+      "term": "Derechos específicos",
+      "definition": "Derechos vinculados con el embarazo, el parto, la lactancia y el cuidado, que buscan evitar que la maternidad o la paternidad excluyan del empleo."
+    },
+    {
+      "term": "Corresponsabilidad",
+      "definition": "Reparto equitativo de las responsabilidades de cuidado entre mujeres y hombres, y entre familias, empresas y Estado."
+    },
+    {
+      "term": "Irrenunciabilidad",
+      "definition": "Principio según el cual la persona trabajadora no puede renunciar válidamente a sus derechos laborales, aunque lo acepte por escrito."
+    },
+    {
+      "term": "Valoración de puestos",
+      "definition": "Proceso técnico que compara puestos según criterios objetivos para determinar su valor relativo y sustentar la estructura salarial."
+    },
+    {
+      "term": "Infracción grave",
+      "definition": "Calificación que el Acuerdo MDT-2025-006 reformado asigna, entre otros supuestos, a la falta de capacitación obligatoria; los montos de sanción están pendientes de validación jurídica en este curso."
+    },
+    {
+      "term": "Directorio",
+      "definition": "Órgano colegiado de gobierno de la empresa que aprueba estrategias, presupuestos y políticas; sus miembros son destinatarios de la capacitación obligatoria."
+    },
+    {
+      "term": "Representante legal",
+      "definition": "Persona que representa jurídicamente a la empresa frente a terceros y autoridades; es destinataria de la capacitación obligatoria."
+    },
+    {
+      "term": "Equipo de protección personal (EPP)",
+      "definition": "Elementos que protegen a la persona trabajadora frente a riesgos del puesto; deben ajustarse a distintas tallas y contexturas para proteger eficazmente."
+    }
+  ],
+  "references": [
+    {
+      "citation": "Acuerdo Ministerial MDT-2025-006. Reglamento para operativizar las obligaciones de la Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres.",
+      "status": "verificado",
+      "note": "Norma base del curso; establece la capacitación obligatoria."
+    },
+    {
+      "citation": "Acuerdo Ministerial MTDH-2026-049, suscrito el 30 de noviembre de 2026, publicado en el Registro Oficial No. 429.",
+      "status": "verificado",
+      "note": "Reforma el Acuerdo MDT-2025-006, incluido su artículo 3 sobre temas obligatorios; deroga el Acuerdo MDT-2025-185."
+    },
+    {
+      "citation": "Constitución de la República del Ecuador.",
+      "status": "verificado",
+      "note": "Citada de forma general: igualdad, no discriminación y principios del derecho al trabajo."
+    },
+    {
+      "citation": "Código del Trabajo del Ecuador.",
+      "status": "verificado",
+      "note": "Citado de forma general: derechos y obligaciones laborales, licencias de maternidad y paternidad, lactancia. Las duraciones y condiciones concretas deben verificarse en la norma vigente."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 100 sobre igualdad de remuneración.",
+      "status": "verificado",
+      "note": "Igual remuneración entre mujeres y hombres por trabajo de igual valor."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 111 sobre la discriminación (empleo y ocupación).",
+      "status": "verificado",
+      "note": "No discriminación en el acceso al empleo, la formación y las condiciones de trabajo."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 156 sobre los trabajadores con responsabilidades familiares.",
+      "status": "verificado",
+      "note": "Base de la corresponsabilidad y la conciliación."
+    },
+    {
+      "citation": "Organización Internacional del Trabajo. Convenio 190 sobre la violencia y el acoso.",
+      "status": "verificado",
+      "note": "Derecho a un mundo del trabajo libre de violencia y acoso."
+    },
+    {
+      "citation": "Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres.",
+      "status": "pendiente_validacion",
+      "note": "Citada de forma general; verificar texto vigente y datos de publicación."
+    },
+    {
+      "citation": "Normativa de seguridad social aplicable a las prestaciones de maternidad.",
+      "status": "pendiente_validacion",
+      "note": "Mencionada de forma general; identificar instrumento y disposiciones vigentes."
+    }
+  ],
+  "video_script": "[Pantalla: logotipo de HIGIASA ACADEMY. Título: \"Módulo 1 — Derechos y obligaciones laborales de mujeres y hombres\". Música suave.]\n\nNARRACIÓN: Bienvenida, bienvenido al Módulo 1. En los próximos minutos vamos a responder tres preguntas: de dónde nacen los derechos laborales, qué derechos tenemos todas y todos, y qué obligaciones nos corresponden según nuestro rol.\n\n[Pantalla: animación de una pirámide de cinco niveles que se va armando de abajo hacia arriba.]\n\nNARRACIÓN: Imagine una pirámide. En la cima está la Constitución de la República del Ecuador, que reconoce la igualdad y la no discriminación. Luego vienen los convenios de la OIT: el 100, sobre igual remuneración por trabajo de igual valor; el 111, sobre no discriminación; el 156, sobre responsabilidades familiares; y el 190, sobre violencia y acoso. Después, las leyes, como el Código del Trabajo y la Ley Orgánica para la Igualdad Salarial. Más abajo, los reglamentos. Y en la base, las políticas y los contratos de cada empresa. La regla es clara: lo que está abajo no puede reducir lo que está arriba.\n\n[Pantalla: documento estilizado con el texto \"Acuerdo MDT-2025-006 reformado por el Acuerdo MTDH-2026-049\". Íconos de calendario, reloj y grupo de personas.]\n\nNARRACIÓN: El Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo MTDH-2026-049, establece una capacitación anual, continua y obligatoria, de entre 10 y 40 horas al año. ¿Quiénes la reciben? Todas las personas trabajadoras, los miembros del directorio y el representante legal. Puede ser presencial, virtual o híbrida. Y debe cubrir cuatro temas: derechos y obligaciones laborales; igualdad de género; erradicación de la violencia y no discriminación; e igualdad de oportunidades, inclusión y conciliación. No capacitar es una infracción grave.\n\n[Pantalla: escena ilustrada de una planta industrial. Una soldadora y un soldador con el mismo casco y el mismo overol.]\n\nNARRACIÓN: Los derechos comunes son los mismos para mujeres y hombres: acceso al empleo sin discriminación, igual remuneración por trabajo de igual valor —y eso incluye bonos y viáticos—, equipo de protección adecuado a cada cuerpo, formación, ascensos por mérito, descanso y seguridad social.\n\n[Pantalla: íconos de embarazo, biberón y un padre cargando a un bebé.]\n\nNARRACIÓN: Además, existen derechos específicos que protegen el embarazo, la maternidad, la paternidad y la lactancia. No son privilegios: evitan que tener o cuidar hijas e hijos se convierta en causa de exclusión. Y aquí aparece una palabra clave: corresponsabilidad. El cuidado no es \"ayuda\" de los hombres; es una responsabilidad compartida.\n\n[Pantalla: tabla con tres columnas: Empleador, Directorio y representante legal, Personas trabajadoras.]\n\nNARRACIÓN: ¿Y las obligaciones? El empleador debe pagar igual por trabajo de igual valor, no discriminar, capacitar, prevenir la violencia y garantizar condiciones seguras. El directorio y el representante legal aprueban políticas y recursos, y dan ejemplo. Las personas trabajadoras deben respetar, participar y no encubrir. Y quienes supervisan tienen un rol reforzado, porque deciden cada día quién hace horas suplementarias, quién viaja o quién asciende.\n\n[Pantalla: pregunta destacada: \"¿Qué decisión de hoy puede revisar con estos criterios?\"]\n\nNARRACIÓN: Le invitamos a continuar con las lecciones, resolver los casos y completar la reflexión. Recuerde: la igualdad se juega en decisiones concretas. Nos vemos en el siguiente módulo.\n\n[Pantalla: cierre con logotipo de HIGIASA ACADEMY.]",
+  "questions": [
+    {
+      "statement": "Según el marco normativo ecuatoriano, ¿qué ocurre si una política interna de la empresa reduce un derecho laboral reconocido en la ley?",
+      "options": [
+        "La política prevalece porque fue aprobada por la empresa.",
+        "Prevalece el derecho reconocido en la ley sobre la política interna.",
+        "Se aplica la política si la persona trabajadora la firmó.",
+        "Se aplica la norma más reciente, sea cual sea su nivel."
+      ],
+      "correct_index": 1,
+      "justification": "Las normas inferiores, como las políticas internas, no pueden reducir derechos reconocidos en normas superiores. La firma de la persona trabajadora no convalida la renuncia a derechos (irrenunciabilidad), y la fecha no altera la jerarquía.",
+      "topic": "Jerarquía normativa",
+      "difficulty": "baja",
+      "legal_source": "Constitución de la República del Ecuador; Código del Trabajo"
+    },
+    {
+      "statement": "¿Qué convenio de la OIT establece el principio de igual remuneración entre mujeres y hombres por un trabajo de igual valor?",
+      "options": [
+        "Convenio 111.",
+        "Convenio 156.",
+        "Convenio 190.",
+        "Convenio 100."
+      ],
+      "correct_index": 3,
+      "justification": "El Convenio 100 trata la igualdad de remuneración. El 111 aborda la discriminación en el empleo, el 156 las responsabilidades familiares y el 190 la violencia y el acoso.",
+      "topic": "Convenios OIT",
+      "difficulty": "baja",
+      "legal_source": "Convenio 100 de la OIT"
+    },
+    {
+      "statement": "¿Cuál es la carga horaria anual de la capacitación obligatoria según el Acuerdo MDT-2025-006 reformado?",
+      "options": [
+        "Entre 10 y 40 horas, según la planificación del empleador.",
+        "Exactamente 20 horas para todo el personal.",
+        "Entre 4 y 10 horas, según el tamaño de la empresa.",
+        "Al menos 40 horas para personal directivo."
+      ],
+      "correct_index": 0,
+      "justification": "El reglamento reformado fija una carga de entre 10 y 40 horas anuales según la planificación del empleador. Las demás opciones inventan cantidades o diferencias que la norma no establece.",
+      "topic": "Capacitación obligatoria",
+      "difficulty": "baja",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "En el sector privado, ¿quiénes son destinatarios de la capacitación obligatoria?",
+      "options": [
+        "Solo el personal operativo y administrativo.",
+        "Solo las jefaturas y supervisiones.",
+        "Todas las personas trabajadoras, los miembros del directorio y el representante legal.",
+        "Solo quienes tienen contrato indefinido."
+      ],
+      "correct_index": 2,
+      "justification": "El reglamento reformado incluye a todas las personas trabajadoras, a los miembros del directorio y al representante legal, sin limitarse por cargo o tipo de contrato.",
+      "topic": "Destinatarios",
+      "difficulty": "baja",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "¿Cuál de los siguientes NO es uno de los temas obligatorios del artículo 3 reformado del Acuerdo MDT-2025-006?",
+      "options": [
+        "Igualdad de género.",
+        "Erradicación de la violencia y no discriminación laboral.",
+        "Gestión financiera y control presupuestario.",
+        "Derechos y obligaciones laborales de mujeres y hombres."
+      ],
+      "correct_index": 2,
+      "justification": "Los literales a) a d) son: derechos y obligaciones laborales; igualdad de género; erradicación de la violencia y no discriminación; e igualdad de oportunidades, inclusión y conciliación. La gestión financiera no figura entre ellos.",
+      "topic": "Temas obligatorios",
+      "difficulty": "media",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "Una empresa quiere computar las horas de su taller sobre el Protocolo de prevención de discriminación, violencia y acoso laboral. ¿Cuándo es posible?",
+      "options": [
+        "Cuando el taller cubre efectivamente los contenidos de los literales a) a d) del artículo 3 reformado.",
+        "Siempre, porque cualquier capacitación obligatoria se reconoce automáticamente.",
+        "Solo si el taller fue dictado por una institución pública.",
+        "Nunca, porque las horas de otros programas no se reconocen."
+      ],
+      "correct_index": 0,
+      "justification": "El reglamento reformado permite reconocer horas de otras capacitaciones obligatorias, como las del Plan de Igualdad o del Protocolo, siempre que cubran los literales a) a d). El reconocimiento no es automático ni depende de quién dicte el taller.",
+      "topic": "Reconocimiento de horas",
+      "difficulty": "media",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "¿Cómo califica el Acuerdo MDT-2025-006 reformado la falta de capacitación obligatoria?",
+      "options": [
+        "Como una recomendación sin consecuencias.",
+        "Como una infracción leve que solo genera un llamado de atención.",
+        "Como una falta que se subsana con un compromiso verbal.",
+        "Como una infracción grave."
+      ],
+      "correct_index": 3,
+      "justification": "La falta de capacitación se califica como infracción grave. Los montos de las sanciones están pendientes de validación jurídica en este curso.",
+      "topic": "Consecuencias",
+      "difficulty": "baja",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "¿Qué modalidades admite el reglamento reformado para la capacitación?",
+      "options": [
+        "Solo presencial y sincrónica.",
+        "Presencial, virtual o híbrida; sincrónica o asincrónica.",
+        "Solo virtual, para facilitar el registro.",
+        "Presencial o virtual, pero siempre sincrónica."
+      ],
+      "correct_index": 1,
+      "justification": "El reglamento reformado permite modalidades presencial, virtual o híbrida, y sincrónica o asincrónica, lo que facilita llegar a personal de campo y de oficina.",
+      "topic": "Modalidades",
+      "difficulty": "baja",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "Dos puestos con nombres distintos (\"analista de calidad\" y \"técnico de procesos\") exigen competencias, esfuerzo, responsabilidad y condiciones equivalentes. ¿Qué implica el principio de trabajo de igual valor?",
+      "options": [
+        "Que deben recibir igual remuneración aunque los puestos tengan nombres distintos.",
+        "Que la remuneración puede variar libremente porque los nombres son distintos.",
+        "Que solo se comparan puestos con el mismo nombre en el organigrama.",
+        "Que la empresa debe fusionar ambos puestos en uno solo."
+      ],
+      "correct_index": 0,
+      "justification": "El principio del Convenio 100 compara el valor del trabajo según criterios objetivos, no la denominación del cargo. No exige fusionar puestos, sino remunerarlos igual si su valor es equivalente.",
+      "topic": "Igual valor",
+      "difficulty": "media",
+      "legal_source": "Convenio 100 de la OIT; Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres"
+    },
+    {
+      "statement": "En una operadora de servicios petroleros, los bonos de rotación en campo se asignan solo a hombres porque \"las mujeres no van a campo\". ¿Cuál es el análisis correcto?",
+      "options": [
+        "Es válido, porque los bonos no forman parte de la remuneración.",
+        "Es válido si las mujeres no reclamaron el bono.",
+        "Debe revisarse, porque los bonos integran la remuneración y su asignación basada en un estereotipo puede generar discriminación.",
+        "Es válido si los bonos se pagan con fondos de un contrato con el cliente."
+      ],
+      "correct_index": 2,
+      "justification": "La remuneración incluye componentes variables como bonos. Excluir a las mujeres por un supuesto sobre su disponibilidad es una práctica discriminatoria que afecta la igualdad salarial, independientemente del origen de los fondos o de si hubo reclamo.",
+      "topic": "Remuneración total",
+      "difficulty": "media",
+      "legal_source": "Convenio 100 de la OIT; Convenio 111 de la OIT"
+    },
+    {
+      "statement": "¿Cuál de estas prácticas en un proceso de selección para operador de planta es discriminatoria?",
+      "options": [
+        "Exigir la licencia o certificación requerida para operar el equipo.",
+        "Preguntar a la candidata si planea tener hijos en los próximos años.",
+        "Evaluar conocimientos de normas de seguridad industrial.",
+        "Verificar experiencia previa en puestos similares."
+      ],
+      "correct_index": 1,
+      "justification": "Preguntar por planes de maternidad no guarda relación con la capacidad para el puesto y constituye discriminación por sexo y responsabilidades familiares. Las demás opciones son requisitos objetivos vinculados al trabajo.",
+      "topic": "Acceso al empleo",
+      "difficulty": "media",
+      "legal_source": "Convenio 111 de la OIT; Constitución de la República del Ecuador"
+    },
+    {
+      "statement": "Una técnica de laboratorio que manipula solventes informa que está embarazada. ¿Cuál es la actuación más adecuada del empleador?",
+      "options": [
+        "Enviarla a su casa sin remuneración hasta el parto.",
+        "Trasladarla a un puesto de menor categoría y remuneración.",
+        "Mantenerla en su puesto sin cambios para no tratarla diferente.",
+        "Evaluar los riesgos y asignarle temporalmente funciones compatibles de su mismo nivel, sin reducir su remuneración."
+      ],
+      "correct_index": 3,
+      "justification": "La protección del embarazo exige evaluar riesgos y adecuar el puesto cuando sea necesario, sin desmejorar la categoría ni la remuneración. Mantenerla expuesta ignora el riesgo; enviarla a casa o degradarla constituye trato desfavorable.",
+      "topic": "Protección del embarazo",
+      "difficulty": "media",
+      "legal_source": "Código del Trabajo; Convenio 111 de la OIT"
+    },
+    {
+      "statement": "¿Qué describe mejor el concepto de corresponsabilidad en el cuidado?",
+      "options": [
+        "Que las mujeres cuidan y los hombres colaboran cuando pueden.",
+        "Que el cuidado corresponde exclusivamente a la familia.",
+        "Que la empresa asume todo el cuidado de las hijas e hijos del personal.",
+        "Que el cuidado se comparte entre mujeres y hombres, y también entre familias, empresas y Estado."
+      ],
+      "correct_index": 3,
+      "justification": "La corresponsabilidad implica un reparto equitativo del cuidado entre mujeres y hombres y entre los distintos actores sociales. No se reduce a la \"ayuda\" masculina ni traslada todo el cuidado a un solo actor.",
+      "topic": "Corresponsabilidad",
+      "difficulty": "media",
+      "legal_source": "Convenio 156 de la OIT"
+    },
+    {
+      "statement": "Un supervisor le dice a un soldador que, si toma su licencia de paternidad, \"se olvide del ascenso\". ¿Cómo debe calificarse esta conducta?",
+      "options": [
+        "Como una sugerencia válida por necesidades de producción.",
+        "Como una presión indebida que puede constituir represalia por el ejercicio de un derecho.",
+        "Como una decisión legítima de la jefatura sobre ascensos.",
+        "Como un tema personal que no involucra al empleador."
+      ],
+      "correct_index": 1,
+      "justification": "La licencia de paternidad es un derecho. Condicionar oportunidades de ascenso a no ejercerlo es una presión indebida que puede constituir represalia, y compromete la responsabilidad del empleador por los actos de sus mandos.",
+      "topic": "Licencia de paternidad",
+      "difficulty": "media",
+      "legal_source": "Código del Trabajo; Convenio 156 de la OIT"
+    },
+    {
+      "statement": "¿Por qué el Acuerdo MDT-2025-006 reformado incluye al directorio y al representante legal entre los destinatarios de la capacitación?",
+      "options": [
+        "Porque deben dictar personalmente la capacitación al resto del personal.",
+        "Porque así se reduce la carga horaria del personal operativo.",
+        "Porque son destinatarios expresos en el sector privado y sus decisiones sobre políticas, presupuestos y salarios inciden en la igualdad.",
+        "Porque solo ellos responden ante la autoridad laboral."
+      ],
+      "correct_index": 2,
+      "justification": "La norma los incluye expresamente como destinatarios en el sector privado. Su formación es relevante porque aprueban políticas y recursos que afectan la igualdad. No se les exige dictar la capacitación ni reduce la carga del resto.",
+      "topic": "Destinatarios",
+      "difficulty": "alta",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "Una empresa dictó una charla de una hora sobre acoso laboral a todo su personal y la registró como cumplimiento anual. ¿Cuál es el problema principal?",
+      "options": [
+        "No alcanza el mínimo anual de 10 horas ni cubre todos los temas de los literales a) a d).",
+        "La charla debió ser presencial obligatoriamente.",
+        "El acoso laboral no forma parte de los temas de la capacitación.",
+        "Solo debía dirigirse a mujeres."
+      ],
+      "correct_index": 0,
+      "justification": "La carga horaria mínima es de 10 horas anuales y deben cubrirse los cuatro temas del artículo 3 reformado. La modalidad virtual también es válida, el literal c) sí incluye violencia y no discriminación, y la capacitación es para todas las personas.",
+      "topic": "Cumplimiento",
+      "difficulty": "media",
+      "legal_source": "Acuerdo Ministerial MDT-2025-006, reformado por el Acuerdo Ministerial MTDH-2026-049"
+    },
+    {
+      "statement": "Una persona trabajadora firmó un documento en el que \"renuncia\" a su permiso de lactancia para conservar un bono de productividad. ¿Qué efecto tiene?",
+      "options": [
+        "Es válido, porque fue una decisión voluntaria.",
+        "El documento no elimina el derecho, por el principio de irrenunciabilidad de los derechos laborales.",
+        "Es válido si fue firmado ante talento humano.",
+        "Es válido solo durante el primer mes."
+      ],
+      "correct_index": 1,
+      "justification": "Los derechos laborales son irrenunciables; un documento firmado no los extingue. Además, condicionar un bono a renunciar al permiso de lactancia es una práctica discriminatoria.",
+      "topic": "Irrenunciabilidad",
+      "difficulty": "alta",
+      "legal_source": "Constitución de la República del Ecuador; Código del Trabajo"
+    },
+    {
+      "statement": "Una supervisora descubre que, durante un año, las horas suplementarias de su área se ofrecieron solo a técnicos varones porque \"seguro las técnicas no podían\". ¿Cuál es la respuesta más completa?",
+      "options": [
+        "Establecer un rol rotativo abierto a todo el personal calificado, documentar el criterio e informar a talento humano para evaluar si corresponde corregir diferencias pasadas.",
+        "Mantener el sistema, ya que nadie reclamó.",
+        "Ofrecer las horas solo a las técnicas durante el próximo año para compensar.",
+        "Eliminar las horas suplementarias del área."
+      ],
+      "correct_index": 0,
+      "justification": "La respuesta corrige la causa (un supuesto estereotipado), establece un criterio transparente y atiende el posible efecto salarial pasado. Excluir ahora a los hombres reproduce la desigualdad, y eliminar las horas no resuelve el problema.",
+      "topic": "Obligaciones de supervisión",
+      "difficulty": "alta",
+      "legal_source": "Convenio 100 de la OIT; Convenio 111 de la OIT"
+    },
+    {
+      "statement": "Un campamento petrolero solo tiene dormitorios y baños compartidos, y por eso la empresa no asigna mujeres a campo. ¿Qué análisis es correcto?",
+      "options": [
+        "La exclusión es válida mientras no existan instalaciones separadas.",
+        "La responsabilidad de adecuar las instalaciones recae en las trabajadoras.",
+        "La exclusión es válida si se compensa con un bono menor.",
+        "Proveer instalaciones adecuadas es obligación del empleador; la carencia no justifica excluir a las mujeres de oportunidades."
+      ],
+      "correct_index": 3,
+      "justification": "Garantizar condiciones seguras y dignas para todas las personas es obligación del empleador. Usar la falta de infraestructura para excluir a las mujeres convierte una omisión de la empresa en una barrera discriminatoria.",
+      "topic": "Condiciones de trabajo",
+      "difficulty": "alta",
+      "legal_source": "Convenio 111 de la OIT; Código del Trabajo"
+    },
+    {
+      "statement": "Según la reforma introducida por el Acuerdo Ministerial MTDH-2026-049, ¿cuál de estas afirmaciones es correcta?",
+      "options": [
+        "Fue publicado en el Registro Oficial No. 429 y entró en vigencia un año después.",
+        "Derogó el Acuerdo MDT-2025-006 en su totalidad.",
+        "Fue suscrito el 30 de noviembre de 2026, rige desde su suscripción y derogó el Acuerdo MDT-2025-185.",
+        "Eliminó la obligación de capacitar al representante legal."
+      ],
+      "correct_index": 2,
+      "justification": "El Acuerdo MTDH-2026-049 reformó (no derogó) el Acuerdo MDT-2025-006; rige desde su suscripción el 30 de noviembre de 2026, fue publicado en el Registro Oficial No. 429 y derogó el Acuerdo MDT-2025-185. Mantiene al representante legal como destinatario.",
+      "topic": "Reforma normativa",
+      "difficulty": "alta",
+      "legal_source": "Acuerdo Ministerial MTDH-2026-049"
+    }
+  ]
+}

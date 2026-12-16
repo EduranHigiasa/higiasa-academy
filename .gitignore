@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+!.env.example
+
+# stack local (datos de PostgreSQL, binarios, archivos cargados)
+/.local-stack/
+/local-stack/bin/
+
+# resultados de pruebas
+/test-results/
+/playwright-report/
+/tests/e2e/.auth/
