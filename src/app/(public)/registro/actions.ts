@@ -45,5 +45,9 @@ export async function registerAction(_: ActionResult, fd: FormData): Promise<Act
     await admin.auth.admin.deleteUser(signUp.user.id); // compensación: no dejar cuentas huérfanas
     return fail(regErr.code === "23505" ? "Ya existe un registro con estos datos." : (regErr.message || "No se pudo completar el registro."));
   }
-  return done("Registro recibido. Revise su correo electrónico para confirmar su cuenta. Su registro quedará pendiente hasta que su empresa lo apruebe.", { email: d.email });
+  // Si Supabase tiene desactivada la confirmación de correo (sin SMTP aún), signUp devuelve sesión.
+  const msg = signUp.session
+    ? "Registro recibido. Ya puede ingresar con su correo y contraseña. Su registro quedará pendiente hasta que su empresa lo apruebe."
+    : "Registro recibido. Revise su correo electrónico para confirmar su cuenta. Su registro quedará pendiente hasta que su empresa lo apruebe.";
+  return done(msg, { email: d.email });
 }
