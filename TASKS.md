@@ -61,7 +61,7 @@ Leyenda: [x] hecho y verificado · [ ] pendiente · [~] preparado (arquitectura 
 - [x] 10 pruebas obligatorias + suites completas + build
 - [ ] Completar los campos [POR COMPLETAR] del aviso (Katherine, en Superadministración)
 - [ ] Validación jurídica: mecanismo de transferencia internacional y si el SUT exige el sexo por persona
-- [ ] Publicar en producción (aplicar migración 0007 y desplegar) — **espera autorización**
+- [x] Publicado en producción (migración 0007 aplicada y despliegue, 18/12/2026)
 
 ## Fuera de alcance (arquitectura preparada)
 - [~] Envío real de correos (cola `email_outbox`; plantillas de Auth listas)

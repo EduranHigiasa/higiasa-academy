@@ -7,7 +7,7 @@ Publicado el 16/12/2026 con planes gratuitos, con autorización del responsable 
 | Sitio web | https://higiasa-academy.vercel.app |
 | Vercel | proyecto `higiasa-academy`, región de funciones `pdx1` |
 | Supabase | proyecto `zrdsxxrimdprckhlzdzq` (us-west-2, PostgreSQL 17) |
-| Migraciones aplicadas | 0001 a 0006 |
+| Migraciones aplicadas | 0001 a 0007 (0007 el 18/12/2026; antes se renumeró a «1.0.1» una copia del aviso 1.0 republicada como «1.1» sin aceptaciones) |
 | Semilla | `supabase/seed.prod.sql`: curso, preguntas y reglas; sin empresas ni usuarios ficticios |
 | Superadministrador | creado con `scripts/create-superadmin.mjs` (MFA obligatorio en el primer ingreso) |
 
