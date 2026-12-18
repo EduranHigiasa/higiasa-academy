@@ -5,7 +5,7 @@ import { requireUser } from "./auth";
 
 export const MEMBERSHIP_COOKIE = "ha_membership";
 export type Membership = {
-  id: string; company_id: string; period_year: number; position: string; department: string; sex: string | null;
+  id: string; company_id: string; period_year: number; position: string; department: string;
   condition: string; status: string; status_reason: string | null; created_at: string; companies: { legal_name: string; ruc: string } | null;
 };
 export type Summary = {
@@ -19,7 +19,7 @@ export type Summary = {
 export async function getParticipant() {
   const ctx = await requireUser();
   const { data } = await ctx.supabase.from("memberships")
-    .select("id,company_id,period_year,position,department,sex,condition,status,status_reason,created_at,companies(legal_name,ruc)")
+    .select("id,company_id,period_year,position,department,condition,status,status_reason,created_at,companies(legal_name,ruc)")
     .eq("user_id", ctx.user.id).order("period_year", { ascending: false }).order("created_at", { ascending: false });
   const memberships = (data ?? []) as unknown as Membership[];
   const store = await cookies();

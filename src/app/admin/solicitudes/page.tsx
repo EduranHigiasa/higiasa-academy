@@ -1,22 +1,21 @@
 import { createClient } from "@/lib/supabase/server";
-import { PageHeader, Badge, EmptyState } from "@/components/ui/misc";
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { DsrForm } from "../forms";
-import { fmtDateTime } from "@/lib/time";
-import { DSR_TYPES } from "@/lib/labels";
-
+import { PageHeader } from "@/components/ui/misc";
+import { DsrList, type DsrRow } from "@/components/dsr/dsr-list";
+export const dynamic = "force-dynamic";
 export const metadata = { title: "Derechos del titular" };
+
 export default async function Dsr() {
   const supabase = await createClient();
-  const { data } = await supabase.from("data_subject_requests").select("*").order("created_at", { ascending: false }).limit(200);
+  const [{ data }, { data: cs }, { data: settings }] = await Promise.all([
+    supabase.from("data_subject_requests").select("id,request_number,full_name,email,request_type,details,status,response,created_at,confirmed_at,resolved_at,due_date,company_id")
+      .order("created_at", { ascending: false }).limit(200),
+    supabase.from("companies").select("id,legal_name"),
+    supabase.from("privacy_settings").select("dsr_response_days").eq("id", 1).maybeSingle(),
+  ]);
   return (
     <div className="space-y-6">
-      <PageHeader title="Solicitudes de derechos del titular" description="Acceso, rectificación, eliminación, oposición y portabilidad (LOPDP). Coordine la respuesta con el empleador responsable del tratamiento. Los plazos de respuesta legales están PENDIENTES DE VALIDACIÓN JURÍDICA." />
-      {!data?.length ? <EmptyState title="Sin solicitudes" /> : data.map((d) => (
-        <Card key={d.id}><CardHeader><div className="flex flex-wrap justify-between gap-2"><CardTitle>{DSR_TYPES[d.request_type] ?? d.request_type} · {d.full_name}</CardTitle><Badge tone={d.status === "atendida" ? "green" : d.status === "rechazada" ? "red" : "yellow"}>{d.status}</Badge></div>
-          <CardDescription>{d.email} · Recibida {fmtDateTime(d.created_at)}{d.resolved_at ? ` · Cerrada ${fmtDateTime(d.resolved_at)}` : ""}</CardDescription></CardHeader>
-          <CardContent className="space-y-3"><p className="whitespace-pre-wrap text-sm">{d.details}</p><DsrForm id={d.id} status={d.status} response={d.response} /></CardContent></Card>
-      ))}
+      <PageHeader title="Solicitudes de derechos del titular" description={`Copia de todas las solicitudes, enrutadas a la empresa responsable. Plazo de respuesta configurado: ${settings?.dsr_response_days ? `${settings.dsr_response_days} días` : "[POR COMPLETAR: plazo en días validado jurídicamente]"} (se configura en «Aviso de protección de datos»).`} />
+      <DsrList rows={(data ?? []) as DsrRow[]} companyNames={new Map((cs ?? []).map((c) => [c.id, c.legal_name]))} />
     </div>
   );
 }

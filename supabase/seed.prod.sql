@@ -21,7 +21,7 @@ insert into public.normative_rules(period_year,min_hours,max_hours,mandatory_top
   'Carga horaria entre 10 y 40 horas según planificación del empleador. Carácter anual, continuo y obligatorio. Plazo de reporte SUT: 28/02/2027.')
 on conflict do nothing;
 
-insert into public.privacy_notices(version,title,content_md,controller_info,processor_info,is_current) values ('1.0','Aviso de privacidad de HIGIASA ACADEMY','## 1. ¿Quién trata sus datos?
+insert into public.privacy_notices(version,title,content_md,controller_info,processor_info,is_current,published_at) values ('1.0','Aviso de privacidad de HIGIASA ACADEMY','## 1. ¿Quién trata sus datos?
 
 - **Responsable del tratamiento:** la empresa empleadora a la que usted pertenece, identificada por su razón social y RUC al momento del registro. Cada empresa decide la finalidad del tratamiento de los datos de su personal.
 - **Encargado del tratamiento:** HIGIASA S.A. (Quito, Ecuador), operador de la plataforma HIGIASA ACADEMY, que trata los datos por cuenta y según instrucciones de cada empresa, en virtud del contrato o cláusula de encargo correspondiente.
@@ -71,7 +71,7 @@ Este aviso está versionado. Si cambia, se le pedirá aceptar la nueva versión;
 > Texto en revisión: este aviso es una versión inicial y está sujeto a validación por el área jurídica de cada empresa responsable.
 ',
  'Responsable del tratamiento: el empleador (empresa) al que pertenece la persona participante, identificado por su razón social y RUC en el registro.',
- 'Encargado del tratamiento: HIGIASA S.A., operador de la plataforma HIGIASA ACADEMY (Quito, Ecuador), conforme al contrato o cláusula de encargo suscrito con cada empresa.',true)
+ 'Encargado del tratamiento: HIGIASA S.A., operador de la plataforma HIGIASA ACADEMY (Quito, Ecuador), conforme al contrato o cláusula de encargo suscrito con cada empresa.',false,'2026-12-16 00:00:00-05')
 on conflict do nothing;
 
 insert into public.retention_policies(entity,description,retention_months,legal_basis,status) values
@@ -89,20 +89,19 @@ insert into public.sut_column_mappings(export_key,position,field_key,column_labe
  ('matriz_participantes',2,'id_number','Número de identificación'),
  ('matriz_participantes',3,'last_names','Apellidos'),
  ('matriz_participantes',4,'first_names','Nombres'),
- ('matriz_participantes',5,'sex','Sexo'),
- ('matriz_participantes',6,'position','Cargo'),
- ('matriz_participantes',7,'department','Área'),
- ('matriz_participantes',8,'condition','Condición'),
- ('matriz_participantes',9,'course_hours','Horas curso en línea'),
- ('matriz_participantes',10,'external_hours','Horas capacitaciones externas validadas'),
- ('matriz_participantes',11,'total_hours','Horas totales'),
- ('matriz_participantes',12,'planned_hours','Horas planificadas'),
- ('matriz_participantes',13,'topics','Temas (literales art. 3)'),
- ('matriz_participantes',14,'start_date','Fecha de inicio'),
- ('matriz_participantes',15,'end_date','Fecha de finalización'),
- ('matriz_participantes',16,'score','Calificación final'),
- ('matriz_participantes',17,'certificate_code','Código de certificado'),
- ('matriz_participantes',18,'traffic_light','Estado de cumplimiento')
+ ('matriz_participantes',5,'position','Cargo'),
+ ('matriz_participantes',6,'department','Área'),
+ ('matriz_participantes',7,'condition','Condición'),
+ ('matriz_participantes',8,'course_hours','Horas curso en línea'),
+ ('matriz_participantes',9,'external_hours','Horas capacitaciones externas validadas'),
+ ('matriz_participantes',10,'total_hours','Horas totales'),
+ ('matriz_participantes',11,'planned_hours','Horas planificadas'),
+ ('matriz_participantes',12,'topics','Temas (literales art. 3)'),
+ ('matriz_participantes',13,'start_date','Fecha de inicio'),
+ ('matriz_participantes',14,'end_date','Fecha de finalización'),
+ ('matriz_participantes',15,'score','Calificación final'),
+ ('matriz_participantes',16,'certificate_code','Código de certificado'),
+ ('matriz_participantes',17,'traffic_light','Estado de cumplimiento')
 on conflict do nothing;
 
 insert into public.courses(id,code,title,description,modality,planned_hours) values ('c0000000-0000-4000-8000-000000000001','IS-2026',

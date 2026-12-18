@@ -13,7 +13,8 @@ export const passwordSchema = z.string()
   .regex(/[0-9]/, "Incluya al menos un número");
 
 export const CONDITIONS = ["trabajador", "directorio", "representante_legal", "otro"] as const;
-export const SEXES = ["mujer", "hombre", "otro", "prefiero_no_decir"] as const;
+export const SEXES = ["mujer", "hombre", "prefiero_no_informar"] as const;
+export const DSR_REQUEST_TYPES = ["acceso", "rectificacion", "actualizacion", "eliminacion", "oposicion", "portabilidad", "suspension", "no_automatizadas", "revocar_sexo"] as const;
 export const TOPICS = ["a", "b", "c", "d", "complementario"] as const;
 
 export const membershipFields = {
@@ -23,6 +24,14 @@ export const membershipFields = {
   condition: z.enum(CONDITIONS, { message: "Seleccione su condición" }),
   registration_code: z.string().trim().toUpperCase().regex(/^[A-Z0-9-]{8,32}$/, "Código de registro con formato inválido"),
   ruc: z.string().trim().refine((v) => v === "" || isValidRuc(v), "RUC inválido (13 dígitos)").optional().default(""),
+};
+
+/** Declaración obligatoria de lectura del aviso (art. 12) y autorización opcional del dato de sexo (art. 8 LOPDP). */
+export const privacyFields = {
+  privacy_accepted: z.literal("on", { message: "Debe declarar que leyó el aviso de protección de datos personales" }),
+  privacy_version: z.string().min(1),
+  notice_hash: z.string().regex(/^[0-9a-f]{64}$/, "Falta revisar el aviso de protección de datos"),
+  sex_consent: z.union([z.literal("on"), z.literal("")]).optional().default(""),
 };
 
 /** Ejecuta un refinamiento solo si los campos indicados no tienen errores propios. */
@@ -38,8 +47,7 @@ export const registrationSchema = z.object({
   email: z.string().trim().toLowerCase().email("Correo electrónico inválido").max(200),
   password: passwordSchema,
   password_confirm: z.string(),
-  privacy_accepted: z.literal("on", { message: "Debe aceptar el aviso de privacidad" }),
-  privacy_version: z.string().min(1),
+  ...privacyFields,
   ...membershipFields,
 })
   // Las validaciones cruzadas se ejecutan aunque otros campos tengan errores (para mostrar todos los mensajes a la vez)
@@ -48,7 +56,7 @@ export const registrationSchema = z.object({
   .refine((d) => d.password === d.password_confirm, { path: ["password_confirm"], message: "Las contraseñas no coinciden", when: fieldsOk(["password_confirm"]) })
   .refine((d) => !d.id_number || !String(d.password ?? "").includes(String(d.id_number)), { path: ["password"], message: "La contraseña no puede contener su número de identificación", when: fieldsOk(["id_number"]) });
 
-export const joinCompanySchema = z.object(membershipFields);
+export const joinCompanySchema = z.object({ ...privacyFields, ...membershipFields });
 
 export const loginSchema = z.object({
   email: z.string().trim().toLowerCase().email("Correo electrónico inválido"),
@@ -102,8 +110,15 @@ export const MAX_EVIDENCE_BYTES = 4 * 1024 * 1024;
 export const dataRequestSchema = z.object({
   full_name: txt(3, 200, "Nombre completo"),
   email: z.string().trim().toLowerCase().email("Correo electrónico inválido"),
-  request_type: z.enum(["acceso", "rectificacion", "eliminacion", "oposicion", "portabilidad"], { message: "Seleccione el derecho" }),
+  request_type: z.enum(DSR_REQUEST_TYPES, { message: "Seleccione el derecho" }),
   details: txt(10, 4000, "Detalle"),
+  company_code: z.string().trim().toUpperCase().optional().default(""),
+  company_id: z.string().optional().default(""),
+}).refine((d) => d.company_id !== "" || /^[A-Z0-9-]{8,32}$/.test(d.company_code), { path: ["company_code"], message: "Ingrese el código de registro de su empresa" });
+
+export const dsrLookupSchema = z.object({
+  request_number: z.string().trim().toUpperCase().regex(/^SOL-\d{4}-\d{6}$/, "Número de solicitud con formato SOL-AAAA-000000"),
+  email: z.string().trim().toLowerCase().email("Correo electrónico inválido"),
 });
 
 export const reasonSchema = z.object({ reason: txt(5, 1000, "Motivo") });

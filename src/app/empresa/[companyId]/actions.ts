@@ -168,3 +168,20 @@ export async function logoAction(_: ActionResult, fd: FormData): Promise<ActionR
   refresh(companyId);
   return done("Logotipo actualizado. Se mostrará en los certificados emitidos desde ahora.");
 }
+
+const privacyContactSchema = z.object({
+  address: z.string().trim().min(5, "Dirección: mínimo 5 caracteres").max(300),
+  privacy_email: z.string().trim().toLowerCase().email("Correo electrónico inválido").max(200),
+});
+/** Dirección y correo de contacto de protección de datos de la empresa (responsable del tratamiento), mostrados en el aviso. */
+export async function privacyContactAction(_: ActionResult, fd: FormData): Promise<ActionResult> {
+  const companyId = uuid.safeParse(s(fd, "company_id"));
+  const p = privacyContactSchema.safeParse({ address: s(fd, "address"), privacy_email: s(fd, "privacy_email") });
+  if (!companyId.success) return fail("Solicitud inválida.");
+  if (!p.success) return fail("Revise los campos.", zodErrors(p.error));
+  const supabase = await sb();
+  const { error } = await supabase.rpc("set_company_privacy_contact", { p_company: companyId.data, p_address: p.data.address, p_email: p.data.privacy_email });
+  if (error) return fail(dbMessage(error));
+  refresh(companyId.data);
+  return done("Datos de contacto de protección de datos guardados.");
+}

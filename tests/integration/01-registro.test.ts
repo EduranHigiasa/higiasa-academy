@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { anon, service, signIn, signInMfa, rpc, PETRO, ADMIN_PETRO, ADMIN_METAL, PASSWORD } from "./helpers";
+import { anon, service, signIn, signInMfa, rpc, currentNotice, PETRO, ADMIN_PETRO, ADMIN_METAL, PASSWORD } from "./helpers";
 
 const NEW = { email: "nueva.persona@higiasa-academy.test", cedula: "1710034065" };
 
@@ -11,7 +11,7 @@ describe("1-3. Registro con código, aprobación y códigos inválidos o revocad
       expect(r).toEqual({ ok: false, error: "codigo_invalido" });
     }
     await expect(rpc(s, "complete_registration", { p_user: crypto.randomUUID(), p_first: "X", p_last: "Y", p_id_type: "cedula", p_id_number: NEW.cedula,
-      p_email: NEW.email, p_code: "EMP-PETRO-REVOC", p_ruc: "", p_position: "Op", p_department: "Planta", p_sex: "", p_condition: "trabajador", p_notice_version: "1.0" }))
+      p_email: NEW.email, p_code: "EMP-PETRO-REVOC", p_ruc: "", p_position: "Op", p_department: "Planta", p_sex: "", p_condition: "trabajador", ...(await currentNotice()) }))
       .rejects.toThrow(/inválido o revocado/);
   });
 
@@ -20,17 +20,17 @@ describe("1-3. Registro con código, aprobación y códigos inválidos o revocad
     expect(error).not.toBeNull();
   });
 
-  it("un registro con código válido queda PENDIENTE, con aceptación del aviso versionada", async () => {
+  it("un registro con código válido queda PENDIENTE, con la declaración del aviso versionada", async () => {
     const s = service();
     const ok = await rpc<{ ok: boolean; company_id: string }>(s, "check_registration", { p_code: "emp-petro-2026", p_ruc: "1790011223001", p_id_type: "cedula", p_id_number: NEW.cedula, p_email: NEW.email });
     expect(ok.ok).toBe(true); expect(ok.company_id).toBe(PETRO);
     const { data: u } = await s.auth.admin.createUser({ email: NEW.email, password: "Prueba#Segura2026", email_confirm: true });
     const reg = await rpc<{ membership_id: string }>(s, "complete_registration", { p_user: u.user!.id, p_first: "Nueva", p_last: "Persona Ficticia", p_id_type: "cedula",
-      p_id_number: NEW.cedula, p_email: NEW.email, p_code: "EMP-PETRO-2026", p_ruc: "", p_position: "Analista", p_department: "Talento Humano", p_sex: "", p_condition: "trabajador", p_notice_version: "1.0" });
+      p_id_number: NEW.cedula, p_email: NEW.email, p_code: "EMP-PETRO-2026", p_ruc: "", p_position: "Analista", p_department: "Talento Humano", p_sex: "", p_condition: "trabajador", ...(await currentNotice()) });
     const { data: m } = await s.from("memberships").select("status,company_id").eq("id", reg.membership_id).single();
     expect(m).toEqual({ status: "pendiente", company_id: PETRO });
-    const { data: acc } = await s.from("privacy_acceptances").select("version,accepted_at").eq("user_id", u.user!.id).single();
-    expect(acc!.version).toBe("1.0"); expect(acc!.accepted_at).toBeTruthy();
+    const { data: acc } = await s.from("privacy_consents").select("notice_version,granted_at,scope").eq("user_id", u.user!.id).single();
+    expect(acc!.notice_version).toBe("1.1"); expect(acc!.granted_at).toBeTruthy(); expect(acc!.scope).toBe("informacion_obligatoria");
   });
 
   it("detecta duplicados por identificación y por correo", async () => {
@@ -42,8 +42,8 @@ describe("1-3. Registro con código, aprobación y códigos inválidos o revocad
   });
 
   it("un participante registrado no puede unirse con un código revocado", async () => {
-    const c = await signIn(NEW.email, "Prueba#Segura2026");
-    await expect(rpc(c, "join_company", { p_code: "EMP-PETRO-REVOC", p_ruc: "", p_position: "Op", p_department: "Planta", p_sex: "", p_condition: "trabajador" })).rejects.toThrow();
+    const { data: u } = await service().from("profiles").select("id").eq("email", NEW.email).single();
+    await expect(rpc(service(), "join_company", { p_user: u!.id, p_code: "EMP-PETRO-REVOC", p_ruc: "", p_position: "Op", p_department: "Planta", p_sex: "", p_condition: "trabajador", ...(await currentNotice()) })).rejects.toThrow();
   });
 
   it("solo el administrador de la empresa, con MFA, aprueba el registro", async () => {

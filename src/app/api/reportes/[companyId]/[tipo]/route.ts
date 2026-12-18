@@ -46,14 +46,14 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ comp
         return [a.name, fmtDate(a.action_date), a.channel, a.audience, a.description ?? "", a.evidence_name ? "Sí" : "No", ps.length, ps.join("; ")]; }) }];
   } else {
     const mid = q.get("membership") ?? "";
-    const { data: m } = await supabase.from("memberships").select("*, profiles(first_names,last_names,id_type,id_number,email)").eq("id", mid).eq("company_id", companyId).maybeSingle();
+    const { data: m } = await supabase.from("memberships").select("id,user_id,company_id,period_year,position,department,condition,status,status_reason,reviewed_by,reviewed_at,created_at, profiles(first_names,last_names,id_type,id_number,email)").eq("id", mid).eq("company_id", companyId).maybeSingle();
     if (!m) return NextResponse.json({ error: "No encontrado" }, { status: 404 });
     const [{ data: s }, { data: comps }, { data: mods }, { data: attempts }, { data: ext }] = await Promise.all([
       supabase.rpc("period_summary", { p_membership: mid }), supabase.from("module_completions").select("*").eq("membership_id", mid),
       supabase.from("modules").select("id,position,title,topic_code").order("position"),
       supabase.from("assessment_attempts").select("kind,module_id,attempt_number,score,passed,submitted_at").eq("membership_id", mid).eq("status", "entregado").order("submitted_at"),
       supabase.from("external_trainings").select("name,execution_date,duration_hours,status,topics").eq("membership_id", mid)]);
-    const sum = s as Summary; const p = m.profiles as { first_names: string; last_names: string; id_type: string; id_number: string; email: string };
+    const sum = s as Summary; const p = m.profiles as unknown as { first_names: string; last_names: string; id_type: string; id_number: string; email: string };
     const modTitle = (id: string | null) => id ? `M${mods?.find((x) => x.id === id)?.position} ${mods?.find((x) => x.id === id)?.title}` : "Evaluación final";
     const isub = `${p.last_names} ${p.first_names} · ${p.id_type === "cedula" ? "CI" : "Pasaporte"} ${maskId(p.id_number)} · ${m.position} · ${sub}`;
     name = `registro-individual-${p.last_names.split(" ")[0]}-${f.periodo}`;

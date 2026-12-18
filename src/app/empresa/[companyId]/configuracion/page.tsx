@@ -2,7 +2,7 @@ import { requireCompanyAdmin } from "@/lib/auth";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge, PageHeader, Table } from "@/components/ui/misc";
 import { Button } from "@/components/ui/button";
-import { ChannelForm, LogoForm, RegenerateCodeForm } from "./forms";
+import { ChannelForm, LogoForm, PrivacyContactForm, RegenerateCodeForm } from "./forms";
 import { deleteChannelAction } from "../actions";
 import { fmtDateTime } from "@/lib/time";
 import { signedUrl } from "@/lib/storage";
@@ -39,6 +39,10 @@ export default async function CompanySettings({ params }: { params: Promise<{ co
               <td><form action={deleteChannelAction}><input type="hidden" name="id" value={c.id} /><input type="hidden" name="company_id" value={companyId} /><Button type="submit" size="sm" variant="ghost">Eliminar</Button></form></td></tr>)}
           </tbody></Table>}
           <ChannelForm companyId={companyId} />
+        </CardContent></Card>
+        <Card><CardHeader><CardTitle>Protección de datos personales</CardTitle><CardDescription>Su empresa es la responsable del tratamiento. Estos datos aparecen en el numeral 1 del aviso que ve su personal.</CardDescription></CardHeader><CardContent>
+          {(!company?.address || !company?.privacy_email) && <p className="mb-3 rounded-lg bg-amber-50 p-3 text-sm text-amber-900">[POR COMPLETAR] Falta la dirección o el correo de contacto de protección de datos.</p>}
+          <PrivacyContactForm companyId={companyId} address={company?.address ?? null} email={company?.privacy_email ?? null} />
         </CardContent></Card>
         <Card><CardHeader><CardTitle>Logotipo</CardTitle></CardHeader><CardContent className="space-y-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}

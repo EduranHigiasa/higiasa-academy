@@ -67,7 +67,7 @@ Se muestran en la interfaz con la etiqueta **«Política interna»** y se editan
 
 - Los 5 módulos se cargan con estado **BORRADOR** (`modules.legal_status`). Cualquier edición posterior los devuelve a BORRADOR.
 - **No se emiten certificados** mientras algún módulo esté en BORRADOR (requisito `contenido_aprobado`).
-- El aviso de privacidad (v1.0) y las políticas de conservación también deben ser revisados (ver [PENDIENTES_JURIDICOS.md](PENDIENTES_JURIDICOS.md)).
+- El aviso de protección de datos personales (v1.1) y las políticas de conservación también deben ser revisados (ver [PENDIENTES_JURIDICOS.md](PENDIENTES_JURIDICOS.md) y la sección 8).
 
 ## 6. Lo que la plataforma no hace (por diseño)
 
@@ -87,3 +87,18 @@ La lista completa, con responsables sugeridos, está en [PENDIENTES_JURIDICOS.md
 3. Campos y formato oficial del SUT para el reporte de capacitación.
 4. Requisitos formales de los certificados (firma electrónica, datos obligatorios).
 5. Regla aplicable al periodo 2025 (40 h frente a 10–40 h) y plazo de reporte.
+
+## 8. Protección de datos personales (LOPDP) — corrección v1.1 (18/12/2026)
+
+| Tema | Cómo queda en la plataforma | Estado |
+|---|---|---|
+| Bases legales separadas | Datos necesarios para la capacitación: **información** (art. 7 LOPDP: obligación legal del empleador y relación laboral). No se pide «consentimiento» para ellos. Dato de sexo: **consentimiento** (art. 8 LOPDP), opcional y separado | Implementado |
+| Dato de sexo | Opcional, sin asterisco; opciones Mujer, Hombre, Prefiero no informar. Solo se guarda con autorización vigente (lo impide la base de datos). Se puede retirar en *Mi perfil → Privacidad*; al retirarlo se borra el dato | Implementado |
+| Uso del dato de sexo | La empresa ve **solo cifras agregadas** (reportes). Se quitó de la matriz SUT, del registro individual y de las exportaciones | **PENDIENTE DE VALIDACIÓN JURÍDICA:** confirmar si el SUT exige el sexo por persona. Si lo exige, habrá que volver a incluirlo con base legal explícita |
+| Transferencia internacional | El aviso informa que los datos se alojan en Estados Unidos de América (Supabase us-west-2, Oregón; Vercel pdx1, Portland, y red global) | **PENDIENTE DE VALIDACIÓN JURÍDICA: mecanismo habilitante de la transferencia** (campo «mecanismo» en [POR COMPLETAR]) |
+| Evidencia | Tabla `privacy_consents` de **solo inserción**: versión y huella (SHA-256) del texto mostrado, fecha, alcance, origen, IP con hash y navegador resumido. Exportable por la superadministración | Implementado |
+| Nueva versión del aviso | Al publicarla, cada persona debe revisarla al iniciar sesión; su avance se conserva | Implementado |
+| Derechos del titular | Acceso, rectificación, actualización, eliminación, oposición, suspensión, portabilidad, no ser objeto de decisiones automatizadas, revocar el dato de sexo. Número SOL-AAAA-000000, estado consultable, confirmación por correo sin sesión, envío a la empresa responsable, plazo configurable con semáforo | Implementado. El plazo de respuesta queda en [POR COMPLETAR] (no se inventa) |
+| Artículos citados | Solo arts. 7 y 8 LOPDP y las normas ya listadas. No se citan otros artículos | — |
+
+**Datos que faltan ([POR COMPLETAR], editables en *Superadministración → Aviso de protección de datos*):** fecha de vigencia del aviso; RUC, dirección y correo de HIGIASA S.A.; delegado de protección de datos; años de conservación; mecanismo de la transferencia internacional; días de respuesta a solicitudes. Cada empresa completa su dirección y correo de privacidad en *Configuración*.

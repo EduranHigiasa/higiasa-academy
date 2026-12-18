@@ -3,7 +3,7 @@ import { companySchema, externalTrainingSchema, normativeRuleSchema, registratio
 
 const base = {
   first_names: "María José", last_names: "Ficticia Prueba", id_type: "cedula", id_number: "1710034065", email: "MJ@EJEMPLO.TEST",
-  password: "Segura#2026x", password_confirm: "Segura#2026x", privacy_accepted: "on", privacy_version: "1.0",
+  password: "Segura#2026x", password_confirm: "Segura#2026x", privacy_accepted: "on", privacy_version: "1.1", notice_hash: "a".repeat(64),
   position: "Técnica de campo", department: "Operaciones", sex: "", condition: "trabajador", registration_code: "emp-petro-2026", ruc: "",
 };
 
@@ -24,12 +24,25 @@ describe("registro de participante", () => {
     expect(r.success).toBe(false);
     if (!r.success) expect(r.error.issues.some((i) => i.path[0] === "password")).toBe(true);
   });
-  it("exige aceptar el aviso de privacidad y una cédula válida", () => {
+  it("[LOPDP 1] exige la declaración obligatoria de lectura del aviso, su hash y una cédula válida", () => {
     expect(registrationSchema.safeParse({ ...base, privacy_accepted: undefined }).success).toBe(false);
+    expect(registrationSchema.safeParse({ ...base, privacy_accepted: "" }).success).toBe(false);
+    expect(registrationSchema.safeParse({ ...base, notice_hash: "" }).success).toBe(false);
     expect(registrationSchema.safeParse({ ...base, id_number: "1710034066" }).success).toBe(false);
   });
   it("exige que las contraseñas coincidan", () => {
     expect(registrationSchema.safeParse({ ...base, password_confirm: "Otra#2026xx" }).success).toBe(false);
+  });
+});
+
+describe("dato de sexo (LOPDP)", () => {
+  it("solo admite Mujer, Hombre y Prefiero no informar; es opcional", () => {
+    for (const v of ["mujer", "hombre", "prefiero_no_informar", ""]) expect(registrationSchema.safeParse({ ...base, sex: v }).success).toBe(true);
+    for (const v of ["otro", "prefiero_no_decir", "no_informar"]) expect(registrationSchema.safeParse({ ...base, sex: v }).success).toBe(false);
+  });
+  it("la autorización opcional es una casilla desmarcada por defecto (ausente = no autoriza)", () => {
+    const r = registrationSchema.safeParse(base);
+    expect(r.success && r.data.sex_consent).toBe("");
   });
 });
 

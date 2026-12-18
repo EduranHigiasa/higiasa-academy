@@ -167,7 +167,7 @@ export default async function Home() {
             <p className="mt-1 text-sm text-ink-600">Solicitamos solo los datos necesarios. Cada empresa ve únicamente a su personal. Sin cámara, biometría ni geolocalización.</p>
           </div>
           <div className="flex gap-2">
-            <Button asChild variant="outline"><Link href="/privacidad">Leer el aviso de privacidad</Link></Button>
+            <Button asChild variant="outline"><Link href="/privacidad">Leer el aviso de protección de datos personales</Link></Button>
             <Button asChild variant="secondary"><Link href="/derechos">Ejercer mis derechos</Link></Button>
           </div>
         </div>

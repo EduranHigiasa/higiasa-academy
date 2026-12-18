@@ -104,3 +104,9 @@ export async function completeCourse(c: SupabaseClient, membership: string) {
   if (!r.passed) throw new Error("final no aprobada");
   await rpc(c, "submit_survey", { p_membership: membership, p_ratings: { claridad: 5, utilidad: 4, plataforma: 5 }, p_comments: "Prueba" });
 }
+
+/** Versión y hash del aviso vigente, con los parámetros de evidencia que envía el servidor */
+export async function currentNotice(sexConsent = false) {
+  const n = await rpc<{ version: string; hash: string }>(service(), "current_privacy_notice");
+  return { p_notice_version: n.version, p_notice_hash: n.hash, p_sex_consent: sexConsent, p_ip_hash: "b".repeat(64), p_ua: "Chrome · Linux" };
+}

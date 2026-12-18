@@ -43,7 +43,7 @@ Leyenda: [x] hecho y verificado · [ ] pendiente · [~] preparado (arquitectura 
 
 ## Fase 8 — Seguridad, pruebas y publicación
 - [x] Cabeceras de seguridad, almacenamiento privado con URL temporales, sin secretos en el código (`.env.example`)
-- [x] Pruebas unitarias (27), de integración (36) y E2E (14): todas pasan (ver RESULTADOS_PRUEBAS.md)
+- [x] Pruebas unitarias (33), de integración (46) y E2E (23): todas pasan (ver RESULTADOS_PRUEBAS.md)
 - [x] Build de producción y lint sin errores
 - [x] Documentación: README, manuales, guía de Vercel, REQUISITOS_LEGALES, PENDIENTES_JURIDICOS, SEGURIDAD, CONTENIDOS
 - [ ] **Validación jurídica** de los puntos de PENDIENTES_JURIDICOS.md y aprobación de los 5 módulos (superadministración)
@@ -51,6 +51,17 @@ Leyenda: [x] hecho y verificado · [ ] pendiente · [~] preparado (arquitectura 
 - [x] Publicación en Vercel y Supabase en la nube (autorizada; ver docs/PRODUCCION.md)
 - [ ] SMTP corporativo y plantillas de correo en Supabase (pendiente del usuario)
 - [ ] Reemplazar el firmante ficticio del certificado y configurar el RUC de HIGIASA S.A.
+
+## Fase 9 — Corrección de protección de datos (LOPDP, aviso v1.1)
+- [x] Migración 0007: bases legales separadas, sexo opcional con consentimiento, `privacy_consents` de solo inserción, `privacy_settings`, huella del aviso
+- [x] Cuadro accesible en /registro y /privacidad/revisar; revisión obligatoria al publicar nueva versión
+- [x] Mi perfil → Privacidad: historial y retiro del dato de sexo; empresa ve solo cifras agregadas
+- [x] /derechos: código de empresa, nuevos tipos, confirmación por correo, número y estado, plazo con semáforo, auditoría
+- [x] Textos de /verificar y pie «Aviso de protección de datos personales»
+- [x] 10 pruebas obligatorias + suites completas + build
+- [ ] Completar los campos [POR COMPLETAR] del aviso (Katherine, en Superadministración)
+- [ ] Validación jurídica: mecanismo de transferencia internacional y si el SUT exige el sexo por persona
+- [ ] Publicar en producción (aplicar migración 0007 y desplegar) — **espera autorización**
 
 ## Fuera de alcance (arquitectura preparada)
 - [~] Envío real de correos (cola `email_outbox`; plantillas de Auth listas)

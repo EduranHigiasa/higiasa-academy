@@ -3,7 +3,7 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Summary } from "./participant";
 
 export type MatrixRow = {
-  membership_id: string; id_type: string; id_number: string; first_names: string; last_names: string; email: string; sex: string | null;
+  membership_id: string; id_type: string; id_number: string; first_names: string; last_names: string; email: string;
   job_position: string; department: string; member_condition: string; membership_status: string; registered_at: string; summary: Summary;
 };
 export type Filters = { periodo: number; area?: string; cargo?: string; condicion?: string; estado?: string };

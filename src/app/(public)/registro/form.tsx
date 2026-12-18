@@ -1,24 +1,37 @@
 "use client";
 import * as React from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { ActionForm, Field, Input, Select, SubmitButton } from "@/components/form";
 import { Alert } from "@/components/ui/misc";
+import { Button } from "@/components/ui/button";
+import { PrivacyConsentModal, type ConsentChoice } from "@/components/privacy-consent-modal";
 import { registerAction } from "./actions";
 
-export function RegistrationForm({ privacyVersion }: { privacyVersion: string }) {
-  const [sent, setSent] = React.useState<string | null>(null);
+export function RegistrationForm({ privacyVersion, noticeHash, summary }: { privacyVersion: string; noticeHash: string; summary: string[] }) {
+  const router = useRouter();
+  const [sent, setSent] = React.useState<{ email: string; confirm: boolean } | null>(null);
   const [idType, setIdType] = React.useState("cedula");
+  // El cuadro de información aparece antes de habilitar "Crear mi cuenta"
+  const [modalOpen, setModalOpen] = React.useState(true);
+  const [consent, setConsent] = React.useState<ConsentChoice | null>(null);
   if (sent) {
     return (
       <Alert tone="success" title="¡Registro recibido!">
-        <p>Enviamos un enlace de confirmación a <strong>{sent}</strong>. Confirme su correo para poder ingresar.</p>
+        {sent.confirm
+          ? <p>Enviamos un enlace de confirmación a <strong>{sent.email}</strong>. Confirme su correo para poder ingresar.</p>
+          : <p>Ya puede ingresar con su correo <strong>{sent.email}</strong> y su contraseña.</p>}
         <p className="mt-1">Su registro queda <strong>pendiente</strong> hasta que el administrador de su empresa lo apruebe.</p>
         <p className="mt-2"><Link href="/ingresar" className="font-semibold underline">Ir a ingresar</Link></p>
       </Alert>
     );
   }
   return (
-    <ActionForm action={registerAction} schema="registration" onSuccess={(r) => setSent(String(r?.data?.email ?? ""))}>
+    <>
+    <PrivacyConsentModal open={modalOpen} version={privacyVersion} summary={summary}
+      onAccept={(c) => { setConsent(c); setModalOpen(false); }}
+      onCancel={() => router.push("/")} />
+    <ActionForm action={registerAction} schema="registration" onSuccess={(r) => setSent({ email: String(r?.data?.email ?? ""), confirm: Boolean(r?.data?.confirm) })}>
       <fieldset className="space-y-4 rounded-2xl border border-gray-200 p-5">
         <legend className="px-1 text-sm font-bold text-brand-700">1. Su empresa</legend>
         <div className="grid gap-4 sm:grid-cols-2">
@@ -54,10 +67,12 @@ export function RegistrationForm({ privacyVersion }: { privacyVersion: string })
             </Select>
           </Field>
           <Field name="sex" label="Sexo (opcional)" className="sm:col-span-2"
-            hint="Opcional. Se usa solo con fines estadísticos de igualdad (cobertura de la capacitación entre mujeres y hombres). No afecta su participación ni su certificado.">
-            <Select defaultValue="">
-              <option value="">No informar</option><option value="mujer">Mujer</option><option value="hombre">Hombre</option>
-              <option value="otro">Otro</option><option value="prefiero_no_decir">Prefiero no decir</option>
+            hint={consent?.sexConsent
+              ? "Solo con fines estadísticos de igualdad, según su autorización. No afecta su participación ni su certificado."
+              : "Deshabilitado: no autorizó el tratamiento de este dato. Puede autorizarlo en la información de protección de datos o después en «Mi perfil»."}>
+            <Select defaultValue="" disabled={!consent?.sexConsent} key={consent?.sexConsent ? "on" : "off"}>
+              <option value="">Seleccione…</option><option value="mujer">Mujer</option><option value="hombre">Hombre</option>
+              <option value="prefiero_no_informar">Prefiero no informar</option>
             </Select>
           </Field>
         </div>
@@ -72,16 +87,17 @@ export function RegistrationForm({ privacyVersion }: { privacyVersion: string })
         </div>
       </fieldset>
       <input type="hidden" name="privacy_version" value={privacyVersion} />
-      <PrivacyCheck version={privacyVersion} />
-      <SubmitButton size="lg" className="w-full sm:w-auto">Crear mi cuenta</SubmitButton>
+      <input type="hidden" name="notice_hash" value={noticeHash} />
+      <input type="hidden" name="privacy_accepted" value={consent ? "on" : ""} />
+      <input type="hidden" name="sex_consent" value={consent?.sexConsent ? "on" : ""} />
+      <div className="rounded-2xl border border-gray-200 bg-gray-50 p-4 text-sm" aria-live="polite">
+        {consent
+          ? <p>Declaró haber leído el Aviso de Protección de Datos Personales (versión {privacyVersion}). Dato de sexo: <strong>{consent.sexConsent ? "autorizado" : "no autorizado"}</strong>.</p>
+          : <p>Para crear su cuenta, revise primero la información de protección de datos personales.</p>}
+        <Button type="button" variant="outline" size="sm" className="mt-2" onClick={() => setModalOpen(true)}>Revisar la información de protección de datos</Button>
+      </div>
+      <SubmitButton size="lg" className="w-full sm:w-auto" disabled={!consent}>Crear mi cuenta</SubmitButton>
     </ActionForm>
-  );
-}
-
-function PrivacyCheck({ version }: { version: string }) {
-  return (
-    <Field name="privacy_accepted" label={<span className="font-normal">He leído y acepto el <Link href="/privacidad" target="_blank" className="font-semibold text-brand-600 underline">aviso de privacidad</Link> (versión {version}).</span>} required>
-      <input type="checkbox" className="size-5 accent-brand-500" />
-    </Field>
+    </>
   );
 }

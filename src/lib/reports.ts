@@ -2,7 +2,7 @@ import "server-only";
 import ExcelJS from "exceljs";
 import { PDFDocument, StandardFonts } from "pdf-lib";
 import type { MatrixRow } from "./company";
-import { CONDITION_LABELS, LIGHT_LABELS, MEMBERSHIP_STATUS, SEX_LABELS, TOPIC_SHORT } from "./labels";
+import { CONDITION_LABELS, LIGHT_LABELS, MEMBERSHIP_STATUS, TOPIC_SHORT } from "./labels";
 import { fmtDate, fmtDateTime } from "./time";
 import { BRAND, GREY, INK, LIGHT, safe, wrap } from "./pdf/common";
 
@@ -19,7 +19,6 @@ export function matrixField(r: MatrixRow, key: string): string | number {
     case "last_names": return r.last_names;
     case "first_names": return r.first_names;
     case "email": return r.email;
-    case "sex": return r.sex ? SEX_LABELS[r.sex] : "No informado";
     case "position": return r.job_position;
     case "department": return r.department;
     case "condition": return CONDITION_LABELS[r.member_condition] ?? r.member_condition;
@@ -37,7 +36,7 @@ export function matrixField(r: MatrixRow, key: string): string | number {
     default: return "";
   }
 }
-export const MATRIX_FIELDS = ["id_type", "id_number", "last_names", "first_names", "email", "sex", "position", "department", "condition", "membership_status",
+export const MATRIX_FIELDS = ["id_type", "id_number", "last_names", "first_names", "email", "position", "department", "condition", "membership_status",
   "course_hours", "external_hours", "total_hours", "planned_hours", "topics", "start_date", "end_date", "score", "certificate_code", "traffic_light"];
 
 export function matrixTable(rows: MatrixRow[], mappings: Mapping[], title: string, subtitle: string): Table {

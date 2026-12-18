@@ -25,7 +25,7 @@ export function AppShell({ nav, title, user, children, switcher }: {
         <main id="contenido" className="min-w-0 flex-1">{children}</main>
       </div>
       <footer className="mx-auto max-w-7xl px-4 pb-8 text-xs text-ink-600">
-        <Link href="/privacidad" className="hover:underline">Aviso de privacidad</Link> · <Link href="/derechos" className="hover:underline">Derechos del titular</Link> · Hora de Ecuador (America/Guayaquil)
+        <Link href="/privacidad" className="hover:underline">Aviso de protección de datos personales</Link> · <Link href="/derechos" className="hover:underline">Derechos del titular</Link> · Hora de Ecuador (America/Guayaquil)
       </footer>
     </div>
   );

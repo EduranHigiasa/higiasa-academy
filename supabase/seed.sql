@@ -22,7 +22,7 @@ insert into public.normative_rules(period_year,min_hours,max_hours,mandatory_top
   'Carga horaria entre 10 y 40 horas según planificación del empleador. Carácter anual, continuo y obligatorio. Plazo de reporte SUT: 28/02/2027.')
 on conflict do nothing;
 
-insert into public.privacy_notices(version,title,content_md,controller_info,processor_info,is_current) values ('1.0','Aviso de privacidad de HIGIASA ACADEMY','## 1. ¿Quién trata sus datos?
+insert into public.privacy_notices(version,title,content_md,controller_info,processor_info,is_current,published_at) values ('1.0','Aviso de privacidad de HIGIASA ACADEMY','## 1. ¿Quién trata sus datos?
 
 - **Responsable del tratamiento:** la empresa empleadora a la que usted pertenece, identificada por su razón social y RUC al momento del registro. Cada empresa decide la finalidad del tratamiento de los datos de su personal.
 - **Encargado del tratamiento:** HIGIASA S.A. (Quito, Ecuador), operador de la plataforma HIGIASA ACADEMY, que trata los datos por cuenta y según instrucciones de cada empresa, en virtud del contrato o cláusula de encargo correspondiente.
@@ -72,7 +72,7 @@ Este aviso está versionado. Si cambia, se le pedirá aceptar la nueva versión;
 > Texto en revisión: este aviso es una versión inicial y está sujeto a validación por el área jurídica de cada empresa responsable.
 ',
  'Responsable del tratamiento: el empleador (empresa) al que pertenece la persona participante, identificado por su razón social y RUC en el registro.',
- 'Encargado del tratamiento: HIGIASA S.A., operador de la plataforma HIGIASA ACADEMY (Quito, Ecuador), conforme al contrato o cláusula de encargo suscrito con cada empresa.',true)
+ 'Encargado del tratamiento: HIGIASA S.A., operador de la plataforma HIGIASA ACADEMY (Quito, Ecuador), conforme al contrato o cláusula de encargo suscrito con cada empresa.',false,'2026-12-16 00:00:00-05')
 on conflict do nothing;
 
 insert into public.retention_policies(entity,description,retention_months,legal_basis,status) values
@@ -90,20 +90,19 @@ insert into public.sut_column_mappings(export_key,position,field_key,column_labe
  ('matriz_participantes',2,'id_number','Número de identificación'),
  ('matriz_participantes',3,'last_names','Apellidos'),
  ('matriz_participantes',4,'first_names','Nombres'),
- ('matriz_participantes',5,'sex','Sexo'),
- ('matriz_participantes',6,'position','Cargo'),
- ('matriz_participantes',7,'department','Área'),
- ('matriz_participantes',8,'condition','Condición'),
- ('matriz_participantes',9,'course_hours','Horas curso en línea'),
- ('matriz_participantes',10,'external_hours','Horas capacitaciones externas validadas'),
- ('matriz_participantes',11,'total_hours','Horas totales'),
- ('matriz_participantes',12,'planned_hours','Horas planificadas'),
- ('matriz_participantes',13,'topics','Temas (literales art. 3)'),
- ('matriz_participantes',14,'start_date','Fecha de inicio'),
- ('matriz_participantes',15,'end_date','Fecha de finalización'),
- ('matriz_participantes',16,'score','Calificación final'),
- ('matriz_participantes',17,'certificate_code','Código de certificado'),
- ('matriz_participantes',18,'traffic_light','Estado de cumplimiento')
+ ('matriz_participantes',5,'position','Cargo'),
+ ('matriz_participantes',6,'department','Área'),
+ ('matriz_participantes',7,'condition','Condición'),
+ ('matriz_participantes',8,'course_hours','Horas curso en línea'),
+ ('matriz_participantes',9,'external_hours','Horas capacitaciones externas validadas'),
+ ('matriz_participantes',10,'total_hours','Horas totales'),
+ ('matriz_participantes',11,'planned_hours','Horas planificadas'),
+ ('matriz_participantes',12,'topics','Temas (literales art. 3)'),
+ ('matriz_participantes',13,'start_date','Fecha de inicio'),
+ ('matriz_participantes',14,'end_date','Fecha de finalización'),
+ ('matriz_participantes',15,'score','Calificación final'),
+ ('matriz_participantes',16,'certificate_code','Código de certificado'),
+ ('matriz_participantes',17,'traffic_light','Estado de cumplimiento')
 on conflict do nothing;
 
 insert into public.courses(id,code,title,description,modality,planned_hours) values ('c0000000-0000-4000-8000-000000000001','IS-2026',
@@ -2040,6 +2039,8 @@ insert into auth.identities(id,user_id,provider_id,identity_data,provider,last_s
 values (gen_random_uuid(),'aaaaaaaa-0000-4000-8000-000000000001','aaaaaaaa-0000-4000-8000-000000000001','{"sub":"aaaaaaaa-0000-4000-8000-000000000001","email":"superadmin@higiasa-academy.test","email_verified":true}'::jsonb,'email',now(),now(),now());
 insert into public.profiles(id,first_names,last_names,id_type,id_number,email,platform_role) values ('aaaaaaaa-0000-4000-8000-000000000001','Sofía','Mena Andrade','cedula','1751871094','superadmin@higiasa-academy.test','superadmin');
 insert into public.privacy_acceptances(user_id,notice_id,version) select 'aaaaaaaa-0000-4000-8000-000000000001',id,version from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000001',null,id,version,public.privacy_notice_hash(id),'informacion_obligatoria',true,now(),'registro' from public.privacy_notices where is_current;
 
 insert into auth.users(instance_id,id,aud,role,email,encrypted_password,email_confirmed_at,raw_app_meta_data,raw_user_meta_data,created_at,updated_at,confirmation_token,recovery_token,email_change_token_new,email_change,email_change_token_current,phone_change,phone_change_token,reauthentication_token)
 values ('00000000-0000-0000-0000-000000000000','aaaaaaaa-0000-4000-8000-000000000002','authenticated','authenticated','admin.petroandes@higiasa-academy.test',extensions.crypt('Demo#Higiasa2026',extensions.gen_salt('bf')),now(),'{"provider":"email","providers":["email"]}','{}',now(),now(),'','','','','','','','');
@@ -2047,6 +2048,8 @@ insert into auth.identities(id,user_id,provider_id,identity_data,provider,last_s
 values (gen_random_uuid(),'aaaaaaaa-0000-4000-8000-000000000002','aaaaaaaa-0000-4000-8000-000000000002','{"sub":"aaaaaaaa-0000-4000-8000-000000000002","email":"admin.petroandes@higiasa-academy.test","email_verified":true}'::jsonb,'email',now(),now(),now());
 insert into public.profiles(id,first_names,last_names,id_type,id_number,email,platform_role) values ('aaaaaaaa-0000-4000-8000-000000000002','Gabriela','Torres Ponce','cedula','1701950287','admin.petroandes@higiasa-academy.test','usuario');
 insert into public.privacy_acceptances(user_id,notice_id,version) select 'aaaaaaaa-0000-4000-8000-000000000002',id,version from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000002','11111111-1111-4111-8111-111111111111',id,version,public.privacy_notice_hash(id),'informacion_obligatoria',true,now(),'registro' from public.privacy_notices where is_current;
 
 insert into auth.users(instance_id,id,aud,role,email,encrypted_password,email_confirmed_at,raw_app_meta_data,raw_user_meta_data,created_at,updated_at,confirmation_token,recovery_token,email_change_token_new,email_change,email_change_token_current,phone_change,phone_change_token,reauthentication_token)
 values ('00000000-0000-0000-0000-000000000000','aaaaaaaa-0000-4000-8000-000000000003','authenticated','authenticated','admin.metalmecanica@higiasa-academy.test',extensions.crypt('Demo#Higiasa2026',extensions.gen_salt('bf')),now(),'{"provider":"email","providers":["email"]}','{}',now(),now(),'','','','','','','','');
@@ -2054,6 +2057,8 @@ insert into auth.identities(id,user_id,provider_id,identity_data,provider,last_s
 values (gen_random_uuid(),'aaaaaaaa-0000-4000-8000-000000000003','aaaaaaaa-0000-4000-8000-000000000003','{"sub":"aaaaaaaa-0000-4000-8000-000000000003","email":"admin.metalmecanica@higiasa-academy.test","email_verified":true}'::jsonb,'email',now(),now(),now());
 insert into public.profiles(id,first_names,last_names,id_type,id_number,email,platform_role) values ('aaaaaaaa-0000-4000-8000-000000000003','Diego','Almeida Ruiz','cedula','1712029477','admin.metalmecanica@higiasa-academy.test','usuario');
 insert into public.privacy_acceptances(user_id,notice_id,version) select 'aaaaaaaa-0000-4000-8000-000000000003',id,version from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000003','22222222-2222-4222-8222-222222222222',id,version,public.privacy_notice_hash(id),'informacion_obligatoria',true,now(),'registro' from public.privacy_notices where is_current;
 
 insert into auth.users(instance_id,id,aud,role,email,encrypted_password,email_confirmed_at,raw_app_meta_data,raw_user_meta_data,created_at,updated_at,confirmation_token,recovery_token,email_change_token_new,email_change,email_change_token_current,phone_change,phone_change_token,reauthentication_token)
 values ('00000000-0000-0000-0000-000000000000','aaaaaaaa-0000-4000-8000-000000000101','authenticated','authenticated','participante1@higiasa-academy.test',extensions.crypt('Demo#Higiasa2026',extensions.gen_salt('bf')),now(),'{"provider":"email","providers":["email"]}','{}',now(),now(),'','','','','','','','');
@@ -2061,6 +2066,10 @@ insert into auth.identities(id,user_id,provider_id,identity_data,provider,last_s
 values (gen_random_uuid(),'aaaaaaaa-0000-4000-8000-000000000101','aaaaaaaa-0000-4000-8000-000000000101','{"sub":"aaaaaaaa-0000-4000-8000-000000000101","email":"participante1@higiasa-academy.test","email_verified":true}'::jsonb,'email',now(),now(),now());
 insert into public.profiles(id,first_names,last_names,id_type,id_number,email,platform_role) values ('aaaaaaaa-0000-4000-8000-000000000101','Andrea','Villacís Mora','cedula','1737917193','participante1@higiasa-academy.test','usuario');
 insert into public.privacy_acceptances(user_id,notice_id,version) select 'aaaaaaaa-0000-4000-8000-000000000101',id,version from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000101','11111111-1111-4111-8111-111111111111',id,version,public.privacy_notice_hash(id),'informacion_obligatoria',true,now(),'registro' from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000101','11111111-1111-4111-8111-111111111111',id,version,public.privacy_notice_hash(id),'dato_sexo',true,now(),'registro' from public.privacy_notices where is_current;
 
 insert into auth.users(instance_id,id,aud,role,email,encrypted_password,email_confirmed_at,raw_app_meta_data,raw_user_meta_data,created_at,updated_at,confirmation_token,recovery_token,email_change_token_new,email_change,email_change_token_current,phone_change,phone_change_token,reauthentication_token)
 values ('00000000-0000-0000-0000-000000000000','aaaaaaaa-0000-4000-8000-000000000102','authenticated','authenticated','participante2@higiasa-academy.test',extensions.crypt('Demo#Higiasa2026',extensions.gen_salt('bf')),now(),'{"provider":"email","providers":["email"]}','{}',now(),now(),'','','','','','','','');
@@ -2068,6 +2077,10 @@ insert into auth.identities(id,user_id,provider_id,identity_data,provider,last_s
 values (gen_random_uuid(),'aaaaaaaa-0000-4000-8000-000000000102','aaaaaaaa-0000-4000-8000-000000000102','{"sub":"aaaaaaaa-0000-4000-8000-000000000102","email":"participante2@higiasa-academy.test","email_verified":true}'::jsonb,'email',now(),now(),now());
 insert into public.profiles(id,first_names,last_names,id_type,id_number,email,platform_role) values ('aaaaaaaa-0000-4000-8000-000000000102','Carlos','Guamán Tapia','cedula','1747996385','participante2@higiasa-academy.test','usuario');
 insert into public.privacy_acceptances(user_id,notice_id,version) select 'aaaaaaaa-0000-4000-8000-000000000102',id,version from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000102','11111111-1111-4111-8111-111111111111',id,version,public.privacy_notice_hash(id),'informacion_obligatoria',true,now(),'registro' from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000102','11111111-1111-4111-8111-111111111111',id,version,public.privacy_notice_hash(id),'dato_sexo',true,now(),'registro' from public.privacy_notices where is_current;
 
 insert into auth.users(instance_id,id,aud,role,email,encrypted_password,email_confirmed_at,raw_app_meta_data,raw_user_meta_data,created_at,updated_at,confirmation_token,recovery_token,email_change_token_new,email_change,email_change_token_current,phone_change,phone_change_token,reauthentication_token)
 values ('00000000-0000-0000-0000-000000000000','aaaaaaaa-0000-4000-8000-000000000103','authenticated','authenticated','participante3@higiasa-academy.test',extensions.crypt('Demo#Higiasa2026',extensions.gen_salt('bf')),now(),'{"provider":"email","providers":["email"]}','{}',now(),now(),'','','','','','','','');
@@ -2075,6 +2088,10 @@ insert into auth.identities(id,user_id,provider_id,identity_data,provider,last_s
 values (gen_random_uuid(),'aaaaaaaa-0000-4000-8000-000000000103','aaaaaaaa-0000-4000-8000-000000000103','{"sub":"aaaaaaaa-0000-4000-8000-000000000103","email":"participante3@higiasa-academy.test","email_verified":true}'::jsonb,'email',now(),now(),now());
 insert into public.profiles(id,first_names,last_names,id_type,id_number,email,platform_role) values ('aaaaaaaa-0000-4000-8000-000000000103','María José','Cevallos Ruiz','cedula','1758075574','participante3@higiasa-academy.test','usuario');
 insert into public.privacy_acceptances(user_id,notice_id,version) select 'aaaaaaaa-0000-4000-8000-000000000103',id,version from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000103','11111111-1111-4111-8111-111111111111',id,version,public.privacy_notice_hash(id),'informacion_obligatoria',true,now(),'registro' from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000103','11111111-1111-4111-8111-111111111111',id,version,public.privacy_notice_hash(id),'dato_sexo',true,now(),'registro' from public.privacy_notices where is_current;
 
 insert into auth.users(instance_id,id,aud,role,email,encrypted_password,email_confirmed_at,raw_app_meta_data,raw_user_meta_data,created_at,updated_at,confirmation_token,recovery_token,email_change_token_new,email_change,email_change_token_current,phone_change,phone_change_token,reauthentication_token)
 values ('00000000-0000-0000-0000-000000000000','aaaaaaaa-0000-4000-8000-000000000104','authenticated','authenticated','participante4@higiasa-academy.test',extensions.crypt('Demo#Higiasa2026',extensions.gen_salt('bf')),now(),'{"provider":"email","providers":["email"]}','{}',now(),now(),'','','','','','','','');
@@ -2082,6 +2099,10 @@ insert into auth.identities(id,user_id,provider_id,identity_data,provider,last_s
 values (gen_random_uuid(),'aaaaaaaa-0000-4000-8000-000000000104','aaaaaaaa-0000-4000-8000-000000000104','{"sub":"aaaaaaaa-0000-4000-8000-000000000104","email":"participante4@higiasa-academy.test","email_verified":true}'::jsonb,'email',now(),now(),now());
 insert into public.profiles(id,first_names,last_names,id_type,id_number,email,platform_role) values ('aaaaaaaa-0000-4000-8000-000000000104','Jorge','Paredes León','cedula','1708154768','participante4@higiasa-academy.test','usuario');
 insert into public.privacy_acceptances(user_id,notice_id,version) select 'aaaaaaaa-0000-4000-8000-000000000104',id,version from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000104','11111111-1111-4111-8111-111111111111',id,version,public.privacy_notice_hash(id),'informacion_obligatoria',true,now(),'registro' from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000104','11111111-1111-4111-8111-111111111111',id,version,public.privacy_notice_hash(id),'dato_sexo',true,now(),'registro' from public.privacy_notices where is_current;
 
 insert into auth.users(instance_id,id,aud,role,email,encrypted_password,email_confirmed_at,raw_app_meta_data,raw_user_meta_data,created_at,updated_at,confirmation_token,recovery_token,email_change_token_new,email_change,email_change_token_current,phone_change,phone_change_token,reauthentication_token)
 values ('00000000-0000-0000-0000-000000000000','aaaaaaaa-0000-4000-8000-000000000105','authenticated','authenticated','participante5@higiasa-academy.test',extensions.crypt('Demo#Higiasa2026',extensions.gen_salt('bf')),now(),'{"provider":"email","providers":["email"]}','{}',now(),now(),'','','','','','','','');
@@ -2089,6 +2110,8 @@ insert into auth.identities(id,user_id,provider_id,identity_data,provider,last_s
 values (gen_random_uuid(),'aaaaaaaa-0000-4000-8000-000000000105','aaaaaaaa-0000-4000-8000-000000000105','{"sub":"aaaaaaaa-0000-4000-8000-000000000105","email":"participante5@higiasa-academy.test","email_verified":true}'::jsonb,'email',now(),now(),now());
 insert into public.profiles(id,first_names,last_names,id_type,id_number,email,platform_role) values ('aaaaaaaa-0000-4000-8000-000000000105','Lucía','Chiriboga Vela','cedula','1718233958','participante5@higiasa-academy.test','usuario');
 insert into public.privacy_acceptances(user_id,notice_id,version) select 'aaaaaaaa-0000-4000-8000-000000000105',id,version from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000105','11111111-1111-4111-8111-111111111111',id,version,public.privacy_notice_hash(id),'informacion_obligatoria',true,now(),'registro' from public.privacy_notices where is_current;
 
 insert into auth.users(instance_id,id,aud,role,email,encrypted_password,email_confirmed_at,raw_app_meta_data,raw_user_meta_data,created_at,updated_at,confirmation_token,recovery_token,email_change_token_new,email_change,email_change_token_current,phone_change,phone_change_token,reauthentication_token)
 values ('00000000-0000-0000-0000-000000000000','aaaaaaaa-0000-4000-8000-000000000106','authenticated','authenticated','participante6@higiasa-academy.test',extensions.crypt('Demo#Higiasa2026',extensions.gen_salt('bf')),now(),'{"provider":"email","providers":["email"]}','{}',now(),now(),'','','','','','','','');
@@ -2096,6 +2119,10 @@ insert into auth.identities(id,user_id,provider_id,identity_data,provider,last_s
 values (gen_random_uuid(),'aaaaaaaa-0000-4000-8000-000000000106','aaaaaaaa-0000-4000-8000-000000000106','{"sub":"aaaaaaaa-0000-4000-8000-000000000106","email":"participante6@higiasa-academy.test","email_verified":true}'::jsonb,'email',now(),now(),now());
 insert into public.profiles(id,first_names,last_names,id_type,id_number,email,platform_role) values ('aaaaaaaa-0000-4000-8000-000000000106','Pedro','Salazar Ortiz','cedula','1728313147','participante6@higiasa-academy.test','usuario');
 insert into public.privacy_acceptances(user_id,notice_id,version) select 'aaaaaaaa-0000-4000-8000-000000000106',id,version from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000106','11111111-1111-4111-8111-111111111111',id,version,public.privacy_notice_hash(id),'informacion_obligatoria',true,now(),'registro' from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000106','11111111-1111-4111-8111-111111111111',id,version,public.privacy_notice_hash(id),'dato_sexo',true,now(),'registro' from public.privacy_notices where is_current;
 
 insert into auth.users(instance_id,id,aud,role,email,encrypted_password,email_confirmed_at,raw_app_meta_data,raw_user_meta_data,created_at,updated_at,confirmation_token,recovery_token,email_change_token_new,email_change,email_change_token_current,phone_change,phone_change_token,reauthentication_token)
 values ('00000000-0000-0000-0000-000000000000','aaaaaaaa-0000-4000-8000-000000000107','authenticated','authenticated','participante7@higiasa-academy.test',extensions.crypt('Demo#Higiasa2026',extensions.gen_salt('bf')),now(),'{"provider":"email","providers":["email"]}','{}',now(),now(),'','','','','','','','');
@@ -2103,6 +2130,10 @@ insert into auth.identities(id,user_id,provider_id,identity_data,provider,last_s
 values (gen_random_uuid(),'aaaaaaaa-0000-4000-8000-000000000107','aaaaaaaa-0000-4000-8000-000000000107','{"sub":"aaaaaaaa-0000-4000-8000-000000000107","email":"participante7@higiasa-academy.test","email_verified":true}'::jsonb,'email',now(),now(),now());
 insert into public.profiles(id,first_names,last_names,id_type,id_number,email,platform_role) values ('aaaaaaaa-0000-4000-8000-000000000107','Verónica','Ayala Benítez','cedula','1738392339','participante7@higiasa-academy.test','usuario');
 insert into public.privacy_acceptances(user_id,notice_id,version) select 'aaaaaaaa-0000-4000-8000-000000000107',id,version from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000107','22222222-2222-4222-8222-222222222222',id,version,public.privacy_notice_hash(id),'informacion_obligatoria',true,now(),'registro' from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000107','22222222-2222-4222-8222-222222222222',id,version,public.privacy_notice_hash(id),'dato_sexo',true,now(),'registro' from public.privacy_notices where is_current;
 
 insert into auth.users(instance_id,id,aud,role,email,encrypted_password,email_confirmed_at,raw_app_meta_data,raw_user_meta_data,created_at,updated_at,confirmation_token,recovery_token,email_change_token_new,email_change,email_change_token_current,phone_change,phone_change_token,reauthentication_token)
 values ('00000000-0000-0000-0000-000000000000','aaaaaaaa-0000-4000-8000-000000000108','authenticated','authenticated','participante8@higiasa-academy.test',extensions.crypt('Demo#Higiasa2026',extensions.gen_salt('bf')),now(),'{"provider":"email","providers":["email"]}','{}',now(),now(),'','','','','','','','');
@@ -2110,6 +2141,10 @@ insert into auth.identities(id,user_id,provider_id,identity_data,provider,last_s
 values (gen_random_uuid(),'aaaaaaaa-0000-4000-8000-000000000108','aaaaaaaa-0000-4000-8000-000000000108','{"sub":"aaaaaaaa-0000-4000-8000-000000000108","email":"participante8@higiasa-academy.test","email_verified":true}'::jsonb,'email',now(),now(),now());
 insert into public.profiles(id,first_names,last_names,id_type,id_number,email,platform_role) values ('aaaaaaaa-0000-4000-8000-000000000108','Luis','Quishpe Caiza','cedula','1748471529','participante8@higiasa-academy.test','usuario');
 insert into public.privacy_acceptances(user_id,notice_id,version) select 'aaaaaaaa-0000-4000-8000-000000000108',id,version from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000108','22222222-2222-4222-8222-222222222222',id,version,public.privacy_notice_hash(id),'informacion_obligatoria',true,now(),'registro' from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000108','22222222-2222-4222-8222-222222222222',id,version,public.privacy_notice_hash(id),'dato_sexo',true,now(),'registro' from public.privacy_notices where is_current;
 
 insert into auth.users(instance_id,id,aud,role,email,encrypted_password,email_confirmed_at,raw_app_meta_data,raw_user_meta_data,created_at,updated_at,confirmation_token,recovery_token,email_change_token_new,email_change,email_change_token_current,phone_change,phone_change_token,reauthentication_token)
 values ('00000000-0000-0000-0000-000000000000','aaaaaaaa-0000-4000-8000-000000000109','authenticated','authenticated','participante9@higiasa-academy.test',extensions.crypt('Demo#Higiasa2026',extensions.gen_salt('bf')),now(),'{"provider":"email","providers":["email"]}','{}',now(),now(),'','','','','','','','');
@@ -2117,6 +2152,10 @@ insert into auth.identities(id,user_id,provider_id,identity_data,provider,last_s
 values (gen_random_uuid(),'aaaaaaaa-0000-4000-8000-000000000109','aaaaaaaa-0000-4000-8000-000000000109','{"sub":"aaaaaaaa-0000-4000-8000-000000000109","email":"participante9@higiasa-academy.test","email_verified":true}'::jsonb,'email',now(),now(),now());
 insert into public.profiles(id,first_names,last_names,id_type,id_number,email,platform_role) values ('aaaaaaaa-0000-4000-8000-000000000109','Fernanda','Rivadeneira Paz','cedula','1758550717','participante9@higiasa-academy.test','usuario');
 insert into public.privacy_acceptances(user_id,notice_id,version) select 'aaaaaaaa-0000-4000-8000-000000000109',id,version from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000109','22222222-2222-4222-8222-222222222222',id,version,public.privacy_notice_hash(id),'informacion_obligatoria',true,now(),'registro' from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000109','22222222-2222-4222-8222-222222222222',id,version,public.privacy_notice_hash(id),'dato_sexo',true,now(),'registro' from public.privacy_notices where is_current;
 
 insert into auth.users(instance_id,id,aud,role,email,encrypted_password,email_confirmed_at,raw_app_meta_data,raw_user_meta_data,created_at,updated_at,confirmation_token,recovery_token,email_change_token_new,email_change,email_change_token_current,phone_change,phone_change_token,reauthentication_token)
 values ('00000000-0000-0000-0000-000000000000','aaaaaaaa-0000-4000-8000-000000000110','authenticated','authenticated','participante10@higiasa-academy.test',extensions.crypt('Demo#Higiasa2026',extensions.gen_salt('bf')),now(),'{"provider":"email","providers":["email"]}','{}',now(),now(),'','','','','','','','');
@@ -2124,6 +2163,10 @@ insert into auth.identities(id,user_id,provider_id,identity_data,provider,last_s
 values (gen_random_uuid(),'aaaaaaaa-0000-4000-8000-000000000110','aaaaaaaa-0000-4000-8000-000000000110','{"sub":"aaaaaaaa-0000-4000-8000-000000000110","email":"participante10@higiasa-academy.test","email_verified":true}'::jsonb,'email',now(),now(),now());
 insert into public.profiles(id,first_names,last_names,id_type,id_number,email,platform_role) values ('aaaaaaaa-0000-4000-8000-000000000110','Ricardo','Endara Vinueza','cedula','1708629900','participante10@higiasa-academy.test','usuario');
 insert into public.privacy_acceptances(user_id,notice_id,version) select 'aaaaaaaa-0000-4000-8000-000000000110',id,version from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000110','22222222-2222-4222-8222-222222222222',id,version,public.privacy_notice_hash(id),'informacion_obligatoria',true,now(),'registro' from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select 'aaaaaaaa-0000-4000-8000-000000000110','22222222-2222-4222-8222-222222222222',id,version,public.privacy_notice_hash(id),'dato_sexo',true,now(),'registro' from public.privacy_notices where is_current;
 
 insert into public.company_admins(company_id,user_id) values ('11111111-1111-4111-8111-111111111111','aaaaaaaa-0000-4000-8000-000000000002');
 
@@ -2154,7 +2197,7 @@ insert into public.memberships(id,user_id,company_id,period_year,position,depart
 values ('bbbbbbbb-0000-4000-8000-000000000008','aaaaaaaa-0000-4000-8000-000000000108','22222222-2222-4222-8222-222222222222',2026,'Soldador','Producción','hombre','trabajador','aprobado','aaaaaaaa-0000-4000-8000-000000000003',now());
 
 insert into public.memberships(id,user_id,company_id,period_year,position,department,sex,condition,status,reviewed_by,reviewed_at)
-values ('bbbbbbbb-0000-4000-8000-000000000009','aaaaaaaa-0000-4000-8000-000000000109','22222222-2222-4222-8222-222222222222',2026,'Presidenta del directorio','Directorio','prefiero_no_decir','directorio','aprobado','aaaaaaaa-0000-4000-8000-000000000003',now());
+values ('bbbbbbbb-0000-4000-8000-000000000009','aaaaaaaa-0000-4000-8000-000000000109','22222222-2222-4222-8222-222222222222',2026,'Presidenta del directorio','Directorio','prefiero_no_informar','directorio','aprobado','aaaaaaaa-0000-4000-8000-000000000003',now());
 
 insert into public.memberships(id,user_id,company_id,period_year,position,department,sex,condition,status,reviewed_by,reviewed_at)
 values ('bbbbbbbb-0000-4000-8000-000000000010','aaaaaaaa-0000-4000-8000-000000000110','22222222-2222-4222-8222-222222222222',2026,'Bodeguero','Logística','hombre','trabajador','pendiente',null,null);

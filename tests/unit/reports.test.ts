@@ -5,7 +5,7 @@ import type { MatrixRow } from "@/lib/company";
 
 const row = (over: Partial<MatrixRow> = {}): MatrixRow => ({
   membership_id: "m1", id_type: "cedula", id_number: "1710034065", first_names: "Ana", last_names: "Ficticia", email: "ana@ejemplo.test",
-  sex: null, job_position: "Operadora", department: "Planta", member_condition: "directorio", membership_status: "aprobado", registered_at: "2026-03-01T10:00:00Z",
+  job_position: "Operadora", department: "Planta", member_condition: "directorio", membership_status: "aprobado", registered_at: "2026-03-01T10:00:00Z",
   summary: { course_hours: 4, external_hours: 2, total_hours: 6, planned_hours: 20, topics_covered: ["a", "b"], traffic_light: "amarillo", started_at: "2026-03-02T15:00:00Z",
     final_passed_at: null, final_score: null, certificate_code: null } as unknown as MatrixRow["summary"],
   ...over,

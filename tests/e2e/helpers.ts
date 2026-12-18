@@ -34,3 +34,14 @@ export async function loginAdmin(page: Page, email: string, next: string) {
   await login(page, email, undefined, next);
   await passMfa(page, email);
 }
+
+/** El cuadro de protección de datos aparece al entrar: se declara la lectura (sin autorizar el dato de sexo) */
+export async function acceptPrivacyModal(page: Page, sexConsent = false) {
+  const dlg = page.getByRole("dialog", { name: /Información y autorización/ });
+  await expect(dlg).toBeVisible();
+  await dlg.getByTestId("consent-info").check();
+  if (sexConsent) await dlg.getByTestId("consent-sex").check();
+  await dlg.getByRole("button", { name: "Aceptar y continuar" }).click();
+  await expect(dlg).toBeHidden();
+}
+

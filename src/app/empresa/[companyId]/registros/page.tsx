@@ -4,7 +4,7 @@ import { FilterBar } from "@/components/filters";
 import { Badge, EmptyState, PageHeader, Table } from "@/components/ui/misc";
 import { DecisionForm } from "@/components/admin-forms";
 import { reviewMembershipAction } from "../actions";
-import { CONDITION_LABELS, MEMBERSHIP_STATUS, SEX_LABELS } from "@/lib/labels";
+import { CONDITION_LABELS, MEMBERSHIP_STATUS } from "@/lib/labels";
 import { maskId } from "@/lib/validation/ec";
 import { fmtDateTime } from "@/lib/time";
 export const dynamic = "force-dynamic";
@@ -27,7 +27,7 @@ export default async function RegistrationsPage({ params, searchParams }: { para
           <thead><tr><th>Persona</th><th>Identificación</th><th>Cargo / área</th><th>Condición</th><th>Registrado</th><th>Estado</th><th className="w-72">Acción</th></tr></thead>
           <tbody>{rows.map((r) => (
             <tr key={r.membership_id} data-testid={`registro-${r.email}`}>
-              <td><p className="font-semibold">{r.last_names} {r.first_names}</p><p className="text-xs text-ink-600">{r.email}{r.sex ? ` · ${SEX_LABELS[r.sex]}` : ""}</p></td>
+              <td><p className="font-semibold">{r.last_names} {r.first_names}</p><p className="text-xs text-ink-600">{r.email}</p></td>
               <td className="font-mono text-xs">{r.id_type === "cedula" ? "CI" : "PAS"} {maskId(r.id_number)}</td>
               <td>{r.job_position}<p className="text-xs text-ink-600">{r.department}</p></td>
               <td>{CONDITION_LABELS[r.member_condition]}</td><td className="text-xs">{fmtDateTime(r.registered_at)}</td>

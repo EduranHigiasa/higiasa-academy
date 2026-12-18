@@ -35,6 +35,6 @@ export const participants = [
   P(6, "Pedro", "Salazar Ortiz", "hombre", "Técnico de mantenimiento", "Mantenimiento", "trabajador", 0, "pendiente"),
   P(7, "Verónica", "Ayala Benítez", "mujer", "Jefa de producción", "Producción", "trabajador", 1, "aprobado"),
   P(8, "Luis", "Quishpe Caiza", "hombre", "Soldador", "Producción", "trabajador", 1, "aprobado"),
-  P(9, "Fernanda", "Rivadeneira Paz", "prefiero_no_decir", "Presidenta del directorio", "Directorio", "directorio", 1, "aprobado"),
+  P(9, "Fernanda", "Rivadeneira Paz", "prefiero_no_informar", "Presidenta del directorio", "Directorio", "directorio", 1, "aprobado"),
   P(10, "Ricardo", "Endara Vinueza", "hombre", "Bodeguero", "Logística", "trabajador", 1, "pendiente"),
 ];

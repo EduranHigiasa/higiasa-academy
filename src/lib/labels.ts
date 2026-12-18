@@ -9,7 +9,7 @@ export const TOPIC_SHORT: Record<string, string> = { a: "a)", b: "b)", c: "c)", 
 export const CONDITION_LABELS: Record<string, string> = {
   trabajador: "Trabajador/a", directorio: "Miembro del directorio", representante_legal: "Representante legal", otro: "Otro participante",
 };
-export const SEX_LABELS: Record<string, string> = { mujer: "Mujer", hombre: "Hombre", otro: "Otro", prefiero_no_decir: "Prefiero no decir" };
+export const SEX_LABELS: Record<string, string> = { mujer: "Mujer", hombre: "Hombre", prefiero_no_informar: "Prefiero no informar" };
 export const MEMBERSHIP_STATUS: Record<string, string> = { pendiente: "Pendiente de aprobación", aprobado: "Aprobado", rechazado: "Rechazado" };
 export const PROGRESS_STATUS: Record<string, string> = { sin_iniciar: "Sin iniciar", en_progreso: "En progreso", completo: "Completó" };
 export const EXT_STATUS: Record<string, string> = { enviada: "Enviada", validada: "Validada", rechazada: "Rechazada" };
@@ -19,4 +19,13 @@ export const EXT_SOURCE: Record<string, string> = {
 };
 export const MODALITY: Record<string, string> = { presencial: "Presencial", virtual: "Virtual", hibrida: "Híbrida" };
 export const LIGHT_LABELS: Record<string, string> = { verde: "Cumple horas y temas", amarillo: "En curso dentro del plazo", rojo: "No cumple al cierre del periodo" };
-export const DSR_TYPES: Record<string, string> = { acceso: "Acceso", rectificacion: "Rectificación", eliminacion: "Eliminación", oposicion: "Oposición", portabilidad: "Portabilidad" };
+export const DSR_TYPES: Record<string, string> = {
+  acceso: "Acceso", rectificacion: "Rectificación", actualizacion: "Actualización", eliminacion: "Eliminación", oposicion: "Oposición",
+  portabilidad: "Portabilidad", suspension: "Suspensión del tratamiento", no_automatizadas: "No ser objeto de decisiones automatizadas",
+  revocar_sexo: "Revocar mi autorización del dato de sexo",
+};
+export const DSR_STATUS: Record<string, string> = {
+  pendiente_confirmacion: "Pendiente de confirmación del correo", recibida: "Recibida", en_tramite: "En trámite", respondida: "Respondida", rechazada: "Rechazada",
+};
+export const CONSENT_SCOPE: Record<string, string> = { informacion_obligatoria: "Declaración de lectura del aviso (obligatoria)", dato_sexo: "Autorización del dato de sexo (opcional)" };
+export const CONSENT_SOURCE: Record<string, string> = { registro: "Registro", reaceptacion: "Revisión de nueva versión", perfil: "Mi perfil" };

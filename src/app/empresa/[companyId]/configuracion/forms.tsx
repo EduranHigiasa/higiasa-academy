@@ -1,7 +1,7 @@
 "use client";
 import { ActionForm, Field, Input, SubmitButton, Textarea } from "@/components/form";
 import { Hidden } from "@/components/admin-forms";
-import { channelAction, logoAction, regenerateCodeAction } from "../actions";
+import { channelAction, logoAction, privacyContactAction, regenerateCodeAction } from "../actions";
 
 export function ChannelForm({ companyId }: { companyId: string }) {
   return (
@@ -33,6 +33,17 @@ export function LogoForm({ companyId }: { companyId: string }) {
       <Hidden values={{ company_id: companyId }} />
       <Field name="logo" label="Logotipo de la empresa" hint="PNG o JPG, máximo 1 MB. Se muestra sin deformar en los certificados." required><Input type="file" accept="image/png,image/jpeg" /></Field>
       <SubmitButton size="sm" variant="secondary">Cargar logotipo</SubmitButton>
+    </ActionForm>
+  );
+}
+
+export function PrivacyContactForm({ companyId, address, email }: { companyId: string; address: string | null; email: string | null }) {
+  return (
+    <ActionForm action={privacyContactAction}>
+      <Hidden values={{ company_id: companyId }} />
+      <Field name="address" label="Dirección de la empresa" required><Input defaultValue={address ?? ""} autoComplete="street-address" /></Field>
+      <Field name="privacy_email" label="Correo de contacto de protección de datos" required hint="Se muestra a su personal en el aviso de protección de datos y para ejercer sus derechos."><Input type="email" defaultValue={email ?? ""} /></Field>
+      <SubmitButton size="sm">Guardar</SubmitButton>
     </ActionForm>
   );
 }

@@ -203,6 +203,7 @@ export async function certSettingsAction(_: ActionResult, fd: FormData): Promise
 }
 
 const privacySchema = z.object({ version: z.string().trim().regex(/^\d+\.\d+$/, "Formato de versión: 1.1"), title: z.string().trim().min(5).max(200),
+  effective_date: z.union([z.literal(""), z.string().regex(/^\d{4}-\d{2}-\d{2}$/)]).optional().default(""),
   content_md: z.string().trim().min(100).max(60000), controller_info: z.string().trim().min(10).max(2000), processor_info: z.string().trim().min(10).max(2000) });
 export async function privacyAction(_: ActionResult, fd: FormData): Promise<ActionResult> {
   const p = privacySchema.safeParse(formToObject(fd));
@@ -211,20 +212,27 @@ export async function privacyAction(_: ActionResult, fd: FormData): Promise<Acti
   const { data: { user } } = await supabase.auth.getUser();
   const { error: e1 } = await supabase.from("privacy_notices").update({ is_current: false }).eq("is_current", true);
   if (e1) return fail(dbMessage(e1));
-  const { error } = await supabase.from("privacy_notices").insert({ ...p.data, is_current: true, created_by: user!.id });
+  const { error } = await supabase.from("privacy_notices").insert({ ...p.data, effective_date: p.data.effective_date || null, is_current: true, created_by: user!.id });
   if (error) return fail(dbMessage(error));
-  r(); revalidatePath("/privacidad"); return done(`Versión ${p.data.version} publicada. Las personas deberán aceptarla al ingresar.`);
+  r(); revalidatePath("/privacidad"); return done(`Versión ${p.data.version} publicada. Todas las personas deberán revisarla en su siguiente ingreso.`);
 }
 
-export async function dsrAction(_: ActionResult, fd: FormData): Promise<ActionResult> {
-  const status = s(fd, "status");
-  if (!["recibida", "en_tramite", "atendida", "rechazada"].includes(status)) return fail("Estado inválido.");
+const opt = (max: number) => z.string().trim().max(max).transform((v) => v || null);
+const optInt = (min: number, max: number) => z.union([z.literal(""), z.coerce.number().int().min(min).max(max)]).transform((v) => v === "" ? null : v);
+const privacySettingsSchema = z.object({
+  processor_ruc: z.string().trim().refine((v) => v === "" || /^[0-9]{13}$/.test(v), "RUC de 13 dígitos").transform((v) => v || null),
+  processor_email: z.string().trim().toLowerCase().refine((v) => v === "" || z.string().email().safeParse(v).success, "Correo inválido").transform((v) => v || null),
+  processor_address: opt(300), dpo_info: opt(500), hosting_region: opt(500), transfer_mechanism: opt(1000),
+  retention_years: optInt(1, 50), dsr_response_days: optInt(1, 120),
+});
+export async function privacySettingsAction(_: ActionResult, fd: FormData): Promise<ActionResult> {
+  const p = privacySettingsSchema.safeParse(formToObject(fd));
+  if (!p.success) return fail("Revise los campos.", zodErrors(p.error));
   const supabase = await su();
   const { data: { user } } = await supabase.auth.getUser();
-  const { error } = await supabase.from("data_subject_requests").update({ status, response: s(fd, "response") || null,
-    resolved_at: ["atendida", "rechazada"].includes(status) ? new Date().toISOString() : null, resolved_by: user!.id }).eq("id", s(fd, "id"));
+  const { error } = await supabase.from("privacy_settings").update({ ...p.data, updated_by: user!.id }).eq("id", 1);
   if (error) return fail(dbMessage(error));
-  r(); return done("Solicitud actualizada.");
+  r(); revalidatePath("/privacidad"); return done("Datos del aviso guardados.");
 }
 
 export async function mappingAction(_: ActionResult, fd: FormData): Promise<ActionResult> {

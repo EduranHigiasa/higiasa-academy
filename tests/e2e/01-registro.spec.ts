@@ -1,9 +1,12 @@
 import { test, expect, type Page } from "@playwright/test";
+import { acceptPrivacyModal } from "./helpers";
 
 const EMAIL = "registro.e2e@higiasa-academy.test";
 
 async function fill(page: Page, code: string, email = EMAIL) {
   await page.goto("/registro");
+  await page.waitForLoadState("networkidle");
+  await acceptPrivacyModal(page);
   await page.locator("#f-registration_code").fill(code);
   await page.locator("#f-first_names").fill("Valeria");
   await page.locator("#f-last_names").fill("Prueba Ficticia");
@@ -14,7 +17,6 @@ async function fill(page: Page, code: string, email = EMAIL) {
   await page.locator("#f-condition").selectOption("trabajador");
   await page.locator("#f-password").fill("Valeria#Segura2026");
   await page.locator("#f-password_confirm").fill("Valeria#Segura2026");
-  await page.locator("#f-privacy_accepted").check();
   await page.getByRole("button", { name: "Crear mi cuenta" }).click();
 }
 
@@ -28,6 +30,8 @@ test.describe("Registro con código de empresa", () => {
 
   test("valida en el cliente la cédula y la contraseña", async ({ page }) => {
     await page.goto("/registro");
+    await page.waitForLoadState("networkidle");
+    await acceptPrivacyModal(page);
     await page.locator("#f-id_number").fill("1710034066");
     await page.locator("#f-password").fill("debil");
     await page.getByRole("button", { name: "Crear mi cuenta" }).click();

@@ -3,6 +3,7 @@ import { createClient as createSb } from "@supabase/supabase-js";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { registrationSchema, formToObject, zodErrors } from "@/lib/validation/schemas";
 import { done, fail, type ActionResult } from "@/lib/action";
+import { requestMeta } from "@/lib/privacy";
 
 const ERRORS: Record<string, [string, string]> = {
   codigo_invalido: ["registration_code", "El código de registro no es válido o fue revocado. Solicite el código vigente a su empresa."],
@@ -36,10 +37,14 @@ export async function registerAction(_: ActionResult, fd: FormData): Promise<Act
     const msg = signErr?.message?.toLowerCase().includes("password") ? "La contraseña no cumple los requisitos mínimos." : "No se pudo crear la cuenta. Intente nuevamente.";
     return fail(msg);
   }
+  const meta = await requestMeta();
   const { error: regErr } = await admin.rpc("complete_registration", {
     p_user: signUp.user.id, p_first: d.first_names, p_last: d.last_names, p_id_type: d.id_type, p_id_number: d.id_number,
     p_email: d.email, p_code: d.registration_code, p_ruc: d.ruc ?? "", p_position: d.position, p_department: d.department,
-    p_sex: d.sex ?? "", p_condition: d.condition, p_notice_version: d.privacy_version,
+    // Sin la casilla opcional, el dato de sexo no se envía ni se guarda (la base también lo impide)
+    p_sex: d.sex_consent === "on" ? (d.sex ?? "") : "", p_condition: d.condition,
+    p_notice_version: d.privacy_version, p_notice_hash: d.notice_hash, p_sex_consent: d.sex_consent === "on",
+    p_ip_hash: meta.ipHash, p_ua: meta.ua,
   });
   if (regErr) {
     await admin.auth.admin.deleteUser(signUp.user.id); // compensación: no dejar cuentas huérfanas
@@ -49,5 +54,5 @@ export async function registerAction(_: ActionResult, fd: FormData): Promise<Act
   const msg = signUp.session
     ? "Registro recibido. Ya puede ingresar con su correo y contraseña. Su registro quedará pendiente hasta que su empresa lo apruebe."
     : "Registro recibido. Revise su correo electrónico para confirmar su cuenta. Su registro quedará pendiente hasta que su empresa lo apruebe.";
-  return done(msg, { email: d.email });
+  return done(msg, { email: d.email, confirm: !signUp.session });
 }

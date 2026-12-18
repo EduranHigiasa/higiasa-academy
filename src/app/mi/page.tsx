@@ -5,7 +5,6 @@ import { Alert, Badge, PageHeader, Progress, RequirementBadge, Stat, TrafficLigh
 import { Button } from "@/components/ui/button";
 import { fmtDate, fmtDuration, fmtHours, daysUntil } from "@/lib/time";
 import { CONDITION_LABELS, MEMBERSHIP_STATUS, TOPIC_LABELS } from "@/lib/labels";
-import { acceptPrivacyAction } from "./actions";
 import { Award, BookOpen, Clock, PlayCircle, Timer } from "lucide-react";
 
 export const dynamic = "force-dynamic";
@@ -25,9 +24,6 @@ export default async function ParticipantHome({ searchParams }: { searchParams: 
   const sp = await searchParams;
   const { supabase, profile, active } = p;
 
-  const { data: notice } = await supabase.from("privacy_notices").select("version").eq("is_current", true).maybeSingle();
-  const { data: acc } = notice ? await supabase.from("privacy_acceptances").select("id").eq("user_id", profile.id).eq("version", notice.version).limit(1) : { data: [] };
-  const needsPrivacy = notice && (acc ?? []).length === 0;
 
   if (!active) {
     return (
@@ -51,15 +47,6 @@ export default async function ParticipantHome({ searchParams }: { searchParams: 
 
       <div className="space-y-3">
         {sp.bienvenida && <Alert tone="success" title="Correo confirmado">Bienvenido/a a HIGIASA ACADEMY.</Alert>}
-        {needsPrivacy && (
-          <Alert tone="warning" title={`Hay una nueva versión del aviso de privacidad (${notice!.version})`}>
-            <form action={acceptPrivacyAction} className="mt-2 flex flex-wrap items-center gap-2">
-              <input type="hidden" name="version" value={notice!.version} />
-              <Link href="/privacidad" className="underline">Leer el aviso</Link>
-              <Button size="sm" type="submit">Acepto la versión {notice!.version}</Button>
-            </form>
-          </Alert>
-        )}
         {active.status === "pendiente" && <Alert tone="warning" title="Registro pendiente de aprobación">Puede avanzar en el curso, pero su participación solo cuenta en los reportes y puede obtener el certificado cuando el administrador de su empresa apruebe su registro.</Alert>}
         {active.status === "rechazado" && <Alert tone="error" title="Registro rechazado por la empresa">{active.status_reason ?? "Contacte al área de Talento Humano."}</Alert>}
       </div>

@@ -15,7 +15,7 @@ export const dynamic = "force-dynamic";
 export default async function ParticipantDetail({ params }: { params: Promise<{ companyId: string; mid: string }> }) {
   const { companyId, mid } = await params;
   const { supabase } = await requireCompanyAdmin(companyId);
-  const { data: m } = await supabase.from("memberships").select("*, profiles(first_names,last_names,id_type,id_number,email)").eq("id", mid).eq("company_id", companyId).maybeSingle();
+  const { data: m } = await supabase.from("memberships").select("id,user_id,company_id,period_year,position,department,condition,status,status_reason,reviewed_by,reviewed_at,created_at, profiles(first_names,last_names,id_type,id_number,email)").eq("id", mid).eq("company_id", companyId).maybeSingle();
   if (!m) notFound();
   const [{ data: s }, { data: mods }, { data: comps }, { data: attempts }, { data: ext }, { data: grants }] = await Promise.all([
     supabase.rpc("period_summary", { p_membership: mid }), supabase.from("modules").select("id,position,title").eq("active", true).order("position"),
@@ -23,7 +23,7 @@ export default async function ParticipantDetail({ params }: { params: Promise<{ 
     supabase.from("external_trainings").select("id,name,execution_date,duration_hours,status").eq("membership_id", mid), supabase.from("attempt_grants").select("*").eq("membership_id", mid),
   ]);
   const sum = s as Summary;
-  const p = m.profiles as { first_names: string; last_names: string; id_type: string; id_number: string; email: string };
+  const p = m.profiles as unknown as { first_names: string; last_names: string; id_type: string; id_number: string; email: string };
   const modList = (mods ?? []).map((x) => ({ id: x.id, label: `Módulo ${x.position}: ${x.title}` }));
   const modName = (id: string | null) => id ? modList.find((x) => x.id === id)?.label ?? "Módulo" : "Evaluación final";
   const hidden = { membership_id: mid, company_id: companyId };

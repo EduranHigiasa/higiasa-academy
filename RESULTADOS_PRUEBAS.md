@@ -67,3 +67,29 @@ npm run build && npm run test:e2e
 ```
 
 Las suites de integración y E2E **reinician la base de datos local** con los datos ficticios.
+
+## Corrección de protección de datos (LOPDP, 18/12/2026)
+
+| Suite | Resultado |
+|---|---|
+| Lint y tipos | Sin errores |
+| Build de producción | Correcto |
+| Unitarias | **33/33** (`docs/resultados/lopdp-unitarias.txt`) |
+| Integración | **46/46** (`docs/resultados/lopdp-integracion.txt`) |
+| E2E | **23/23** (`docs/resultados/lopdp-e2e.txt`) |
+
+| # | Prueba obligatoria | Dónde | Resultado |
+|---|---|---|---|
+| 1 | Sin la casilla obligatoria no se crea la cuenta | INT 08 [1] · E2E 06 (1) | ✅ |
+| 2 | Ninguna casilla marcada por defecto; botones deshabilitados | E2E 06 (2) | ✅ |
+| 3 | Sin la casilla opcional el sexo no se guarda (la BD lo impide) | INT 08 [3] · E2E 06 (3, 3b) | ✅ |
+| 4 | Cada aceptación guarda versión y hash SHA-256 del texto mostrado | INT 08 [4] · E2E 06 (3 y 4) | ✅ |
+| 5 | Nueva versión: revisión obligatoria y avance conservado | INT 08 [5] · E2E 06 (5) | ✅ |
+| 6 | Retirar la autorización crea registro nuevo y borra el sexo | INT 08 [6] · E2E 06 (Mi perfil) | ✅ |
+| 7 | La empresa no ve consentimientos ni sexo individual, solo agregados | INT 08 [7] | ✅ |
+| 8 | Solicitud sin sesión no se tramita hasta confirmar el correo | INT 08 [8] | ✅ |
+| 9 | Teclado, foco y WCAG 2.1 AA (axe) | E2E 06 (9) | ✅ |
+| 10 | Celular de 390 px | E2E 06 (10) | ✅ |
+| — | Evidencia inmutable; exportación auditada; solicitud con sesión; /verificar y pie | INT 08 · E2E 06 | ✅ |
+
+Capturas: `docs/capturas/lopdp-cuadro-escritorio.png` y `docs/capturas/lopdp-cuadro-celular.png`.

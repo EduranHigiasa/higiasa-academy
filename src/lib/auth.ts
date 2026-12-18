@@ -17,9 +17,18 @@ export const getContext = cache(async () => {
   return { supabase, user, profile: profile as Profile | null, roles: roles as AdminRoles } as const;
 });
 
+/** ¿Debe la persona revisar la versión vigente del aviso de protección de datos? */
+export const privacyReviewNeeded = cache(async () => {
+  const supabase = await createClient();
+  const { data } = await supabase.rpc("privacy_review_needed");
+  return data === true;
+});
+
 export async function requireUser() {
   const ctx = await getContext();
   if (!ctx.user || !ctx.profile) redirect("/ingresar");
+  // Una nueva versión del aviso bloquea el acceso (sin borrar el avance) hasta que se revise
+  if (await privacyReviewNeeded()) redirect("/privacidad/revisar");
   return ctx as typeof ctx & { user: NonNullable<typeof ctx.user>; profile: Profile; roles: AdminRoles };
 }
 

@@ -1,4 +1,5 @@
 "use client";
+import { Button } from "@/components/ui/button";
 import { ActionForm, Field, Input, Select, SubmitButton, Textarea } from "@/components/form";
 import { Hidden } from "@/components/admin-forms";
 import * as A from "./actions";
@@ -164,26 +165,47 @@ export function CertSettingsForm({ c }: { c: CS }) {
 export function PrivacyForm({ current }: { current: { version: string; title: string; content_md: string; controller_info: string; processor_info: string } }) {
   const [maj, min] = current.version.split(".").map(Number);
   return (
-    <ActionForm action={A.privacyAction} confirm="Se publicará una nueva versión y todas las personas deberán aceptarla. ¿Continuar?">
-      <div className="grid gap-3 sm:grid-cols-[1fr_3fr]">
+    <ActionForm action={A.privacyAction} confirm="Se publicará una nueva versión y todas las personas deberán revisarla en su siguiente ingreso. ¿Continuar?">
+      <div className="grid gap-3 sm:grid-cols-[1fr_1fr_2fr]">
         <Field name="version" label="Nueva versión" required><Input defaultValue={`${maj}.${(min ?? 0) + 1}`} /></Field>
+        <Field name="effective_date" label="Vigente desde"><Input type="date" /></Field>
         <Field name="title" label="Título" required><Input defaultValue={current.title} /></Field>
       </div>
-      <Field name="controller_info" label="Responsable del tratamiento" required><Textarea rows={2} defaultValue={current.controller_info} /></Field>
-      <Field name="processor_info" label="Encargado del tratamiento" required><Textarea rows={2} defaultValue={current.processor_info} /></Field>
+      <Field name="controller_info" label="Responsable del tratamiento (resumen)" required><Textarea rows={2} defaultValue={current.controller_info} /></Field>
+      <Field name="processor_info" label="Encargado del tratamiento (resumen)" required><Textarea rows={2} defaultValue={current.processor_info} /></Field>
       <Field name="content_md" label="Contenido (Markdown)" required><Textarea rows={16} defaultValue={current.content_md} className="font-mono text-xs" /></Field>
       <SubmitButton>Publicar nueva versión</SubmitButton>
     </ActionForm>
   );
 }
-export function DsrForm({ id, status, response }: { id: string; status: string; response: string | null }) {
+type PS = { processor_ruc?: string | null; processor_address?: string | null; processor_email?: string | null; dpo_info?: string | null;
+  retention_years?: number | null; hosting_region?: string | null; transfer_mechanism?: string | null; dsr_response_days?: number | null };
+export function PrivacySettingsForm({ s }: { s: PS }) {
   return (
-    <ActionForm action={A.dsrAction} className="space-y-2">
-      <Hidden values={{ id }} />
-      <Select name="status" defaultValue={status} aria-label="Estado"><option value="recibida">Recibida</option><option value="en_tramite">En trámite</option><option value="atendida">Atendida</option><option value="rechazada">Rechazada</option></Select>
-      <Textarea name="response" rows={2} defaultValue={response ?? ""} aria-label="Respuesta" placeholder="Respuesta o gestión realizada" />
-      <SubmitButton size="sm" variant="secondary">Actualizar</SubmitButton>
+    <ActionForm action={A.privacySettingsAction}>
+      <div className="grid gap-3 sm:grid-cols-2">
+        <Field name="processor_ruc" label="RUC de HIGIASA S.A."><Input defaultValue={s.processor_ruc ?? ""} inputMode="numeric" maxLength={13} /></Field>
+        <Field name="processor_email" label="Correo de contacto de HIGIASA S.A."><Input type="email" defaultValue={s.processor_email ?? ""} /></Field>
+        <Field name="processor_address" label="Dirección de HIGIASA S.A." className="sm:col-span-2"><Input defaultValue={s.processor_address ?? ""} /></Field>
+        <Field name="dpo_info" label="Delegado de protección de datos (nombre y correo, o «No se ha designado»)" className="sm:col-span-2"><Input defaultValue={s.dpo_info ?? ""} /></Field>
+        <Field name="retention_years" label="Años de conservación"><Input type="number" min={1} max={50} defaultValue={s.retention_years ?? ""} /></Field>
+        <Field name="dsr_response_days" label="Plazo de respuesta a solicitudes (días)" hint="Valor validado jurídicamente."><Input type="number" min={1} max={120} defaultValue={s.dsr_response_days ?? ""} /></Field>
+        <Field name="hosting_region" label="País o región de los servidores" className="sm:col-span-2"><Textarea rows={2} defaultValue={s.hosting_region ?? ""} /></Field>
+        <Field name="transfer_mechanism" label="Mecanismo que habilita la transferencia internacional (arts. 55 a 61 LOPDP)" className="sm:col-span-2" hint="PENDIENTE DE VALIDACIÓN JURÍDICA."><Textarea rows={2} defaultValue={s.transfer_mechanism ?? ""} /></Field>
+      </div>
+      <SubmitButton variant="secondary">Guardar datos del aviso</SubmitButton>
     </ActionForm>
+  );
+}
+export function EvidenceForm() {
+  return (
+    <form method="get" action="/api/admin/consentimientos" className="flex flex-wrap items-end gap-2">
+      <div className="min-w-64 flex-1 space-y-1.5">
+        <label htmlFor="evidence-q" className="block text-sm font-semibold">Correo o número de identificación del titular</label>
+        <Input id="evidence-q" name="q" required maxLength={200} />
+      </div>
+      <Button type="submit" variant="outline">Exportar evidencia</Button>
+    </form>
   );
 }
 type Map = { id: string; field_key: string; column_label: string; position: number; enabled: boolean };

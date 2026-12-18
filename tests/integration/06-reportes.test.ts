@@ -36,8 +36,8 @@ describe("10. Exportaciones y reporte SUT", () => {
 
   it("formulario de derechos del titular con límite diario", async () => {
     const c = anon();
-    for (let i = 0; i < 5; i++) await rpc(c, "submit_data_request", { p_full_name: "Titular Ficticio", p_email: "titular@ejemplo.test", p_type: "acceso", p_details: "Solicito acceso a mis datos de prueba." });
-    await expect(rpc(c, "submit_data_request", { p_full_name: "Titular Ficticio", p_email: "titular@ejemplo.test", p_type: "acceso", p_details: "Sexta solicitud del día." })).rejects.toThrow(/máximo/);
+    for (let i = 0; i < 5; i++) await rpc(c, "submit_data_request", { p_full_name: "Titular Ficticio", p_email: "titular@ejemplo.test", p_type: "acceso", p_details: "Solicito acceso a mis datos de prueba.", p_company_code: "EMP-PETRO-2026", p_company: null, p_site_url: "http://localhost:3000" });
+    await expect(rpc(c, "submit_data_request", { p_full_name: "Titular Ficticio", p_email: "titular@ejemplo.test", p_type: "acceso", p_details: "Sexta solicitud del día.", p_company_code: "EMP-PETRO-2026", p_company: null, p_site_url: "http://localhost:3000" })).rejects.toThrow(/máximo/);
   });
 
   it("las correcciones manuales quedan auditadas con motivo", async () => {

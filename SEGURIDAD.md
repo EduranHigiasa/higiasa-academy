@@ -19,10 +19,10 @@
 | Nombres, apellidos, tipo y número de identificación | Identificar a la persona en la matriz y el certificado | La cédula se valida con su dígito verificador; en el certificado y la verificación pública se muestra **enmascarada** |
 | Correo electrónico | Acceso, verificación y recuperación de la cuenta | |
 | Cargo, área y condición | Reportes del empleador y cobertura del directorio y del representante legal | |
-| Sexo (**opcional**) | Estadística de igualdad salarial | El formulario explica la finalidad; existe la opción «Prefiero no decir» |
+| Sexo (**opcional, con consentimiento**) | Estadística agregada de igualdad salarial | Solo con autorización vigente (art. 8 LOPDP), opciones Mujer / Hombre / Prefiero no informar; revocable; la empresa ve solo cifras agregadas; `authenticated` no puede leer la columna |
 | Avance, tiempo activo, calificaciones, reflexiones | Acreditar las horas y el aprendizaje | Sin cámara, biometría ni geolocalización |
 | Evidencias de capacitaciones externas | Validar horas externas | PDF, JPG o PNG de hasta 4 MB, en almacenamiento privado |
-| IP (solo en la verificación pública) | Límite de consultas | Se guarda solo un **hash con sal**, no la IP |
+| IP (verificación pública y evidencia de consentimiento) | Límite de consultas y prueba de la autorización | Se guarda solo un **hash con sal**, no la IP; del navegador solo «Navegador · Sistema» |
 
 **No se piden ni se guardan credenciales del SUT.**
 
@@ -80,8 +80,11 @@
 
 ## 10. Privacidad y derechos del titular
 
-- **Aviso de privacidad versionado**, con responsable y encargado. Se guarda la aceptación con fecha, hora y versión. Al publicar una nueva versión, el panel de cada participante le pide aceptarla.
-- **Formulario de derechos** (acceso, rectificación, eliminación, oposición, portabilidad) en `/derechos`, con límite de 5 solicitudes por correo y día. Las solicitudes se gestionan en *Superadministración → Derechos del titular*, en coordinación con el empleador responsable.
+- **Aviso de protección de datos personales versionado (v1.1)**, con responsable (la empresa) y encargado (HIGIASA S.A.). El texto se arma con los datos de `privacy_settings`; lo que falta se muestra como «[POR COMPLETAR: …]». Cada texto mostrado tiene su huella SHA-256 y una copia en `privacy_notice_renders`.
+- **Cuadro accesible** al registrarse y al revisar una nueva versión: foco atrapado, Escape bloqueado, resto de la página inerte, casillas desmarcadas por defecto. Verificado con axe (WCAG 2.1 AA) y en 390 px.
+- **Evidencia de solo inserción** (`privacy_consents`): triggers que bloquean modificar, borrar y vaciar (incluso para postgres); service_role solo puede leer e insertar. Las funciones de consentimiento solo las llama el servidor, que toma el usuario de la sesión validada.
+- **Formulario de derechos** en `/derechos`: sin sesión pide el código de la empresa y confirmación por correo (enlace válido 48 h; hasta confirmar, la empresa no la ve); con sesión se vincula a la cuenta. Número SOL-AAAA-000000, consulta de estado, plazo con semáforo, respuesta solo mediante función auditada (sin UPDATE directo). Límite de 5 solicitudes por correo y día.
+- **Limitación actual:** sin SMTP, los correos de confirmación y avisos quedan en la cola `email_outbox` y no se envían. En producción, las solicitudes sin sesión no podrán confirmarse hasta configurar SMTP y un proceso de envío.
 - **Política de conservación** configurable por tipo de dato. La eliminación automática está **desactivada** hasta la validación jurídica de los plazos.
 - Los datos de cada empresa y periodo se guardan por separado (`memberships` persona × empresa × periodo), así el historial no se mezcla.
 
@@ -92,7 +95,7 @@
 ## 12. Recomendaciones antes de producción
 
 1. Firmar los contratos de encargo (sección 1) y validar los pendientes de la sección C de PENDIENTES_JURIDICOS.md.
-2. Usar Supabase en una región adecuada y evaluar la transferencia internacional.
+2. Validar jurídicamente el mecanismo habilitante de la transferencia internacional a EE. UU. (Supabase us-west-2, Vercel pdx1).
 3. Activar copias de seguridad automáticas (PITR) y probar la restauración.
 4. Configurar SMTP propio con SPF, DKIM y DMARC (hoy no se envían correos reales).
 5. Revisar los límites de Supabase Auth y la protección CAPTCHA en el registro.

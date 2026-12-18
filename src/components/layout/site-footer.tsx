@@ -9,7 +9,7 @@ export function SiteFooter() {
           <p className="mt-2 text-xs">Los certificados acreditan la participación en una capacitación del empleador. No constituyen certificación del Ministerio de Trabajo y Desarrollo Humano.</p>
         </div>
         <nav aria-label="Enlaces legales" className="flex flex-col gap-1.5">
-          <Link className="hover:text-brand-600" href="/privacidad">Aviso de privacidad</Link>
+          <Link className="hover:text-brand-600" href="/privacidad">Aviso de protección de datos personales</Link>
           <Link className="hover:text-brand-600" href="/derechos">Derechos del titular de datos</Link>
           <Link className="hover:text-brand-600" href="/verificar">Verificar un certificado</Link>
         </nav>

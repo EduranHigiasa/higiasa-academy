@@ -31,9 +31,10 @@ insert into public.normative_rules(period_year,min_hours,max_hours,mandatory_top
   'Carga horaria entre 10 y 40 horas según planificación del empleador. Carácter anual, continuo y obligatorio. Plazo de reporte SUT: 28/02/2027.')
 on conflict do nothing;`);
 
-push(`insert into public.privacy_notices(version,title,content_md,controller_info,processor_info,is_current) values ('1.0','Aviso de privacidad de HIGIASA ACADEMY',${q(readFileSync("content/aviso-privacidad.md", "utf8"))},
+// La versión 1.0 queda como histórica: la 1.1 (vigente) la crea la migración 0007
+push(`insert into public.privacy_notices(version,title,content_md,controller_info,processor_info,is_current,published_at) values ('1.0','Aviso de privacidad de HIGIASA ACADEMY',${q(readFileSync("content/aviso-privacidad.md", "utf8"))},
  'Responsable del tratamiento: el empleador (empresa) al que pertenece la persona participante, identificado por su razón social y RUC en el registro.',
- 'Encargado del tratamiento: HIGIASA S.A., operador de la plataforma HIGIASA ACADEMY (Quito, Ecuador), conforme al contrato o cláusula de encargo suscrito con cada empresa.',true)
+ 'Encargado del tratamiento: HIGIASA S.A., operador de la plataforma HIGIASA ACADEMY (Quito, Ecuador), conforme al contrato o cláusula de encargo suscrito con cada empresa.',false,'2026-12-16 00:00:00-05')
 on conflict do nothing;`);
 
 push(`insert into public.retention_policies(entity,description,retention_months,legal_basis,status) values
@@ -48,7 +49,7 @@ insert into public.certificate_settings(id,issuer_name,issuer_ruc,signer_name,si
 
 const mapping = [
   ["id_type", "Tipo de identificación"], ["id_number", "Número de identificación"], ["last_names", "Apellidos"], ["first_names", "Nombres"],
-  ["sex", "Sexo"], ["position", "Cargo"], ["department", "Área"], ["condition", "Condición"], ["course_hours", "Horas curso en línea"],
+  ["position", "Cargo"], ["department", "Área"], ["condition", "Condición"], ["course_hours", "Horas curso en línea"],
   ["external_hours", "Horas capacitaciones externas validadas"], ["total_hours", "Horas totales"], ["planned_hours", "Horas planificadas"],
   ["topics", "Temas (literales art. 3)"], ["start_date", "Fecha de inicio"], ["end_date", "Fecha de finalización"],
   ["score", "Calificación final"], ["certificate_code", "Código de certificado"], ["traffic_light", "Estado de cumplimiento"],
@@ -110,7 +111,11 @@ values ('00000000-0000-0000-0000-000000000000',${q(u.id)},'authenticated','authe
 insert into auth.identities(id,user_id,provider_id,identity_data,provider,last_sign_in_at,created_at,updated_at)
 values (gen_random_uuid(),${q(u.id)},${q(u.id)},${j({ sub: u.id, email: u.email, email_verified: true })},'email',now(),now(),now());
 insert into public.profiles(id,first_names,last_names,id_type,id_number,email,platform_role) values (${q(u.id)},${q(u.first)},${q(u.last)},'cedula',${q(u.cedula)},${q(u.email)},${q(u.role)});
-insert into public.privacy_acceptances(user_id,notice_id,version) select ${q(u.id)},id,version from public.privacy_notices where is_current;`);
+insert into public.privacy_acceptances(user_id,notice_id,version) select ${q(u.id)},id,version from public.privacy_notices where is_current;
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select ${q(u.id)},${u.company !== undefined ? q(companies[u.company].id) : "null"},id,version,public.privacy_notice_hash(id),'informacion_obligatoria',true,now(),'registro' from public.privacy_notices where is_current;${u.sex ? `
+insert into public.privacy_consents(user_id,company_id,notice_id,notice_version,notice_hash,scope,granted,granted_at,source)
+select ${q(u.id)},${q(companies[u.company].id)},id,version,public.privacy_notice_hash(id),'dato_sexo',true,now(),'registro' from public.privacy_notices where is_current;` : ""}`);
 }
 for (const a of admins) push(`insert into public.company_admins(company_id,user_id) values (${q(companies[a.company].id)},${q(a.id)});`);
 participants.forEach((p, i) => {

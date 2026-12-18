@@ -25,9 +25,11 @@ export default async function ReportsPage({ params, searchParams }: { params: Pr
   const { companyId } = await params;
   const { supabase } = await requireCompanyAdmin(companyId);
   const f = parseFilters(await searchParams, await defaultPeriod(supabase));
-  const [ps, { all }, { data: sut }, { data: rule }] = await Promise.all([periods(supabase), loadMatrix(supabase, companyId, f),
+  const [ps, { all }, { data: sut }, { data: rule }, { data: stats }] = await Promise.all([periods(supabase), loadMatrix(supabase, companyId, f),
     supabase.from("sut_reports").select("*").eq("company_id", companyId).eq("period_year", f.periodo).maybeSingle(),
-    supabase.from("normative_rules").select("report_deadline").eq("period_year", f.periodo).maybeSingle()]);
+    supabase.from("normative_rules").select("report_deadline").eq("period_year", f.periodo).maybeSingle(),
+    supabase.rpc("company_consent_stats", { p_company: companyId, p_period: f.periodo })]);
+  const st = (stats ?? { participantes: 0, autorizaron: 0, mujer: 0, hombre: 0, prefiero_no_informar: 0 }) as Record<string, number>;
   const api = `/api/reportes/${companyId}`;
   const receipt = sut?.receipt_path ? await signedUrl("comprobantes", sut.receipt_path, sut.receipt_name ?? "comprobante") : null;
   return (
@@ -36,8 +38,14 @@ export default async function ReportsPage({ params, searchParams }: { params: Pr
       <Alert tone="warning" className="mb-4" title="Compatibilidad con el SUT pendiente de verificación">El formato oficial del formulario del SUT no ha sido verificado. Las columnas se configuran (mapeo editable por HIGIASA) y los archivos son insumos: no se garantiza la carga directa. HIGIASA ACADEMY no solicita ni almacena credenciales del SUT.</Alert>
       <FilterBar f={f} periods={ps} all={all} />
       <div className="grid gap-5 lg:grid-cols-2">
-        <Card><CardHeader><CardTitle>Matriz de participantes</CardTitle><CardDescription>Personas aprobadas del periodo {f.periodo}, con los filtros aplicados: identificación, nombres, sexo, cargo, condición, horas, temas, fechas, calificación y código de certificado.</CardDescription></CardHeader>
+        <Card><CardHeader><CardTitle>Matriz de participantes</CardTitle><CardDescription>Personas aprobadas del periodo {f.periodo}, con los filtros aplicados: identificación, nombres, cargo, condición, horas, temas, fechas, calificación y código de certificado.</CardDescription></CardHeader>
           <CardContent><Downloads href={`${api}/matriz?${qs(f)}`} /></CardContent></Card>
+        <Card data-testid="sex-stats"><CardHeader><CardTitle>Estadística de igualdad (dato de sexo)</CardTitle>
+          <CardDescription>Solo cifras agregadas de personas aprobadas del periodo {f.periodo}. El dato es opcional y requiere autorización de cada persona (art. 8 LOPDP); la plataforma no muestra qué decidió cada una.</CardDescription></CardHeader>
+          <CardContent className="space-y-1 text-sm">
+            <p><strong>{st.autorizaron}</strong> de <strong>{st.participantes}</strong> personas autorizaron el tratamiento del dato de sexo.</p>
+            <p>Mujeres: <strong>{st.mujer}</strong> · Hombres: <strong>{st.hombre}</strong> · Prefieren no informar: <strong>{st.prefiero_no_informar}</strong></p>
+          </CardContent></Card>
         <Card><CardHeader><CardTitle>Capacitaciones externas validadas</CardTitle><CardDescription>Detalle por persona, con fecha de ejecución y fecha de carga.</CardDescription></CardHeader>
           <CardContent><Downloads href={`${api}/externas?${qs(f)}`} /></CardContent></Card>
         <Card><CardHeader><CardTitle>Acciones de sensibilización</CardTitle><CardDescription>Se reportan por separado: no suman horas de capacitación.</CardDescription></CardHeader>

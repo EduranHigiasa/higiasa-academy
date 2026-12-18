@@ -9,7 +9,8 @@ export default async function CompanyLayout({ children, params }: { children: Re
   const nav = [
     { href: base, label: "Resumen", exact: true }, { href: `${base}/registros`, label: "Aprobación de registros" },
     { href: `${base}/externas`, label: "Capacitaciones externas" }, { href: `${base}/sensibilizacion`, label: "Sensibilización" },
-    { href: `${base}/certificados`, label: "Certificados" }, { href: `${base}/reportes`, label: "Reportes y SUT" }, { href: `${base}/configuracion`, label: "Configuración" },
+    { href: `${base}/certificados`, label: "Certificados" }, { href: `${base}/reportes`, label: "Reportes y SUT" }, { href: `${base}/solicitudes`, label: "Solicitudes de datos" },
+    { href: `${base}/configuracion`, label: "Configuración" },
     { href: "/mi", label: "Mi capacitación" },
   ];
   // Administradores de varias empresas: acceso directo a cada una (los datos siguen aislados por empresa)
