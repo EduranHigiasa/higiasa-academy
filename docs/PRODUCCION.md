@@ -16,7 +16,7 @@ de entorno de Vercel. No están en el repositorio.
 
 ## Configuración de Auth aplicada (Management API)
 - `site_url` y lista de redirecciones: `https://higiasa-academy.vercel.app/**`.
-- Confirmación de correo obligatoria; contraseña de 10 caracteres o más, con minúsculas, mayúsculas y dígitos.
+- Confirmación de correo **desactivada temporalmente (18/12/2026)** hasta configurar el SMTP corporativo; al configurarlo, reactivar `mailer_autoconfirm=false`; contraseña de 10 caracteres o más, con minúsculas, mayúsculas y dígitos.
 - MFA TOTP habilitado; usuarios anónimos deshabilitados; rotación de refresh tokens.
 
 ## Pendientes
